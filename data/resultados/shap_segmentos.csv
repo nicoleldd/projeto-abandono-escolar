@@ -1,0 +1,1171 @@
+Componente,Segmentação,Grupo,Registros,Dimensão temática,Importância absoluta,Importância relativa (%),Amostra reduzida
+Ocorrência,REDE,Estadual,3443,Acessibilidade,0.017833,0.603258,False
+Ocorrência,REDE,Estadual,3443,Características administrativas,0.23875,8.076466,False
+Ocorrência,REDE,Estadual,3443,Características territoriais,0.489808,16.56926,False
+Ocorrência,REDE,Estadual,3443,Condições de ensino,0.081871,2.769534,False
+Ocorrência,REDE,Estadual,3443,Contexto educacional,0.226628,7.666388,False
+Ocorrência,REDE,Estadual,3443,Contexto socioeconômico,0.175464,5.935622,False
+Ocorrência,REDE,Estadual,3443,Histórico educacional,0.908119,30.719917,False
+Ocorrência,REDE,Estadual,3443,Infraestrutura básica,0.006076,0.205545,False
+Ocorrência,REDE,Estadual,3443,Infraestrutura física,0.049762,1.68336,False
+Ocorrência,REDE,Estadual,3443,Infraestrutura pedagógica,0.006398,0.216422,False
+Ocorrência,REDE,Estadual,3443,Infraestrutura tecnológica,0.17179,5.811308,False
+Ocorrência,REDE,Estadual,3443,Porte escolar,0.423464,14.324981,False
+Ocorrência,REDE,Estadual,3443,Recursos humanos,0.160161,5.41793,False
+Ocorrência,REDE,Federal,103,Acessibilidade,0.023461,0.846804,False
+Ocorrência,REDE,Federal,103,Características administrativas,0.364533,13.15728,False
+Ocorrência,REDE,Federal,103,Características territoriais,0.34579,12.480786,False
+Ocorrência,REDE,Federal,103,Condições de ensino,0.116664,4.210827,False
+Ocorrência,REDE,Federal,103,Contexto educacional,0.189863,6.852804,False
+Ocorrência,REDE,Federal,103,Contexto socioeconômico,0.143215,5.169142,False
+Ocorrência,REDE,Federal,103,Histórico educacional,0.737292,26.611454,False
+Ocorrência,REDE,Federal,103,Infraestrutura básica,0.002612,0.094259,False
+Ocorrência,REDE,Federal,103,Infraestrutura física,0.060803,2.194578,False
+Ocorrência,REDE,Federal,103,Infraestrutura pedagógica,0.007634,0.275522,False
+Ocorrência,REDE,Federal,103,Infraestrutura tecnológica,0.157721,5.692693,False
+Ocorrência,REDE,Federal,103,Porte escolar,0.437558,15.792998,False
+Ocorrência,REDE,Federal,103,Recursos humanos,0.183436,6.620847,False
+Ocorrência,REDE,Municipal,33,Acessibilidade,0.020484,0.616536,True
+Ocorrência,REDE,Municipal,33,Características administrativas,0.255161,7.679955,True
+Ocorrência,REDE,Municipal,33,Características territoriais,0.281213,8.464096,True
+Ocorrência,REDE,Municipal,33,Condições de ensino,0.063444,1.90958,True
+Ocorrência,REDE,Municipal,33,Contexto educacional,0.362052,10.897239,True
+Ocorrência,REDE,Municipal,33,Contexto socioeconômico,0.237051,7.134875,True
+Ocorrência,REDE,Municipal,33,Histórico educacional,0.990697,29.818508,True
+Ocorrência,REDE,Municipal,33,Infraestrutura básica,0.003441,0.103574,True
+Ocorrência,REDE,Municipal,33,Infraestrutura física,0.066959,2.015368,True
+Ocorrência,REDE,Municipal,33,Infraestrutura pedagógica,0.013463,0.405227,True
+Ocorrência,REDE,Municipal,33,Infraestrutura tecnológica,0.137825,4.148334,True
+Ocorrência,REDE,Municipal,33,Porte escolar,0.752742,22.656408,True
+Ocorrência,REDE,Municipal,33,Recursos humanos,0.13789,4.150298,True
+Ocorrência,REDE,Privada,1421,Acessibilidade,0.010512,0.292187,False
+Ocorrência,REDE,Privada,1421,Características administrativas,0.656188,18.239746,False
+Ocorrência,REDE,Privada,1421,Características territoriais,0.227896,6.334714,False
+Ocorrência,REDE,Privada,1421,Condições de ensino,0.046027,1.279391,False
+Ocorrência,REDE,Privada,1421,Contexto educacional,0.422429,11.742056,False
+Ocorrência,REDE,Privada,1421,Contexto socioeconômico,0.338556,9.410693,False
+Ocorrência,REDE,Privada,1421,Histórico educacional,1.184764,32.932316,False
+Ocorrência,REDE,Privada,1421,Infraestrutura básica,0.003738,0.10389,False
+Ocorrência,REDE,Privada,1421,Infraestrutura física,0.048865,1.358276,False
+Ocorrência,REDE,Privada,1421,Infraestrutura pedagógica,0.010741,0.298576,False
+Ocorrência,REDE,Privada,1421,Infraestrutura tecnológica,0.131062,3.643066,False
+Ocorrência,REDE,Privada,1421,Porte escolar,0.424377,11.79621,False
+Ocorrência,REDE,Privada,1421,Recursos humanos,0.092417,2.568882,False
+Ocorrência,LOCALIZACAO,Rural,637,Acessibilidade,0.017156,0.542949,False
+Ocorrência,LOCALIZACAO,Rural,637,Características administrativas,0.231222,7.317666,False
+Ocorrência,LOCALIZACAO,Rural,637,Características territoriais,0.454385,14.380264,False
+Ocorrência,LOCALIZACAO,Rural,637,Condições de ensino,0.062685,1.983852,False
+Ocorrência,LOCALIZACAO,Rural,637,Contexto educacional,0.312169,9.879452,False
+Ocorrência,LOCALIZACAO,Rural,637,Contexto socioeconômico,0.19439,6.152005,False
+Ocorrência,LOCALIZACAO,Rural,637,Histórico educacional,0.944585,29.894022,False
+Ocorrência,LOCALIZACAO,Rural,637,Infraestrutura básica,0.019209,0.607929,False
+Ocorrência,LOCALIZACAO,Rural,637,Infraestrutura física,0.058474,1.850583,False
+Ocorrência,LOCALIZACAO,Rural,637,Infraestrutura pedagógica,0.012059,0.38164,False
+Ocorrência,LOCALIZACAO,Rural,637,Infraestrutura tecnológica,0.159857,5.059109,False
+Ocorrência,LOCALIZACAO,Rural,637,Porte escolar,0.578201,18.29879,False
+Ocorrência,LOCALIZACAO,Rural,637,Recursos humanos,0.115387,3.651738,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Acessibilidade,0.0157,0.501015,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Características administrativas,0.3789,12.091144,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Características territoriais,0.404699,12.914435,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Condições de ensino,0.07368,2.351214,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Contexto educacional,0.278066,8.87343,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Contexto socioeconômico,0.225524,7.196733,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Histórico educacional,0.989488,31.575752,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Infraestrutura básica,0.003295,0.105158,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Infraestrutura física,0.048589,1.550524,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Infraestrutura pedagógica,0.007069,0.225565,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Infraestrutura tecnológica,0.159678,5.095516,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Porte escolar,0.403993,12.891907,False
+Ocorrência,LOCALIZACAO,Urbana,4363,Recursos humanos,0.145015,4.62761,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Acessibilidade,0.014276,0.48048,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Características administrativas,0.29853,10.047628,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Características territoriais,0.358953,12.081265,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Condições de ensino,0.061211,2.060164,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Contexto educacional,0.2789,9.386938,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Contexto socioeconômico,0.184749,6.218072,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Histórico educacional,1.020671,34.352692,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Infraestrutura básica,0.00437,0.147067,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Infraestrutura física,0.050607,1.70327,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Infraestrutura pedagógica,0.00652,0.21946,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Infraestrutura tecnológica,0.13934,4.689764,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Porte escolar,0.419316,14.1129,False
+Ocorrência,NO_REGIAO,Centro-Oeste,381,Recursos humanos,0.133711,4.500297,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Acessibilidade,0.013744,0.482224,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Características administrativas,0.314294,11.027556,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Características territoriais,0.292683,10.269313,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Condições de ensino,0.088244,3.096205,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Contexto educacional,0.246878,8.662157,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Contexto socioeconômico,0.17706,6.212465,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Histórico educacional,0.990789,34.763573,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Infraestrutura básica,0.005753,0.201863,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Infraestrutura física,0.046975,1.648207,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Infraestrutura pedagógica,0.006895,0.241911,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Infraestrutura tecnológica,0.133544,4.685636,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Porte escolar,0.412735,14.48155,False
+Ocorrência,NO_REGIAO,Nordeste,1253,Recursos humanos,0.120483,4.227343,False
+Ocorrência,NO_REGIAO,Norte,429,Acessibilidade,0.014613,0.483919,False
+Ocorrência,NO_REGIAO,Norte,429,Características administrativas,0.240957,7.979599,False
+Ocorrência,NO_REGIAO,Norte,429,Características territoriais,0.51723,17.128696,False
+Ocorrência,NO_REGIAO,Norte,429,Condições de ensino,0.067538,2.236597,False
+Ocorrência,NO_REGIAO,Norte,429,Contexto educacional,0.296302,9.81239,False
+Ocorrência,NO_REGIAO,Norte,429,Contexto socioeconômico,0.160448,5.313441,False
+Ocorrência,NO_REGIAO,Norte,429,Histórico educacional,0.902117,29.874729,False
+Ocorrência,NO_REGIAO,Norte,429,Infraestrutura básica,0.019036,0.630417,False
+Ocorrência,NO_REGIAO,Norte,429,Infraestrutura física,0.057747,1.912354,False
+Ocorrência,NO_REGIAO,Norte,429,Infraestrutura pedagógica,0.009609,0.318217,False
+Ocorrência,NO_REGIAO,Norte,429,Infraestrutura tecnológica,0.161534,5.349383,False
+Ocorrência,NO_REGIAO,Norte,429,Porte escolar,0.422981,14.00755,False
+Ocorrência,NO_REGIAO,Norte,429,Recursos humanos,0.149555,4.952706,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Acessibilidade,0.015816,0.495144,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Características administrativas,0.43423,13.593979,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Características territoriais,0.287512,9.000828,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Condições de ensino,0.063382,1.984235,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Contexto educacional,0.285069,8.924354,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Contexto socioeconômico,0.27154,8.500803,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Histórico educacional,1.030026,32.24593,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Infraestrutura básica,0.003251,0.101787,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Infraestrutura física,0.049228,1.541131,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Infraestrutura pedagógica,0.007935,0.248417,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Infraestrutura tecnológica,0.170527,5.338508,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Porte escolar,0.432856,13.550954,False
+Ocorrência,NO_REGIAO,Sudeste,2147,Recursos humanos,0.14291,4.473943,False
+Ocorrência,NO_REGIAO,Sul,790,Acessibilidade,0.02094,0.584869,False
+Ocorrência,NO_REGIAO,Sul,790,Características administrativas,0.325588,9.094077,False
+Ocorrência,NO_REGIAO,Sul,790,Características territoriais,0.901864,25.190151,False
+Ocorrência,NO_REGIAO,Sul,790,Condições de ensino,0.07905,2.207966,False
+Ocorrência,NO_REGIAO,Sul,790,Contexto educacional,0.325695,9.097056,False
+Ocorrência,NO_REGIAO,Sul,790,Contexto socioeconômico,0.207232,5.788236,False
+Ocorrência,NO_REGIAO,Sul,790,Histórico educacional,0.873455,24.396646,False
+Ocorrência,NO_REGIAO,Sul,790,Infraestrutura básica,0.003282,0.091671,False
+Ocorrência,NO_REGIAO,Sul,790,Infraestrutura física,0.051435,1.436643,False
+Ocorrência,NO_REGIAO,Sul,790,Infraestrutura pedagógica,0.007898,0.220591,False
+Ocorrência,NO_REGIAO,Sul,790,Infraestrutura tecnológica,0.180588,5.044053,False
+Ocorrência,NO_REGIAO,Sul,790,Porte escolar,0.434455,12.134849,False
+Ocorrência,NO_REGIAO,Sul,790,Recursos humanos,0.168743,4.713189,False
+Ocorrência,HISTORICO,Disponível,4799,Acessibilidade,0.015982,0.510954,False
+Ocorrência,HISTORICO,Disponível,4799,Características administrativas,0.356774,11.40615,False
+Ocorrência,HISTORICO,Disponível,4799,Características territoriais,0.415614,13.287306,False
+Ocorrência,HISTORICO,Disponível,4799,Condições de ensino,0.07245,2.316241,False
+Ocorrência,HISTORICO,Disponível,4799,Contexto educacional,0.277537,8.872943,False
+Ocorrência,HISTORICO,Disponível,4799,Contexto socioeconômico,0.219181,7.007274,False
+Ocorrência,HISTORICO,Disponível,4799,Histórico educacional,0.991563,31.700533,False
+Ocorrência,HISTORICO,Disponível,4799,Infraestrutura básica,0.005096,0.162917,False
+Ocorrência,HISTORICO,Disponível,4799,Infraestrutura física,0.049931,1.596299,False
+Ocorrência,HISTORICO,Disponível,4799,Infraestrutura pedagógica,0.007184,0.229674,False
+Ocorrência,HISTORICO,Disponível,4799,Infraestrutura tecnológica,0.160622,5.135139,False
+Ocorrência,HISTORICO,Disponível,4799,Porte escolar,0.413083,13.206387,False
+Ocorrência,HISTORICO,Disponível,4799,Recursos humanos,0.142889,4.568191,False
+Ocorrência,HISTORICO,Indisponível,201,Acessibilidade,0.013584,0.404936,False
+Ocorrência,HISTORICO,Indisponível,201,Características administrativas,0.43916,13.091275,False
+Ocorrência,HISTORICO,Indisponível,201,Características territoriais,0.301552,8.989198,False
+Ocorrência,HISTORICO,Indisponível,201,Condições de ensino,0.068205,2.033175,False
+Ocorrência,HISTORICO,Indisponível,201,Contexto educacional,0.398774,11.887366,False
+Ocorrência,HISTORICO,Indisponível,201,Contexto socioeconômico,0.278294,8.295892,False
+Ocorrência,HISTORICO,Indisponível,201,Histórico educacional,0.797649,23.77774,False
+Ocorrência,HISTORICO,Indisponível,201,Infraestrutura básica,0.010739,0.320127,False
+Ocorrência,HISTORICO,Indisponível,201,Infraestrutura física,0.047876,1.427185,False
+Ocorrência,HISTORICO,Indisponível,201,Infraestrutura pedagógica,0.020127,0.599988,False
+Ocorrência,HISTORICO,Indisponível,201,Infraestrutura tecnológica,0.137698,4.104742,False
+Ocorrência,HISTORICO,Indisponível,201,Porte escolar,0.739054,22.031038,False
+Ocorrência,HISTORICO,Indisponível,201,Recursos humanos,0.101891,3.03734,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Acessibilidade,0.018258,0.626386,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Características administrativas,0.244442,8.386085,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Características territoriais,0.493856,16.942743,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Condições de ensino,0.084416,2.896049,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Contexto educacional,0.217216,7.452039,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Contexto socioeconômico,0.16895,5.796173,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Histórico educacional,0.898657,30.830267,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Infraestrutura básica,0.003765,0.129164,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Infraestrutura física,0.049218,1.68853,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Infraestrutura pedagógica,0.005629,0.193127,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Infraestrutura tecnológica,0.171001,5.866537,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Porte escolar,0.39439,13.530345,False
+Ocorrência,INSE_ESCOLAR,Disponível,3296,Recursos humanos,0.165055,5.662562,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Acessibilidade,0.011297,0.316723,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Características administrativas,0.583771,16.367056,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Características territoriais,0.250819,7.032144,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Condições de ensino,0.048804,1.368306,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Contexto educacional,0.408516,11.453457,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Contexto socioeconômico,0.323314,9.064679,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Histórico educacional,1.148394,32.197231,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Infraestrutura básica,0.008336,0.233714,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Infraestrutura física,0.051067,1.431743,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Infraestrutura pedagógica,0.011718,0.328528,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Infraestrutura tecnológica,0.137843,3.864671,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Porte escolar,0.487692,13.673308,False
+Ocorrência,INSE_ESCOLAR,Indisponível,1704,Recursos humanos,0.095176,2.668431,False
+Ocorrência,RISCO_REAL,Alto,400,Acessibilidade,0.015266,0.486684,False
+Ocorrência,RISCO_REAL,Alto,400,Características administrativas,0.241907,7.712261,False
+Ocorrência,RISCO_REAL,Alto,400,Características territoriais,0.375113,11.958996,False
+Ocorrência,RISCO_REAL,Alto,400,Condições de ensino,0.072255,2.303567,False
+Ocorrência,RISCO_REAL,Alto,400,Contexto educacional,0.283475,9.037475,False
+Ocorrência,RISCO_REAL,Alto,400,Contexto socioeconômico,0.175903,5.607982,False
+Ocorrência,RISCO_REAL,Alto,400,Histórico educacional,1.085077,34.593418,False
+Ocorrência,RISCO_REAL,Alto,400,Infraestrutura básica,0.012417,0.395852,False
+Ocorrência,RISCO_REAL,Alto,400,Infraestrutura física,0.051416,1.639205,False
+Ocorrência,RISCO_REAL,Alto,400,Infraestrutura pedagógica,0.007906,0.252055,False
+Ocorrência,RISCO_REAL,Alto,400,Infraestrutura tecnológica,0.177941,5.672933,False
+Ocorrência,RISCO_REAL,Alto,400,Porte escolar,0.482323,15.376984,False
+Ocorrência,RISCO_REAL,Alto,400,Recursos humanos,0.155659,4.96259,False
+Ocorrência,RISCO_REAL,Baixo,2969,Acessibilidade,0.015071,0.463081,False
+Ocorrência,RISCO_REAL,Baixo,2969,Características administrativas,0.421808,12.960339,False
+Ocorrência,RISCO_REAL,Baixo,2969,Características territoriais,0.374837,11.517142,False
+Ocorrência,RISCO_REAL,Baixo,2969,Condições de ensino,0.067466,2.072953,False
+Ocorrência,RISCO_REAL,Baixo,2969,Contexto educacional,0.324677,9.975928,False
+Ocorrência,RISCO_REAL,Baixo,2969,Contexto socioeconômico,0.251615,7.731044,False
+Ocorrência,RISCO_REAL,Baixo,2969,Histórico educacional,1.021839,31.396749,False
+Ocorrência,RISCO_REAL,Baixo,2969,Infraestrutura básica,0.004897,0.150457,False
+Ocorrência,RISCO_REAL,Baixo,2969,Infraestrutura física,0.049863,1.532076,False
+Ocorrência,RISCO_REAL,Baixo,2969,Infraestrutura pedagógica,0.008829,0.271267,False
+Ocorrência,RISCO_REAL,Baixo,2969,Infraestrutura tecnológica,0.152701,4.691833,False
+Ocorrência,RISCO_REAL,Baixo,2969,Porte escolar,0.435626,13.384931,False
+Ocorrência,RISCO_REAL,Baixo,2969,Recursos humanos,0.125374,3.852196,False
+Ocorrência,RISCO_REAL,Médio,1631,Acessibilidade,0.01752,0.599377,False
+Ocorrência,RISCO_REAL,Médio,1631,Características administrativas,0.276713,9.466526,False
+Ocorrência,RISCO_REAL,Médio,1631,Características territoriais,0.48572,16.616798,False
+Ocorrência,RISCO_REAL,Médio,1631,Condições de ensino,0.081046,2.772641,False
+Ocorrência,RISCO_REAL,Médio,1631,Contexto educacional,0.205211,7.02042,False
+Ocorrência,RISCO_REAL,Médio,1631,Contexto socioeconômico,0.178039,6.090818,False
+Ocorrência,RISCO_REAL,Médio,1631,Histórico educacional,0.889617,30.434391,False
+Ocorrência,RISCO_REAL,Médio,1631,Infraestrutura básica,0.004358,0.149106,False
+Ocorrência,RISCO_REAL,Médio,1631,Infraestrutura física,0.049437,1.691259,False
+Ocorrência,RISCO_REAL,Médio,1631,Infraestrutura pedagógica,0.005608,0.191855,False
+Ocorrência,RISCO_REAL,Médio,1631,Infraestrutura tecnológica,0.16797,5.746381,False
+Ocorrência,RISCO_REAL,Médio,1631,Porte escolar,0.395238,13.521346,False
+Ocorrência,RISCO_REAL,Médio,1631,Recursos humanos,0.166588,5.699081,False
+Magnitude,REDE,Estadual,3443,Acessibilidade,0.021454,0.402216,False
+Magnitude,REDE,Estadual,3443,Características administrativas,0.030444,0.570741,False
+Magnitude,REDE,Estadual,3443,Características territoriais,0.619552,11.615011,False
+Magnitude,REDE,Estadual,3443,Condições de ensino,0.219364,4.112504,False
+Magnitude,REDE,Estadual,3443,Contexto educacional,1.363845,25.56859,False
+Magnitude,REDE,Estadual,3443,Contexto socioeconômico,0.497086,9.319083,False
+Magnitude,REDE,Estadual,3443,Histórico educacional,1.377753,25.829336,False
+Magnitude,REDE,Estadual,3443,Infraestrutura básica,0.086816,1.627569,False
+Magnitude,REDE,Estadual,3443,Infraestrutura física,0.189175,3.546547,False
+Magnitude,REDE,Estadual,3443,Infraestrutura pedagógica,0.023756,0.445356,False
+Magnitude,REDE,Estadual,3443,Infraestrutura tecnológica,0.162281,3.042356,False
+Magnitude,REDE,Estadual,3443,Porte escolar,0.542036,10.161787,False
+Magnitude,REDE,Estadual,3443,Recursos humanos,0.200501,3.758888,False
+Magnitude,REDE,Federal,103,Acessibilidade,0.023508,0.392878,False
+Magnitude,REDE,Federal,103,Características administrativas,0.418091,6.987274,False
+Magnitude,REDE,Federal,103,Características territoriais,0.487406,8.145683,False
+Magnitude,REDE,Federal,103,Condições de ensino,0.316229,5.284928,False
+Magnitude,REDE,Federal,103,Contexto educacional,1.419002,23.714838,False
+Magnitude,REDE,Federal,103,Contexto socioeconômico,0.462292,7.72597,False
+Magnitude,REDE,Federal,103,Histórico educacional,1.773699,29.642651,False
+Magnitude,REDE,Federal,103,Infraestrutura básica,0.058735,0.981596,False
+Magnitude,REDE,Federal,103,Infraestrutura física,0.282153,4.715428,False
+Magnitude,REDE,Federal,103,Infraestrutura pedagógica,0.023453,0.39196,False
+Magnitude,REDE,Federal,103,Infraestrutura tecnológica,0.208965,3.49229,False
+Magnitude,REDE,Federal,103,Porte escolar,0.297423,4.97063,False
+Magnitude,REDE,Federal,103,Recursos humanos,0.21265,3.55388,False
+Magnitude,REDE,Municipal,33,Acessibilidade,0.078187,0.611404,True
+Magnitude,REDE,Municipal,33,Características administrativas,0.240506,1.880689,True
+Magnitude,REDE,Municipal,33,Características territoriais,0.391154,3.05872,True
+Magnitude,REDE,Municipal,33,Condições de ensino,0.709529,5.548325,True
+Magnitude,REDE,Municipal,33,Contexto educacional,4.218097,32.984383,True
+Magnitude,REDE,Municipal,33,Contexto socioeconômico,0.424289,3.317825,True
+Magnitude,REDE,Municipal,33,Histórico educacional,2.660906,20.80757,True
+Magnitude,REDE,Municipal,33,Infraestrutura básica,0.175088,1.369142,True
+Magnitude,REDE,Municipal,33,Infraestrutura física,0.323093,2.526504,True
+Magnitude,REDE,Municipal,33,Infraestrutura pedagógica,0.074216,0.580346,True
+Magnitude,REDE,Municipal,33,Infraestrutura tecnológica,0.536309,4.19379,True
+Magnitude,REDE,Municipal,33,Porte escolar,2.739313,21.420689,True
+Magnitude,REDE,Municipal,33,Recursos humanos,0.217476,1.700606,True
+Magnitude,REDE,Privada,1421,Acessibilidade,0.027022,0.428772,False
+Magnitude,REDE,Privada,1421,Características administrativas,0.18327,2.908089,False
+Magnitude,REDE,Privada,1421,Características territoriais,0.312428,4.957533,False
+Magnitude,REDE,Privada,1421,Condições de ensino,0.246211,3.90682,False
+Magnitude,REDE,Privada,1421,Contexto educacional,1.635188,25.946787,False
+Magnitude,REDE,Privada,1421,Contexto socioeconômico,0.414304,6.574077,False
+Magnitude,REDE,Privada,1421,Histórico educacional,1.848032,29.324141,False
+Magnitude,REDE,Privada,1421,Infraestrutura básica,0.063018,0.999959,False
+Magnitude,REDE,Privada,1421,Infraestrutura física,0.254223,4.033946,False
+Magnitude,REDE,Privada,1421,Infraestrutura pedagógica,0.041601,0.66012,False
+Magnitude,REDE,Privada,1421,Infraestrutura tecnológica,0.144506,2.292987,False
+Magnitude,REDE,Privada,1421,Porte escolar,0.972803,15.436218,False
+Magnitude,REDE,Privada,1421,Recursos humanos,0.159477,2.530551,False
+Magnitude,LOCALIZACAO,Rural,637,Acessibilidade,0.036005,0.421545,False
+Magnitude,LOCALIZACAO,Rural,637,Características administrativas,0.065221,0.763607,False
+Magnitude,LOCALIZACAO,Rural,637,Características territoriais,0.775282,9.077019,False
+Magnitude,LOCALIZACAO,Rural,637,Condições de ensino,0.389169,4.556406,False
+Magnitude,LOCALIZACAO,Rural,637,Contexto educacional,2.126643,24.8988,False
+Magnitude,LOCALIZACAO,Rural,637,Contexto socioeconômico,0.475012,5.561457,False
+Magnitude,LOCALIZACAO,Rural,637,Histórico educacional,1.710086,20.021738,False
+Magnitude,LOCALIZACAO,Rural,637,Infraestrutura básica,0.284952,3.336222,False
+Magnitude,LOCALIZACAO,Rural,637,Infraestrutura física,0.276053,3.232037,False
+Magnitude,LOCALIZACAO,Rural,637,Infraestrutura pedagógica,0.056922,0.666445,False
+Magnitude,LOCALIZACAO,Rural,637,Infraestrutura tecnológica,0.355843,4.166216,False
+Magnitude,LOCALIZACAO,Rural,637,Porte escolar,1.799706,21.071011,False
+Magnitude,LOCALIZACAO,Rural,637,Recursos humanos,0.190253,2.227484,False
+Magnitude,LOCALIZACAO,Urbana,4363,Acessibilidade,0.021621,0.411606,False
+Magnitude,LOCALIZACAO,Urbana,4363,Características administrativas,0.085881,1.634951,False
+Magnitude,LOCALIZACAO,Urbana,4363,Características territoriais,0.49194,9.365258,False
+Magnitude,LOCALIZACAO,Urbana,4363,Condições de ensino,0.20931,3.984718,False
+Magnitude,LOCALIZACAO,Urbana,4363,Contexto educacional,1.363741,25.962078,False
+Magnitude,LOCALIZACAO,Urbana,4363,Contexto socioeconômico,0.471975,8.985177,False
+Magnitude,LOCALIZACAO,Urbana,4363,Histórico educacional,1.501452,28.583729,False
+Magnitude,LOCALIZACAO,Urbana,4363,Infraestrutura básica,0.050142,0.954568,False
+Magnitude,LOCALIZACAO,Urbana,4363,Infraestrutura física,0.200884,3.824313,False
+Magnitude,LOCALIZACAO,Urbana,4363,Infraestrutura pedagógica,0.0251,0.477839,False
+Magnitude,LOCALIZACAO,Urbana,4363,Infraestrutura tecnológica,0.132163,2.516039,False
+Magnitude,LOCALIZACAO,Urbana,4363,Porte escolar,0.509558,9.700665,False
+Magnitude,LOCALIZACAO,Urbana,4363,Recursos humanos,0.189052,3.599053,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Acessibilidade,0.025902,0.48178,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Características administrativas,0.070307,1.307702,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Características territoriais,0.32937,6.126245,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Condições de ensino,0.217275,4.0413,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Contexto educacional,1.459718,27.150604,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Contexto socioeconômico,0.33989,6.321913,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Histórico educacional,1.588084,29.538197,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Infraestrutura básica,0.076746,1.427475,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Infraestrutura física,0.236997,4.408122,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Infraestrutura pedagógica,0.027616,0.513657,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Infraestrutura tecnológica,0.131834,2.452101,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Porte escolar,0.691736,12.866226,False
+Magnitude,NO_REGIAO,Centro-Oeste,381,Recursos humanos,0.180898,3.364686,False
+Magnitude,NO_REGIAO,Nordeste,1253,Acessibilidade,0.021996,0.395055,False
+Magnitude,NO_REGIAO,Nordeste,1253,Características administrativas,0.082969,1.490124,False
+Magnitude,NO_REGIAO,Nordeste,1253,Características territoriais,0.629836,11.311876,False
+Magnitude,NO_REGIAO,Nordeste,1253,Condições de ensino,0.264461,4.749733,False
+Magnitude,NO_REGIAO,Nordeste,1253,Contexto educacional,1.307374,23.480486,False
+Magnitude,NO_REGIAO,Nordeste,1253,Contexto socioeconômico,0.429957,7.722051,False
+Magnitude,NO_REGIAO,Nordeste,1253,Histórico educacional,1.521579,27.327606,False
+Magnitude,NO_REGIAO,Nordeste,1253,Infraestrutura básica,0.081161,1.457646,False
+Magnitude,NO_REGIAO,Nordeste,1253,Infraestrutura física,0.206877,3.715523,False
+Magnitude,NO_REGIAO,Nordeste,1253,Infraestrutura pedagógica,0.032367,0.581311,False
+Magnitude,NO_REGIAO,Nordeste,1253,Infraestrutura tecnológica,0.192335,3.454347,False
+Magnitude,NO_REGIAO,Nordeste,1253,Porte escolar,0.612226,10.995606,False
+Magnitude,NO_REGIAO,Nordeste,1253,Recursos humanos,0.184779,3.318629,False
+Magnitude,NO_REGIAO,Norte,429,Acessibilidade,0.035419,0.449123,False
+Magnitude,NO_REGIAO,Norte,429,Características administrativas,0.058328,0.739615,False
+Magnitude,NO_REGIAO,Norte,429,Características territoriais,1.03069,13.069344,False
+Magnitude,NO_REGIAO,Norte,429,Condições de ensino,0.365125,4.629855,False
+Magnitude,NO_REGIAO,Norte,429,Contexto educacional,1.880842,23.849432,False
+Magnitude,NO_REGIAO,Norte,429,Contexto socioeconômico,0.486468,6.168509,False
+Magnitude,NO_REGIAO,Norte,429,Histórico educacional,1.609229,20.405331,False
+Magnitude,NO_REGIAO,Norte,429,Infraestrutura básica,0.284303,3.60501,False
+Magnitude,NO_REGIAO,Norte,429,Infraestrutura física,0.296579,3.760675,False
+Magnitude,NO_REGIAO,Norte,429,Infraestrutura pedagógica,0.044305,0.561792,False
+Magnitude,NO_REGIAO,Norte,429,Infraestrutura tecnológica,0.295941,3.75259,False
+Magnitude,NO_REGIAO,Norte,429,Porte escolar,1.317755,16.709377,False
+Magnitude,NO_REGIAO,Norte,429,Recursos humanos,0.181334,2.299343,False
+Magnitude,NO_REGIAO,Sudeste,2147,Acessibilidade,0.02062,0.390719,False
+Magnitude,NO_REGIAO,Sudeste,2147,Características administrativas,0.09157,1.735159,False
+Magnitude,NO_REGIAO,Sudeste,2147,Características territoriais,0.313427,5.939111,False
+Magnitude,NO_REGIAO,Sudeste,2147,Condições de ensino,0.199505,3.780417,False
+Magnitude,NO_REGIAO,Sudeste,2147,Contexto educacional,1.474689,27.943792,False
+Magnitude,NO_REGIAO,Sudeste,2147,Contexto socioeconômico,0.464133,8.794838,False
+Magnitude,NO_REGIAO,Sudeste,2147,Histórico educacional,1.554647,29.458916,False
+Magnitude,NO_REGIAO,Sudeste,2147,Infraestrutura básica,0.05137,0.973401,False
+Magnitude,NO_REGIAO,Sudeste,2147,Infraestrutura física,0.192052,3.639176,False
+Magnitude,NO_REGIAO,Sudeste,2147,Infraestrutura pedagógica,0.026055,0.493723,False
+Magnitude,NO_REGIAO,Sudeste,2147,Infraestrutura tecnológica,0.131738,2.496293,False
+Magnitude,NO_REGIAO,Sudeste,2147,Porte escolar,0.567648,10.756335,False
+Magnitude,NO_REGIAO,Sudeste,2147,Recursos humanos,0.189885,3.598114,False
+Magnitude,NO_REGIAO,Sul,790,Acessibilidade,0.025787,0.440938,False
+Magnitude,NO_REGIAO,Sul,790,Características administrativas,0.080852,1.382515,False
+Magnitude,NO_REGIAO,Sul,790,Características territoriais,0.772685,13.212328,False
+Magnitude,NO_REGIAO,Sul,790,Condições de ensino,0.205053,3.506253,False
+Magnitude,NO_REGIAO,Sul,790,Contexto educacional,1.439677,24.617397,False
+Magnitude,NO_REGIAO,Sul,790,Contexto socioeconômico,0.61821,10.57093,False
+Magnitude,NO_REGIAO,Sul,790,Histórico educacional,1.392879,23.817186,False
+Magnitude,NO_REGIAO,Sul,790,Infraestrutura básica,0.046951,0.802835,False
+Magnitude,NO_REGIAO,Sul,790,Infraestrutura física,0.206612,3.532912,False
+Magnitude,NO_REGIAO,Sul,790,Infraestrutura pedagógica,0.024994,0.427386,False
+Magnitude,NO_REGIAO,Sul,790,Infraestrutura tecnológica,0.129461,2.213684,False
+Magnitude,NO_REGIAO,Sul,790,Porte escolar,0.70239,12.010332,False
+Magnitude,NO_REGIAO,Sul,790,Recursos humanos,0.202658,3.465296,False
+Magnitude,HISTORICO,Disponível,4799,Acessibilidade,0.022585,0.413891,False
+Magnitude,HISTORICO,Disponível,4799,Características administrativas,0.083231,1.525282,False
+Magnitude,HISTORICO,Disponível,4799,Características territoriais,0.520533,9.539176,False
+Magnitude,HISTORICO,Disponível,4799,Condições de ensino,0.216064,3.959542,False
+Magnitude,HISTORICO,Disponível,4799,Contexto educacional,1.424593,26.106787,False
+Magnitude,HISTORICO,Disponível,4799,Contexto socioeconômico,0.47474,8.699986,False
+Magnitude,HISTORICO,Disponível,4799,Histórico educacional,1.509793,27.668142,False
+Magnitude,HISTORICO,Disponível,4799,Infraestrutura básica,0.069376,1.271365,False
+Magnitude,HISTORICO,Disponível,4799,Infraestrutura física,0.20571,3.769799,False
+Magnitude,HISTORICO,Disponível,4799,Infraestrutura pedagógica,0.025208,0.461959,False
+Magnitude,HISTORICO,Disponível,4799,Infraestrutura tecnológica,0.151108,2.769181,False
+Magnitude,HISTORICO,Disponível,4799,Porte escolar,0.571093,10.465736,False
+Magnitude,HISTORICO,Disponível,4799,Recursos humanos,0.182756,3.349152,False
+Magnitude,HISTORICO,Indisponível,201,Acessibilidade,0.044183,0.408952,False
+Magnitude,HISTORICO,Indisponível,201,Características administrativas,0.083665,0.774381,False
+Magnitude,HISTORICO,Indisponível,201,Características territoriais,0.707219,6.545865,False
+Magnitude,HISTORICO,Indisponível,201,Condições de ensino,0.618058,5.720612,False
+Magnitude,HISTORICO,Indisponível,201,Contexto educacional,2.32862,21.5532,False
+Magnitude,HISTORICO,Indisponível,201,Contexto socioeconômico,0.415583,3.846546,False
+Magnitude,HISTORICO,Indisponível,201,Histórico educacional,1.963492,18.173656,False
+Magnitude,HISTORICO,Indisponível,201,Infraestrutura básica,0.335067,3.101305,False
+Magnitude,HISTORICO,Indisponível,201,Infraestrutura física,0.323886,2.997821,False
+Magnitude,HISTORICO,Indisponível,201,Infraestrutura pedagógica,0.123368,1.141868,False
+Magnitude,HISTORICO,Indisponível,201,Infraestrutura tecnológica,0.388702,3.597744,False
+Magnitude,HISTORICO,Indisponível,201,Porte escolar,3.129048,28.96179,False
+Magnitude,HISTORICO,Indisponível,201,Recursos humanos,0.343166,3.176271,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Acessibilidade,0.019236,0.40157,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Características administrativas,0.04096,0.855077,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Características territoriais,0.595064,12.42255,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Condições de ensino,0.196597,4.104166,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Contexto educacional,1.230372,25.685251,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Contexto socioeconômico,0.4987,10.41085,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Histórico educacional,1.325462,27.67033,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Infraestrutura básica,0.049869,1.041063,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Infraestrutura física,0.175644,3.666744,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Infraestrutura pedagógica,0.018022,0.376229,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Infraestrutura tecnológica,0.131017,2.735119,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Porte escolar,0.310899,6.490335,False
+Magnitude,INSE_ESCOLAR,Disponível,3296,Recursos humanos,0.198348,4.140714,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Acessibilidade,0.031611,0.428512,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Características administrativas,0.165047,2.237346,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Características territoriais,0.398391,5.4005,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Condições de ensino,0.301136,4.08213,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Contexto educacional,1.906906,25.849575,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Contexto socioeconômico,0.421418,5.712647,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Histórico educacional,1.919858,26.025148,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Infraestrutura básica,0.138448,1.876765,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Infraestrutura física,0.277806,3.765872,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Infraestrutura pedagógica,0.050687,0.687096,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Infraestrutura tecnológica,0.217996,2.955106,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Porte escolar,1.37611,18.654236,False
+Magnitude,INSE_ESCOLAR,Indisponível,1704,Recursos humanos,0.171519,2.325073,False
+Magnitude,RISCO_REAL,Alto,400,Acessibilidade,0.031699,0.464934,False
+Magnitude,RISCO_REAL,Alto,400,Características administrativas,0.049439,0.725117,False
+Magnitude,RISCO_REAL,Alto,400,Características territoriais,0.597351,8.761337,False
+Magnitude,RISCO_REAL,Alto,400,Condições de ensino,0.368601,5.406268,False
+Magnitude,RISCO_REAL,Alto,400,Contexto educacional,2.045834,30.006214,False
+Magnitude,RISCO_REAL,Alto,400,Contexto socioeconômico,0.575207,8.436551,False
+Magnitude,RISCO_REAL,Alto,400,Histórico educacional,1.471964,21.589264,False
+Magnitude,RISCO_REAL,Alto,400,Infraestrutura básica,0.1811,2.656197,False
+Magnitude,RISCO_REAL,Alto,400,Infraestrutura física,0.215808,3.165259,False
+Magnitude,RISCO_REAL,Alto,400,Infraestrutura pedagógica,0.034415,0.504767,False
+Magnitude,RISCO_REAL,Alto,400,Infraestrutura tecnológica,0.290734,4.264184,False
+Magnitude,RISCO_REAL,Alto,400,Porte escolar,0.733833,10.763109,False
+Magnitude,RISCO_REAL,Alto,400,Recursos humanos,0.222049,3.256796,False
+Magnitude,RISCO_REAL,Baixo,2969,Acessibilidade,0.025895,0.425392,False
+Magnitude,RISCO_REAL,Baixo,2969,Características administrativas,0.102919,1.69068,False
+Magnitude,RISCO_REAL,Baixo,2969,Características territoriais,0.500722,8.225521,False
+Magnitude,RISCO_REAL,Baixo,2969,Condições de ensino,0.228846,3.75933,False
+Magnitude,RISCO_REAL,Baixo,2969,Contexto educacional,1.535716,25.227711,False
+Magnitude,RISCO_REAL,Baixo,2969,Contexto socioeconômico,0.432424,7.103581,False
+Magnitude,RISCO_REAL,Baixo,2969,Histórico educacional,1.688382,27.735609,False
+Magnitude,RISCO_REAL,Baixo,2969,Infraestrutura básica,0.078404,1.287968,False
+Magnitude,RISCO_REAL,Baixo,2969,Infraestrutura física,0.231542,3.803611,False
+Magnitude,RISCO_REAL,Baixo,2969,Infraestrutura pedagógica,0.033523,0.550691,False
+Magnitude,RISCO_REAL,Baixo,2969,Infraestrutura tecnológica,0.156826,2.576239,False
+Magnitude,RISCO_REAL,Baixo,2969,Porte escolar,0.896439,14.726106,False
+Magnitude,RISCO_REAL,Baixo,2969,Recursos humanos,0.175778,2.887559,False
+Magnitude,RISCO_REAL,Médio,1631,Acessibilidade,0.016986,0.366549,False
+Magnitude,RISCO_REAL,Médio,1631,Características administrativas,0.055735,1.202742,False
+Magnitude,RISCO_REAL,Médio,1631,Características territoriais,0.560764,12.101148,False
+Magnitude,RISCO_REAL,Médio,1631,Condições de ensino,0.204927,4.422278,False
+Magnitude,RISCO_REAL,Médio,1631,Contexto educacional,1.181362,25.493504,False
+Magnitude,RISCO_REAL,Médio,1631,Contexto socioeconômico,0.51984,11.218019,False
+Magnitude,RISCO_REAL,Médio,1631,Histórico educacional,1.249888,26.972279,False
+Magnitude,RISCO_REAL,Médio,1631,Infraestrutura básica,0.058284,1.257753,False
+Magnitude,RISCO_REAL,Médio,1631,Infraestrutura física,0.170775,3.685275,False
+Magnitude,RISCO_REAL,Médio,1631,Infraestrutura pedagógica,0.019911,0.429682,False
+Magnitude,RISCO_REAL,Médio,1631,Infraestrutura tecnológica,0.135737,2.929181,False
+Magnitude,RISCO_REAL,Médio,1631,Porte escolar,0.254172,5.484979,False
+Magnitude,RISCO_REAL,Médio,1631,Recursos humanos,0.205592,4.436618,False
+Risco baixo,REDE,Estadual,3443,Acessibilidade,0.018892,0.912351,False
+Risco baixo,REDE,Estadual,3443,Características administrativas,0.142102,6.862637,False
+Risco baixo,REDE,Estadual,3443,Características territoriais,0.386898,18.68483,False
+Risco baixo,REDE,Estadual,3443,Condições de ensino,0.065904,3.182743,False
+Risco baixo,REDE,Estadual,3443,Contexto educacional,0.208344,10.061769,False
+Risco baixo,REDE,Estadual,3443,Contexto socioeconômico,0.10093,4.874323,False
+Risco baixo,REDE,Estadual,3443,Histórico educacional,0.645708,31.183773,False
+Risco baixo,REDE,Estadual,3443,Infraestrutura básica,0.00545,0.263178,False
+Risco baixo,REDE,Estadual,3443,Infraestrutura física,0.060559,2.924643,False
+Risco baixo,REDE,Estadual,3443,Infraestrutura pedagógica,0.010045,0.48511,False
+Risco baixo,REDE,Estadual,3443,Infraestrutura tecnológica,0.137557,6.643186,False
+Risco baixo,REDE,Estadual,3443,Porte escolar,0.156551,7.560442,False
+Risco baixo,REDE,Estadual,3443,Recursos humanos,0.131715,6.36102,False
+Risco baixo,REDE,Federal,103,Acessibilidade,0.025076,1.412842,False
+Risco baixo,REDE,Federal,103,Características administrativas,0.070935,3.99666,False
+Risco baixo,REDE,Federal,103,Características territoriais,0.206763,11.649647,False
+Risco baixo,REDE,Federal,103,Condições de ensino,0.094951,5.349815,False
+Risco baixo,REDE,Federal,103,Contexto educacional,0.195992,11.042785,False
+Risco baixo,REDE,Federal,103,Contexto socioeconômico,0.094117,5.302825,False
+Risco baixo,REDE,Federal,103,Histórico educacional,0.589755,33.228539,False
+Risco baixo,REDE,Federal,103,Infraestrutura básica,0.00238,0.134082,False
+Risco baixo,REDE,Federal,103,Infraestrutura física,0.090477,5.097723,False
+Risco baixo,REDE,Federal,103,Infraestrutura pedagógica,0.013556,0.763774,False
+Risco baixo,REDE,Federal,103,Infraestrutura tecnológica,0.151339,8.526882,False
+Risco baixo,REDE,Federal,103,Porte escolar,0.097662,5.502575,False
+Risco baixo,REDE,Federal,103,Recursos humanos,0.141843,7.991847,False
+Risco baixo,REDE,Municipal,33,Acessibilidade,0.022253,0.9957,True
+Risco baixo,REDE,Municipal,33,Características administrativas,0.131008,5.861817,True
+Risco baixo,REDE,Municipal,33,Características territoriais,0.20329,9.095953,True
+Risco baixo,REDE,Municipal,33,Condições de ensino,0.051893,2.321889,True
+Risco baixo,REDE,Municipal,33,Contexto educacional,0.291876,13.059646,True
+Risco baixo,REDE,Municipal,33,Contexto socioeconômico,0.127821,5.719223,True
+Risco baixo,REDE,Municipal,33,Histórico educacional,0.738421,33.039795,True
+Risco baixo,REDE,Municipal,33,Infraestrutura básica,0.009858,0.441096,True
+Risco baixo,REDE,Municipal,33,Infraestrutura física,0.057017,2.551145,True
+Risco baixo,REDE,Municipal,33,Infraestrutura pedagógica,0.01589,0.710996,True
+Risco baixo,REDE,Municipal,33,Infraestrutura tecnológica,0.132591,5.932646,True
+Risco baixo,REDE,Municipal,33,Porte escolar,0.352927,15.791303,True
+Risco baixo,REDE,Municipal,33,Recursos humanos,0.100098,4.478787,True
+Risco baixo,REDE,Privada,1421,Acessibilidade,0.015181,0.616681,False
+Risco baixo,REDE,Privada,1421,Características administrativas,0.397734,16.156431,False
+Risco baixo,REDE,Privada,1421,Características territoriais,0.155986,6.33633,False
+Risco baixo,REDE,Privada,1421,Condições de ensino,0.048089,1.953425,False
+Risco baixo,REDE,Privada,1421,Contexto educacional,0.329467,13.383365,False
+Risco baixo,REDE,Privada,1421,Contexto socioeconômico,0.144671,5.876713,False
+Risco baixo,REDE,Privada,1421,Histórico educacional,0.918046,37.292137,False
+Risco baixo,REDE,Privada,1421,Infraestrutura básica,0.003329,0.135212,False
+Risco baixo,REDE,Privada,1421,Infraestrutura física,0.076459,3.105871,False
+Risco baixo,REDE,Privada,1421,Infraestrutura pedagógica,0.011853,0.481489,False
+Risco baixo,REDE,Privada,1421,Infraestrutura tecnológica,0.12123,4.924523,False
+Risco baixo,REDE,Privada,1421,Porte escolar,0.149853,6.087201,False
+Risco baixo,REDE,Privada,1421,Recursos humanos,0.08987,3.650623,False
+Risco baixo,LOCALIZACAO,Rural,637,Acessibilidade,0.016388,0.768415,False
+Risco baixo,LOCALIZACAO,Rural,637,Características administrativas,0.132656,6.220176,False
+Risco baixo,LOCALIZACAO,Rural,637,Características territoriais,0.356323,16.70783,False
+Risco baixo,LOCALIZACAO,Rural,637,Condições de ensino,0.060164,2.82105,False
+Risco baixo,LOCALIZACAO,Rural,637,Contexto educacional,0.250399,11.741108,False
+Risco baixo,LOCALIZACAO,Rural,637,Contexto socioeconômico,0.089788,4.21014,False
+Risco baixo,LOCALIZACAO,Rural,637,Histórico educacional,0.635543,29.800304,False
+Risco baixo,LOCALIZACAO,Rural,637,Infraestrutura básica,0.016939,0.794278,False
+Risco baixo,LOCALIZACAO,Rural,637,Infraestrutura física,0.074573,3.496713,False
+Risco baixo,LOCALIZACAO,Rural,637,Infraestrutura pedagógica,0.014975,0.702179,False
+Risco baixo,LOCALIZACAO,Rural,637,Infraestrutura tecnológica,0.138116,6.476178,False
+Risco baixo,LOCALIZACAO,Rural,637,Porte escolar,0.254297,11.923891,False
+Risco baixo,LOCALIZACAO,Rural,637,Recursos humanos,0.09251,4.337739,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Acessibilidade,0.01822,0.834547,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Características administrativas,0.224974,10.304597,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Características territoriais,0.310514,14.222619,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Condições de ensino,0.061519,2.817792,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Contexto educacional,0.241994,11.084136,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Contexto socioeconômico,0.116846,5.351934,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Histórico educacional,0.735271,33.677952,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Infraestrutura básica,0.003042,0.139338,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Infraestrutura física,0.064371,2.948422,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Infraestrutura pedagógica,0.010041,0.459919,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Infraestrutura tecnológica,0.132446,6.066486,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Porte escolar,0.140193,6.42133,False
+Risco baixo,LOCALIZACAO,Urbana,4363,Recursos humanos,0.12381,5.670927,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Acessibilidade,0.021394,1.018044,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Características administrativas,0.164581,7.831606,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Características territoriais,0.322959,15.368016,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Condições de ensino,0.059272,2.820477,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Contexto educacional,0.239073,11.376325,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Contexto socioeconômico,0.092559,4.404436,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Histórico educacional,0.744486,35.426403,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Infraestrutura básica,0.003881,0.184663,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Infraestrutura física,0.071062,3.381475,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Infraestrutura pedagógica,0.009856,0.469003,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Infraestrutura tecnológica,0.123541,5.878722,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Porte escolar,0.13804,6.568655,False
+Risco baixo,NO_REGIAO,Centro-Oeste,381,Recursos humanos,0.110795,5.272164,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Acessibilidade,0.014277,0.740225,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Características administrativas,0.183724,9.525431,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Características territoriais,0.192522,9.981537,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Condições de ensino,0.075234,3.900623,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Contexto educacional,0.222676,11.544941,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Contexto socioeconômico,0.076348,3.958384,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Histórico educacional,0.730642,37.881104,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Infraestrutura básica,0.006272,0.325197,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Infraestrutura física,0.062324,3.231292,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Infraestrutura pedagógica,0.0106,0.54955,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Infraestrutura tecnológica,0.115472,5.986784,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Porte escolar,0.139787,7.247427,False
+Risco baixo,NO_REGIAO,Nordeste,1253,Recursos humanos,0.098898,5.127499,False
+Risco baixo,NO_REGIAO,Norte,429,Acessibilidade,0.015182,0.701117,False
+Risco baixo,NO_REGIAO,Norte,429,Características administrativas,0.12941,5.976171,False
+Risco baixo,NO_REGIAO,Norte,429,Características territoriais,0.464541,21.452621,False
+Risco baixo,NO_REGIAO,Norte,429,Condições de ensino,0.059255,2.736415,False
+Risco baixo,NO_REGIAO,Norte,429,Contexto educacional,0.256831,11.860525,False
+Risco baixo,NO_REGIAO,Norte,429,Contexto socioeconômico,0.068321,3.155059,False
+Risco baixo,NO_REGIAO,Norte,429,Histórico educacional,0.635228,29.334974,False
+Risco baixo,NO_REGIAO,Norte,429,Infraestrutura básica,0.015918,0.735108,False
+Risco baixo,NO_REGIAO,Norte,429,Infraestrutura física,0.080987,3.739982,False
+Risco baixo,NO_REGIAO,Norte,429,Infraestrutura pedagógica,0.010096,0.466243,False
+Risco baixo,NO_REGIAO,Norte,429,Infraestrutura tecnológica,0.140956,6.509375,False
+Risco baixo,NO_REGIAO,Norte,429,Porte escolar,0.164778,7.609476,False
+Risco baixo,NO_REGIAO,Norte,429,Recursos humanos,0.123926,5.72293,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Acessibilidade,0.016376,0.746638,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Características administrativas,0.265915,12.124002,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Características territoriais,0.213454,9.732115,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Condições de ensino,0.054363,2.478583,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Contexto educacional,0.241294,11.001432,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Contexto socioeconômico,0.141767,6.463639,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Histórico educacional,0.769864,35.100807,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Infraestrutura básica,0.002913,0.132816,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Infraestrutura física,0.063368,2.889163,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Infraestrutura pedagógica,0.011063,0.504378,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Infraestrutura tecnológica,0.134599,6.136836,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Porte escolar,0.161824,7.378127,False
+Risco baixo,NO_REGIAO,Sudeste,2147,Recursos humanos,0.116496,5.311473,False
+Risco baixo,NO_REGIAO,Sul,790,Acessibilidade,0.028127,1.095371,False
+Risco baixo,NO_REGIAO,Sul,790,Características administrativas,0.185717,7.232401,False
+Risco baixo,NO_REGIAO,Sul,790,Características territoriais,0.708735,27.600407,False
+Risco baixo,NO_REGIAO,Sul,790,Condições de ensino,0.060436,2.353567,False
+Risco baixo,NO_REGIAO,Sul,790,Contexto educacional,0.274663,10.696242,False
+Risco baixo,NO_REGIAO,Sul,790,Contexto socioeconômico,0.129596,5.046882,False
+Risco baixo,NO_REGIAO,Sul,790,Histórico educacional,0.618069,24.069584,False
+Risco baixo,NO_REGIAO,Sul,790,Infraestrutura básica,0.002078,0.080942,False
+Risco baixo,NO_REGIAO,Sul,790,Infraestrutura física,0.066321,2.58276,False
+Risco baixo,NO_REGIAO,Sul,790,Infraestrutura pedagógica,0.010417,0.405689,False
+Risco baixo,NO_REGIAO,Sul,790,Infraestrutura tecnológica,0.157763,6.143794,False
+Risco baixo,NO_REGIAO,Sul,790,Porte escolar,0.161745,6.298857,False
+Risco baixo,NO_REGIAO,Sul,790,Recursos humanos,0.164175,6.393504,False
+Risco baixo,HISTORICO,Disponível,4799,Acessibilidade,0.018181,0.833614,False
+Risco baixo,HISTORICO,Disponível,4799,Características administrativas,0.209109,9.587918,False
+Risco baixo,HISTORICO,Disponível,4799,Características territoriais,0.321299,14.731988,False
+Risco baixo,HISTORICO,Disponível,4799,Condições de ensino,0.061342,2.812592,False
+Risco baixo,HISTORICO,Disponível,4799,Contexto educacional,0.240797,11.040849,False
+Risco baixo,HISTORICO,Disponível,4799,Contexto socioeconômico,0.113713,5.213906,False
+Risco baixo,HISTORICO,Disponível,4799,Histórico educacional,0.732035,33.5648,False
+Risco baixo,HISTORICO,Disponível,4799,Infraestrutura básica,0.004728,0.216773,False
+Risco baixo,HISTORICO,Disponível,4799,Infraestrutura física,0.06586,3.019768,False
+Risco baixo,HISTORICO,Disponível,4799,Infraestrutura pedagógica,0.010173,0.466453,False
+Risco baixo,HISTORICO,Disponível,4799,Infraestrutura tecnológica,0.134289,6.157347,False
+Risco baixo,HISTORICO,Disponível,4799,Porte escolar,0.148029,6.78735,False
+Risco baixo,HISTORICO,Disponível,4799,Recursos humanos,0.121406,5.566636,False
+Risco baixo,HISTORICO,Indisponível,201,Acessibilidade,0.013353,0.642781,False
+Risco baixo,HISTORICO,Indisponível,201,Características administrativas,0.311204,14.980062,False
+Risco baixo,HISTORICO,Indisponível,201,Características territoriais,0.1982,9.540543,False
+Risco baixo,HISTORICO,Indisponível,201,Condições de ensino,0.061466,2.958742,False
+Risco baixo,HISTORICO,Indisponível,201,Contexto educacional,0.297211,14.306527,False
+Risco baixo,HISTORICO,Indisponível,201,Contexto socioeconômico,0.105886,5.096922,False
+Risco baixo,HISTORICO,Indisponível,201,Histórico educacional,0.49648,23.898514,False
+Risco baixo,HISTORICO,Indisponível,201,Infraestrutura básica,0.006839,0.329192,False
+Risco baixo,HISTORICO,Indisponível,201,Infraestrutura física,0.061159,2.943937,False
+Risco baixo,HISTORICO,Indisponível,201,Infraestrutura pedagógica,0.022526,1.084306,False
+Risco baixo,HISTORICO,Indisponível,201,Infraestrutura tecnológica,0.106406,5.121926,False
+Risco baixo,HISTORICO,Indisponível,201,Porte escolar,0.314712,15.148929,False
+Risco baixo,HISTORICO,Indisponível,201,Recursos humanos,0.08201,3.947616,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Acessibilidade,0.019418,0.944735,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Características administrativas,0.14054,6.837566,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Características territoriais,0.389898,18.969294,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Condições de ensino,0.067498,3.283901,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Contexto educacional,0.205412,9.993688,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Contexto socioeconômico,0.100563,4.89258,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Histórico educacional,0.646605,31.458591,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Infraestrutura básica,0.00392,0.190721,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Infraestrutura física,0.059086,2.874655,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Infraestrutura pedagógica,0.009412,0.457915,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Infraestrutura tecnológica,0.137825,6.705445,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Porte escolar,0.139291,6.77679,False
+Risco baixo,INSE_ESCOLAR,Disponível,3296,Recursos humanos,0.135948,6.614123,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Acessibilidade,0.015218,0.631029,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Características administrativas,0.353781,14.670054,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Características territoriais,0.174089,7.218864,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Condições de ensino,0.049448,2.050445,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Contexto educacional,0.315895,13.099034,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Contexto socioeconômico,0.138226,5.731759,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Histórico educacional,0.869495,36.054863,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Infraestrutura básica,0.006539,0.271146,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Infraestrutura física,0.078408,3.251295,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Infraestrutura pedagógica,0.013102,0.543312,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Infraestrutura tecnológica,0.124162,5.148544,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Porte escolar,0.184593,7.654417,False
+Risco baixo,INSE_ESCOLAR,Indisponível,1704,Recursos humanos,0.088632,3.675238,False
+Risco baixo,RISCO_REAL,Alto,400,Acessibilidade,0.016923,0.805102,False
+Risco baixo,RISCO_REAL,Alto,400,Características administrativas,0.135333,6.438451,False
+Risco baixo,RISCO_REAL,Alto,400,Características territoriais,0.277243,13.189829,False
+Risco baixo,RISCO_REAL,Alto,400,Condições de ensino,0.051548,2.452394,False
+Risco baixo,RISCO_REAL,Alto,400,Contexto educacional,0.243642,11.591242,False
+Risco baixo,RISCO_REAL,Alto,400,Contexto socioeconômico,0.094639,4.502449,False
+Risco baixo,RISCO_REAL,Alto,400,Histórico educacional,0.753161,35.831554,False
+Risco baixo,RISCO_REAL,Alto,400,Infraestrutura básica,0.011017,0.524153,False
+Risco baixo,RISCO_REAL,Alto,400,Infraestrutura física,0.059766,2.843343,False
+Risco baixo,RISCO_REAL,Alto,400,Infraestrutura pedagógica,0.010942,0.520548,False
+Risco baixo,RISCO_REAL,Alto,400,Infraestrutura tecnológica,0.1284,6.108641,False
+Risco baixo,RISCO_REAL,Alto,400,Porte escolar,0.201923,9.606484,False
+Risco baixo,RISCO_REAL,Alto,400,Recursos humanos,0.117411,5.585813,False
+Risco baixo,RISCO_REAL,Baixo,2969,Acessibilidade,0.018084,0.788245,False
+Risco baixo,RISCO_REAL,Baixo,2969,Características administrativas,0.254183,11.079402,False
+Risco baixo,RISCO_REAL,Baixo,2969,Características territoriais,0.29256,12.752217,False
+Risco baixo,RISCO_REAL,Baixo,2969,Condições de ensino,0.0623,2.715544,False
+Risco baixo,RISCO_REAL,Baixo,2969,Contexto educacional,0.272771,11.889628,False
+Risco baixo,RISCO_REAL,Baixo,2969,Contexto socioeconômico,0.122445,5.337161,False
+Risco baixo,RISCO_REAL,Baixo,2969,Histórico educacional,0.779741,33.987602,False
+Risco baixo,RISCO_REAL,Baixo,2969,Infraestrutura básica,0.004268,0.18602,False
+Risco baixo,RISCO_REAL,Baixo,2969,Infraestrutura física,0.071179,3.102558,False
+Risco baixo,RISCO_REAL,Baixo,2969,Infraestrutura pedagógica,0.01117,0.48686,False
+Risco baixo,RISCO_REAL,Baixo,2969,Infraestrutura tecnológica,0.137389,5.988562,False
+Risco baixo,RISCO_REAL,Baixo,2969,Porte escolar,0.155366,6.772142,False
+Risco baixo,RISCO_REAL,Baixo,2969,Recursos humanos,0.112738,4.914057,False
+Risco baixo,RISCO_REAL,Médio,1631,Acessibilidade,0.018071,0.911996,False
+Risco baixo,RISCO_REAL,Médio,1631,Características administrativas,0.157733,7.960457,False
+Risco baixo,RISCO_REAL,Médio,1631,Características territoriais,0.369248,18.635105,False
+Risco baixo,RISCO_REAL,Médio,1631,Condições de ensino,0.062014,3.12973,False
+Risco baixo,RISCO_REAL,Médio,1631,Contexto educacional,0.188847,9.530672,False
+Risco baixo,RISCO_REAL,Médio,1631,Contexto socioeconômico,0.101532,5.124107,False
+Risco baixo,RISCO_REAL,Médio,1631,Histórico educacional,0.610984,30.835012,False
+Risco baixo,RISCO_REAL,Médio,1631,Infraestrutura básica,0.004283,0.216148,False
+Risco baixo,RISCO_REAL,Médio,1631,Infraestrutura física,0.057093,2.881376,False
+Risco baixo,RISCO_REAL,Médio,1631,Infraestrutura pedagógica,0.009693,0.4892,False
+Risco baixo,RISCO_REAL,Médio,1631,Infraestrutura tecnológica,0.126655,6.391975,False
+Risco baixo,RISCO_REAL,Médio,1631,Porte escolar,0.141999,7.166354,False
+Risco baixo,RISCO_REAL,Médio,1631,Recursos humanos,0.13331,6.727869,False
+Risco médio,REDE,Estadual,3443,Acessibilidade,0.013266,1.208374,False
+Risco médio,REDE,Estadual,3443,Características administrativas,0.010239,0.932677,False
+Risco médio,REDE,Estadual,3443,Características territoriais,0.111604,10.16601,False
+Risco médio,REDE,Estadual,3443,Condições de ensino,0.053127,4.839325,False
+Risco médio,REDE,Estadual,3443,Contexto educacional,0.115333,10.505639,False
+Risco médio,REDE,Estadual,3443,Contexto socioeconômico,0.164945,15.024789,False
+Risco médio,REDE,Estadual,3443,Histórico educacional,0.305624,27.839235,False
+Risco médio,REDE,Estadual,3443,Infraestrutura básica,0.00113,0.102949,False
+Risco médio,REDE,Estadual,3443,Infraestrutura física,0.025397,2.313375,False
+Risco médio,REDE,Estadual,3443,Infraestrutura pedagógica,0.011017,1.003532,False
+Risco médio,REDE,Estadual,3443,Infraestrutura tecnológica,0.105673,9.625715,False
+Risco médio,REDE,Estadual,3443,Porte escolar,0.139379,12.696017,False
+Risco médio,REDE,Estadual,3443,Recursos humanos,0.041084,3.742365,False
+Risco médio,REDE,Federal,103,Acessibilidade,0.013441,1.174013,False
+Risco médio,REDE,Federal,103,Características administrativas,0.075747,6.616125,False
+Risco médio,REDE,Federal,103,Características territoriais,0.088984,7.772256,False
+Risco médio,REDE,Federal,103,Condições de ensino,0.051121,4.465108,False
+Risco médio,REDE,Federal,103,Contexto educacional,0.096656,8.44235,False
+Risco médio,REDE,Federal,103,Contexto socioeconômico,0.15374,13.428386,False
+Risco médio,REDE,Federal,103,Histórico educacional,0.340149,29.710207,False
+Risco médio,REDE,Federal,103,Infraestrutura básica,0.000662,0.057822,False
+Risco médio,REDE,Federal,103,Infraestrutura física,0.028486,2.48808,False
+Risco médio,REDE,Federal,103,Infraestrutura pedagógica,0.006901,0.602759,False
+Risco médio,REDE,Federal,103,Infraestrutura tecnológica,0.16953,14.807539,False
+Risco médio,REDE,Federal,103,Porte escolar,0.063225,5.522348,False
+Risco médio,REDE,Federal,103,Recursos humanos,0.056249,4.913005,False
+Risco médio,REDE,Municipal,33,Acessibilidade,0.016002,0.950928,True
+Risco médio,REDE,Municipal,33,Características administrativas,0.011411,0.678063,True
+Risco médio,REDE,Municipal,33,Características territoriais,0.066253,3.937009,True
+Risco médio,REDE,Municipal,33,Condições de ensino,0.057688,3.428076,True
+Risco médio,REDE,Municipal,33,Contexto educacional,0.169681,10.083107,True
+Risco médio,REDE,Municipal,33,Contexto socioeconômico,0.259515,15.421422,True
+Risco médio,REDE,Municipal,33,Histórico educacional,0.30383,18.054798,True
+Risco médio,REDE,Municipal,33,Infraestrutura básica,0.003522,0.209275,True
+Risco médio,REDE,Municipal,33,Infraestrutura física,0.02415,1.43511,True
+Risco médio,REDE,Municipal,33,Infraestrutura pedagógica,0.022427,1.332695,True
+Risco médio,REDE,Municipal,33,Infraestrutura tecnológica,0.090339,5.368282,True
+Risco médio,REDE,Municipal,33,Porte escolar,0.617069,36.668686,True
+Risco médio,REDE,Municipal,33,Recursos humanos,0.040935,2.43255,True
+Risco médio,REDE,Privada,1421,Acessibilidade,0.015459,0.935551,False
+Risco médio,REDE,Privada,1421,Características administrativas,0.055701,3.370921,False
+Risco médio,REDE,Privada,1421,Características territoriais,0.093506,5.658769,False
+Risco médio,REDE,Privada,1421,Condições de ensino,0.039993,2.420312,False
+Risco médio,REDE,Privada,1421,Contexto educacional,0.139634,8.450343,False
+Risco médio,REDE,Privada,1421,Contexto socioeconômico,0.506947,30.679386,False
+Risco médio,REDE,Privada,1421,Histórico educacional,0.353772,21.409563,False
+Risco médio,REDE,Privada,1421,Infraestrutura básica,0.001619,0.097988,False
+Risco médio,REDE,Privada,1421,Infraestrutura física,0.031837,1.926714,False
+Risco médio,REDE,Privada,1421,Infraestrutura pedagógica,0.00557,0.337081,False
+Risco médio,REDE,Privada,1421,Infraestrutura tecnológica,0.10431,6.312593,False
+Risco médio,REDE,Privada,1421,Porte escolar,0.255173,15.442516,False
+Risco médio,REDE,Privada,1421,Recursos humanos,0.048882,2.958265,False
+Risco médio,LOCALIZACAO,Rural,637,Acessibilidade,0.01197,0.829225,False
+Risco médio,LOCALIZACAO,Rural,637,Características administrativas,0.015055,1.042923,False
+Risco médio,LOCALIZACAO,Rural,637,Características territoriais,0.128995,8.935792,False
+Risco médio,LOCALIZACAO,Rural,637,Condições de ensino,0.061709,4.274706,False
+Risco médio,LOCALIZACAO,Rural,637,Contexto educacional,0.125359,8.683938,False
+Risco médio,LOCALIZACAO,Rural,637,Contexto socioeconômico,0.222736,15.429476,False
+Risco médio,LOCALIZACAO,Rural,637,Histórico educacional,0.287821,19.938055,False
+Risco médio,LOCALIZACAO,Rural,637,Infraestrutura básica,0.003588,0.248531,False
+Risco médio,LOCALIZACAO,Rural,637,Infraestrutura física,0.027675,1.917102,False
+Risco médio,LOCALIZACAO,Rural,637,Infraestrutura pedagógica,0.025449,1.762906,False
+Risco médio,LOCALIZACAO,Rural,637,Infraestrutura tecnológica,0.101562,7.035445,False
+Risco médio,LOCALIZACAO,Rural,637,Porte escolar,0.394066,27.297895,False
+Risco médio,LOCALIZACAO,Rural,637,Recursos humanos,0.037591,2.604009,False
+Risco médio,LOCALIZACAO,Urbana,4363,Acessibilidade,0.014194,1.150715,False
+Risco médio,LOCALIZACAO,Urbana,4363,Características administrativas,0.025898,2.099555,False
+Risco médio,LOCALIZACAO,Urbana,4363,Características territoriais,0.102294,8.292971,False
+Risco médio,LOCALIZACAO,Urbana,4363,Condições de ensino,0.047584,3.857619,False
+Risco médio,LOCALIZACAO,Urbana,4363,Contexto educacional,0.121754,9.870607,False
+Risco médio,LOCALIZACAO,Urbana,4363,Contexto socioeconômico,0.268346,21.754875,False
+Risco médio,LOCALIZACAO,Urbana,4363,Histórico educacional,0.324707,26.324038,False
+Risco médio,LOCALIZACAO,Urbana,4363,Infraestrutura básica,0.000938,0.076018,False
+Risco médio,LOCALIZACAO,Urbana,4363,Infraestrutura física,0.027225,2.207149,False
+Risco médio,LOCALIZACAO,Urbana,4363,Infraestrutura pedagógica,0.007125,0.577623,False
+Risco médio,LOCALIZACAO,Urbana,4363,Infraestrutura tecnológica,0.107221,8.692396,False
+Risco médio,LOCALIZACAO,Urbana,4363,Porte escolar,0.141723,11.489539,False
+Risco médio,LOCALIZACAO,Urbana,4363,Recursos humanos,0.044491,3.606902,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Acessibilidade,0.015033,1.194933,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Características administrativas,0.020705,1.64579,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Características territoriais,0.097058,7.715044,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Condições de ensino,0.047374,3.765748,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Contexto educacional,0.116967,9.297582,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Contexto socioeconômico,0.218272,17.350275,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Histórico educacional,0.369783,29.393736,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Infraestrutura básica,0.001105,0.087824,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Infraestrutura física,0.027818,2.211207,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Infraestrutura pedagógica,0.006018,0.478361,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Infraestrutura tecnológica,0.098717,7.846975,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Porte escolar,0.19008,15.109322,False
+Risco médio,NO_REGIAO,Centro-Oeste,381,Recursos humanos,0.049104,3.903209,False
+Risco médio,NO_REGIAO,Nordeste,1253,Acessibilidade,0.012968,1.044626,False
+Risco médio,NO_REGIAO,Nordeste,1253,Características administrativas,0.021394,1.723426,False
+Risco médio,NO_REGIAO,Nordeste,1253,Características territoriais,0.165379,13.322345,False
+Risco médio,NO_REGIAO,Nordeste,1253,Condições de ensino,0.052616,4.238579,False
+Risco médio,NO_REGIAO,Nordeste,1253,Contexto educacional,0.10405,8.381898,False
+Risco médio,NO_REGIAO,Nordeste,1253,Contexto socioeconômico,0.209078,16.842579,False
+Risco médio,NO_REGIAO,Nordeste,1253,Histórico educacional,0.335583,27.033413,False
+Risco médio,NO_REGIAO,Nordeste,1253,Infraestrutura básica,0.001575,0.126887,False
+Risco médio,NO_REGIAO,Nordeste,1253,Infraestrutura física,0.027642,2.226768,False
+Risco médio,NO_REGIAO,Nordeste,1253,Infraestrutura pedagógica,0.012216,0.984114,False
+Risco médio,NO_REGIAO,Nordeste,1253,Infraestrutura tecnológica,0.095408,7.685702,False
+Risco médio,NO_REGIAO,Nordeste,1253,Porte escolar,0.164117,13.22071,False
+Risco médio,NO_REGIAO,Nordeste,1253,Recursos humanos,0.039338,3.168952,False
+Risco médio,NO_REGIAO,Norte,429,Acessibilidade,0.011957,0.945725,False
+Risco médio,NO_REGIAO,Norte,429,Características administrativas,0.014429,1.141251,False
+Risco médio,NO_REGIAO,Norte,429,Características territoriais,0.107253,8.483151,False
+Risco médio,NO_REGIAO,Norte,429,Condições de ensino,0.062724,4.961131,False
+Risco médio,NO_REGIAO,Norte,429,Contexto educacional,0.121157,9.582836,False
+Risco médio,NO_REGIAO,Norte,429,Contexto socioeconômico,0.176874,13.989713,False
+Risco médio,NO_REGIAO,Norte,429,Histórico educacional,0.292646,23.146671,False
+Risco médio,NO_REGIAO,Norte,429,Infraestrutura básica,0.002491,0.197013,False
+Risco médio,NO_REGIAO,Norte,429,Infraestrutura física,0.027229,2.153686,False
+Risco médio,NO_REGIAO,Norte,429,Infraestrutura pedagógica,0.024554,1.942123,False
+Risco médio,NO_REGIAO,Norte,429,Infraestrutura tecnológica,0.097386,7.702659,False
+Risco médio,NO_REGIAO,Norte,429,Porte escolar,0.279496,22.106571,False
+Risco médio,NO_REGIAO,Norte,429,Recursos humanos,0.046115,3.647468,False
+Risco médio,NO_REGIAO,Sudeste,2147,Acessibilidade,0.014712,1.154072,False
+Risco médio,NO_REGIAO,Sudeste,2147,Características administrativas,0.030596,2.400102,False
+Risco médio,NO_REGIAO,Sudeste,2147,Características territoriais,0.065084,5.105559,False
+Risco médio,NO_REGIAO,Sudeste,2147,Condições de ensino,0.044051,3.455644,False
+Risco médio,NO_REGIAO,Sudeste,2147,Contexto educacional,0.132619,10.4034,False
+Risco médio,NO_REGIAO,Sudeste,2147,Contexto socioeconômico,0.325585,25.54085,False
+Risco médio,NO_REGIAO,Sudeste,2147,Histórico educacional,0.310498,24.357357,False
+Risco médio,NO_REGIAO,Sudeste,2147,Infraestrutura básica,0.001004,0.078738,False
+Risco médio,NO_REGIAO,Sudeste,2147,Infraestrutura física,0.027189,2.132885,False
+Risco médio,NO_REGIAO,Sudeste,2147,Infraestrutura pedagógica,0.006866,0.53862,False
+Risco médio,NO_REGIAO,Sudeste,2147,Infraestrutura tecnológica,0.108664,8.524258,False
+Risco médio,NO_REGIAO,Sudeste,2147,Porte escolar,0.162993,12.786141,False
+Risco médio,NO_REGIAO,Sudeste,2147,Recursos humanos,0.044902,3.522366,False
+Risco médio,NO_REGIAO,Sul,790,Acessibilidade,0.01375,1.100261,False
+Risco médio,NO_REGIAO,Sul,790,Características administrativas,0.020265,1.621575,False
+Risco médio,NO_REGIAO,Sul,790,Características territoriais,0.124724,9.980242,False
+Risco médio,NO_REGIAO,Sul,790,Condições de ensino,0.052471,4.19861,False
+Risco médio,NO_REGIAO,Sul,790,Contexto educacional,0.125847,10.070045,False
+Risco médio,NO_REGIAO,Sul,790,Contexto socioeconômico,0.243837,19.511494,False
+Risco médio,NO_REGIAO,Sul,790,Histórico educacional,0.312,24.965738,False
+Risco médio,NO_REGIAO,Sul,790,Infraestrutura básica,0.00096,0.07681,False
+Risco médio,NO_REGIAO,Sul,790,Infraestrutura física,0.026736,2.13936,False
+Risco médio,NO_REGIAO,Sul,790,Infraestrutura pedagógica,0.005597,0.447873,False
+Risco médio,NO_REGIAO,Sul,790,Infraestrutura tecnológica,0.126913,10.155419,False
+Risco médio,NO_REGIAO,Sul,790,Porte escolar,0.153734,12.301593,False
+Risco médio,NO_REGIAO,Sul,790,Recursos humanos,0.042877,3.430987,False
+Risco médio,HISTORICO,Disponível,4799,Acessibilidade,0.013909,1.12955,False
+Risco médio,HISTORICO,Disponível,4799,Características administrativas,0.024163,1.9623,False
+Risco médio,HISTORICO,Disponível,4799,Características territoriais,0.103676,8.419815,False
+Risco médio,HISTORICO,Disponível,4799,Condições de ensino,0.049264,4.00083,False
+Risco médio,HISTORICO,Disponível,4799,Contexto educacional,0.122332,9.934858,False
+Risco médio,HISTORICO,Disponível,4799,Contexto socioeconômico,0.255627,20.760057,False
+Risco médio,HISTORICO,Disponível,4799,Histórico educacional,0.323698,26.288296,False
+Risco médio,HISTORICO,Disponível,4799,Infraestrutura básica,0.001188,0.096472,False
+Risco médio,HISTORICO,Disponível,4799,Infraestrutura física,0.027225,2.211006,False
+Risco médio,HISTORICO,Disponível,4799,Infraestrutura pedagógica,0.009016,0.732237,False
+Risco médio,HISTORICO,Disponível,4799,Infraestrutura tecnológica,0.106977,8.687872,False
+Risco médio,HISTORICO,Disponível,4799,Porte escolar,0.150299,12.206157,False
+Risco médio,HISTORICO,Disponível,4799,Recursos humanos,0.043966,3.570555,False
+Risco médio,HISTORICO,Indisponível,201,Acessibilidade,0.013963,0.715749,False
+Risco médio,HISTORICO,Indisponível,201,Características administrativas,0.03297,1.690057,False
+Risco médio,HISTORICO,Indisponível,201,Características territoriais,0.1539,7.888921,False
+Risco médio,HISTORICO,Indisponível,201,Condições de ensino,0.052235,2.677554,False
+Risco médio,HISTORICO,Indisponível,201,Contexto educacional,0.119381,6.119492,False
+Risco médio,HISTORICO,Indisponível,201,Contexto socioeconômico,0.427486,21.912966,False
+Risco médio,HISTORICO,Indisponível,201,Histórico educacional,0.231893,11.886851,False
+Risco médio,HISTORICO,Indisponível,201,Infraestrutura básica,0.003362,0.172336,False
+Risco médio,HISTORICO,Indisponível,201,Infraestrutura física,0.028655,1.46884,False
+Risco médio,HISTORICO,Indisponível,201,Infraestrutura pedagógica,0.020039,1.027201,False
+Risco médio,HISTORICO,Indisponível,201,Infraestrutura tecnológica,0.095101,4.874865,False
+Risco médio,HISTORICO,Indisponível,201,Porte escolar,0.736683,37.762405,False
+Risco médio,HISTORICO,Indisponível,201,Recursos humanos,0.035169,1.802767,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Acessibilidade,0.013183,1.276304,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Características administrativas,0.011106,1.075184,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Características territoriais,0.109518,10.602571,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Condições de ensino,0.052244,5.057736,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Contexto educacional,0.111806,10.824051,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Contexto socioeconômico,0.145919,14.126515,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Histórico educacional,0.310503,30.060053,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Infraestrutura básica,0.000744,0.072006,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Infraestrutura física,0.025442,2.463077,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Infraestrutura pedagógica,0.009542,0.923769,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Infraestrutura tecnológica,0.107371,10.394687,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Porte escolar,0.093639,9.065232,False
+Risco médio,INSE_ESCOLAR,Disponível,3296,Recursos humanos,0.041925,4.058817,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Acessibilidade,0.015318,0.901052,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Características administrativas,0.050456,2.96809,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Características territoriais,0.098301,5.782524,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Condições de ensino,0.043851,2.579505,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Contexto educacional,0.142343,8.373306,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Contexto socioeconômico,0.488104,28.712627,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Histórico educacional,0.338392,19.90583,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Infraestrutura básica,0.002303,0.135497,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Infraestrutura física,0.030842,1.814278,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Infraestrutura pedagógica,0.0093,0.547055,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Infraestrutura tecnológica,0.104814,6.165673,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Porte escolar,0.329065,19.357164,False
+Risco médio,INSE_ESCOLAR,Indisponível,1704,Recursos humanos,0.046875,2.757395,False
+Risco médio,RISCO_REAL,Alto,400,Acessibilidade,0.013323,1.148789,False
+Risco médio,RISCO_REAL,Alto,400,Características administrativas,0.011707,1.009412,False
+Risco médio,RISCO_REAL,Alto,400,Características territoriais,0.094363,8.136478,False
+Risco médio,RISCO_REAL,Alto,400,Condições de ensino,0.065181,5.620269,False
+Risco médio,RISCO_REAL,Alto,400,Contexto educacional,0.154791,13.346857,False
+Risco médio,RISCO_REAL,Alto,400,Contexto socioeconômico,0.178351,15.378369,False
+Risco médio,RISCO_REAL,Alto,400,Histórico educacional,0.270302,23.306856,False
+Risco médio,RISCO_REAL,Alto,400,Infraestrutura básica,0.001766,0.152235,False
+Risco médio,RISCO_REAL,Alto,400,Infraestrutura física,0.027955,2.410411,False
+Risco médio,RISCO_REAL,Alto,400,Infraestrutura pedagógica,0.014408,1.242298,False
+Risco médio,RISCO_REAL,Alto,400,Infraestrutura tecnológica,0.107907,9.304257,False
+Risco médio,RISCO_REAL,Alto,400,Porte escolar,0.179959,15.517034,False
+Risco médio,RISCO_REAL,Alto,400,Recursos humanos,0.039742,3.426744,False
+Risco médio,RISCO_REAL,Baixo,2969,Acessibilidade,0.014506,1.04276,False
+Risco médio,RISCO_REAL,Baixo,2969,Características administrativas,0.031429,2.259219,False
+Risco médio,RISCO_REAL,Baixo,2969,Características territoriais,0.107464,7.724961,False
+Risco médio,RISCO_REAL,Baixo,2969,Condições de ensino,0.045652,3.281627,False
+Risco médio,RISCO_REAL,Baixo,2969,Contexto educacional,0.118312,8.504716,False
+Risco médio,RISCO_REAL,Baixo,2969,Contexto socioeconômico,0.316979,22.785702,False
+Risco médio,RISCO_REAL,Baixo,2969,Histórico educacional,0.33933,24.392384,False
+Risco médio,RISCO_REAL,Baixo,2969,Infraestrutura básica,0.001414,0.101655,False
+Risco médio,RISCO_REAL,Baixo,2969,Infraestrutura física,0.028689,2.062263,False
+Risco médio,RISCO_REAL,Baixo,2969,Infraestrutura pedagógica,0.008342,0.59964,False
+Risco médio,RISCO_REAL,Baixo,2969,Infraestrutura tecnológica,0.108585,7.805509,False
+Risco médio,RISCO_REAL,Baixo,2969,Porte escolar,0.223697,16.080214,False
+Risco médio,RISCO_REAL,Baixo,2969,Recursos humanos,0.046733,3.359351,False
+Risco médio,RISCO_REAL,Médio,1631,Acessibilidade,0.012971,1.239254,False
+Risco médio,RISCO_REAL,Médio,1631,Características administrativas,0.015076,1.440341,False
+Risco médio,RISCO_REAL,Médio,1631,Características territoriais,0.105255,10.055997,False
+Risco médio,RISCO_REAL,Médio,1631,Condições de ensino,0.052301,4.996854,False
+Risco médio,RISCO_REAL,Médio,1631,Contexto educacional,0.121326,11.5914,False
+Risco médio,RISCO_REAL,Médio,1631,Contexto socioeconômico,0.184075,17.586454,False
+Risco médio,RISCO_REAL,Médio,1631,Histórico educacional,0.297024,28.377544,False
+Risco médio,RISCO_REAL,Médio,1631,Infraestrutura básica,0.000902,0.086204,False
+Risco médio,RISCO_REAL,Médio,1631,Infraestrutura física,0.024558,2.346216,False
+Risco médio,RISCO_REAL,Médio,1631,Infraestrutura pedagógica,0.01028,0.982189,False
+Risco médio,RISCO_REAL,Médio,1631,Infraestrutura tecnológica,0.102359,9.779342,False
+Risco médio,RISCO_REAL,Médio,1631,Porte escolar,0.08168,7.803629,False
+Risco médio,RISCO_REAL,Médio,1631,Recursos humanos,0.03888,3.714572,False
+Risco alto,REDE,Estadual,3443,Acessibilidade,0.02447,0.930792,False
+Risco alto,REDE,Estadual,3443,Características administrativas,0.04893,1.861195,False
+Risco alto,REDE,Estadual,3443,Características territoriais,0.372647,14.174773,False
+Risco alto,REDE,Estadual,3443,Condições de ensino,0.141816,5.3944,False
+Risco alto,REDE,Estadual,3443,Contexto educacional,0.623947,23.733755,False
+Risco alto,REDE,Estadual,3443,Contexto socioeconômico,0.303418,11.541452,False
+Risco alto,REDE,Estadual,3443,Histórico educacional,0.679068,25.830456,False
+Risco alto,REDE,Estadual,3443,Infraestrutura básica,0.004276,0.162657,False
+Risco alto,REDE,Estadual,3443,Infraestrutura física,0.094544,3.596262,False
+Risco alto,REDE,Estadual,3443,Infraestrutura pedagógica,0.011244,0.427701,False
+Risco alto,REDE,Estadual,3443,Infraestrutura tecnológica,0.162339,6.175075,False
+Risco alto,REDE,Estadual,3443,Porte escolar,0.073333,2.78946,False
+Risco alto,REDE,Estadual,3443,Recursos humanos,0.088912,3.382024,False
+Risco alto,REDE,Federal,103,Acessibilidade,0.029713,0.855581,False
+Risco alto,REDE,Federal,103,Características administrativas,0.31478,9.064074,False
+Risco alto,REDE,Federal,103,Características territoriais,0.258882,7.454504,False
+Risco alto,REDE,Federal,103,Condições de ensino,0.201993,5.816369,False
+Risco alto,REDE,Federal,103,Contexto educacional,0.707557,20.374079,False
+Risco alto,REDE,Federal,103,Contexto socioeconômico,0.332667,9.579136,False
+Risco alto,REDE,Federal,103,Histórico educacional,0.937176,26.985935,False
+Risco alto,REDE,Federal,103,Infraestrutura básica,0.003239,0.093254,False
+Risco alto,REDE,Federal,103,Infraestrutura física,0.185048,5.328435,False
+Risco alto,REDE,Federal,103,Infraestrutura pedagógica,0.018168,0.523138,False
+Risco alto,REDE,Federal,103,Infraestrutura tecnológica,0.284739,8.199039,False
+Risco alto,REDE,Federal,103,Porte escolar,0.092367,2.659698,False
+Risco alto,REDE,Federal,103,Recursos humanos,0.106503,3.06675,False
+Risco alto,REDE,Municipal,33,Acessibilidade,0.02146,0.754711,True
+Risco alto,REDE,Municipal,33,Características administrativas,0.325962,11.463717,True
+Risco alto,REDE,Municipal,33,Características territoriais,0.157472,5.538118,True
+Risco alto,REDE,Municipal,33,Condições de ensino,0.125959,4.429837,True
+Risco alto,REDE,Municipal,33,Contexto educacional,0.781957,27.500578,True
+Risco alto,REDE,Municipal,33,Contexto socioeconômico,0.231083,8.126956,True
+Risco alto,REDE,Municipal,33,Histórico educacional,0.826006,29.049751,True
+Risco alto,REDE,Municipal,33,Infraestrutura básica,0.002386,0.083917,True
+Risco alto,REDE,Municipal,33,Infraestrutura física,0.069054,2.428562,True
+Risco alto,REDE,Municipal,33,Infraestrutura pedagógica,0.012501,0.439633,True
+Risco alto,REDE,Municipal,33,Infraestrutura tecnológica,0.147103,5.17344,True
+Risco alto,REDE,Municipal,33,Porte escolar,0.069989,2.461452,True
+Risco alto,REDE,Municipal,33,Recursos humanos,0.072488,2.54932,True
+Risco alto,REDE,Privada,1421,Acessibilidade,0.022652,0.551917,False
+Risco alto,REDE,Privada,1421,Características administrativas,0.326149,7.946554,False
+Risco alto,REDE,Privada,1421,Características territoriais,0.149835,3.650687,False
+Risco alto,REDE,Privada,1421,Condições de ensino,0.140152,3.414762,False
+Risco alto,REDE,Privada,1421,Contexto educacional,1.234151,30.069796,False
+Risco alto,REDE,Privada,1421,Contexto socioeconômico,0.515965,12.571363,False
+Risco alto,REDE,Privada,1421,Histórico educacional,1.10471,26.915995,False
+Risco alto,REDE,Privada,1421,Infraestrutura básica,0.002956,0.072024,False
+Risco alto,REDE,Privada,1421,Infraestrutura física,0.187088,4.558349,False
+Risco alto,REDE,Privada,1421,Infraestrutura pedagógica,0.015303,0.372848,False
+Risco alto,REDE,Privada,1421,Infraestrutura tecnológica,0.19185,4.674387,False
+Risco alto,REDE,Privada,1421,Porte escolar,0.130616,3.182425,False
+Risco alto,REDE,Privada,1421,Recursos humanos,0.082861,2.018899,False
+Risco alto,LOCALIZACAO,Rural,637,Acessibilidade,0.023719,0.957804,False
+Risco alto,LOCALIZACAO,Rural,637,Características administrativas,0.065945,2.662984,False
+Risco alto,LOCALIZACAO,Rural,637,Características territoriais,0.38153,15.406871,False
+Risco alto,LOCALIZACAO,Rural,637,Condições de ensino,0.126611,5.1128,False
+Risco alto,LOCALIZACAO,Rural,637,Contexto educacional,0.616099,24.879213,False
+Risco alto,LOCALIZACAO,Rural,637,Contexto socioeconômico,0.223472,9.024211,False
+Risco alto,LOCALIZACAO,Rural,637,Histórico educacional,0.631414,25.497639,False
+Risco alto,LOCALIZACAO,Rural,637,Infraestrutura básica,0.010484,0.423375,False
+Risco alto,LOCALIZACAO,Rural,637,Infraestrutura física,0.084014,3.392653,False
+Risco alto,LOCALIZACAO,Rural,637,Infraestrutura pedagógica,0.014966,0.604349,False
+Risco alto,LOCALIZACAO,Rural,637,Infraestrutura tecnológica,0.14523,5.864631,False
+Risco alto,LOCALIZACAO,Rural,637,Porte escolar,0.07826,3.160294,False
+Risco alto,LOCALIZACAO,Rural,637,Recursos humanos,0.074617,3.013175,False
+Risco alto,LOCALIZACAO,Urbana,4363,Acessibilidade,0.024089,0.763925,False
+Risco alto,LOCALIZACAO,Urbana,4363,Características administrativas,0.145106,4.601741,False
+Risco alto,LOCALIZACAO,Urbana,4363,Características territoriais,0.294468,9.33849,False
+Risco alto,LOCALIZACAO,Urbana,4363,Condições de ensino,0.144794,4.59187,False
+Risco alto,LOCALIZACAO,Urbana,4363,Contexto educacional,0.827001,26.226738,False
+Risco alto,LOCALIZACAO,Urbana,4363,Contexto socioeconômico,0.384459,12.192368,False
+Risco alto,LOCALIZACAO,Urbana,4363,Histórico educacional,0.831859,26.380802,False
+Risco alto,LOCALIZACAO,Urbana,4363,Infraestrutura básica,0.002901,0.092,False
+Risco alto,LOCALIZACAO,Urbana,4363,Infraestrutura física,0.128166,4.064528,False
+Risco alto,LOCALIZACAO,Urbana,4363,Infraestrutura pedagógica,0.012195,0.386756,False
+Risco alto,LOCALIZACAO,Urbana,4363,Infraestrutura tecnológica,0.177223,5.620288,False
+Risco alto,LOCALIZACAO,Urbana,4363,Porte escolar,0.091695,2.907916,False
+Risco alto,LOCALIZACAO,Urbana,4363,Recursos humanos,0.089319,2.832582,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Acessibilidade,0.027988,0.874385,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Características administrativas,0.117472,3.670006,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Características territoriais,0.337762,10.55221,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Condições de ensino,0.142431,4.449759,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Contexto educacional,0.846157,26.435221,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Contexto socioeconômico,0.295139,9.220589,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Histórico educacional,0.932348,29.127968,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Infraestrutura básica,0.003582,0.111919,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Infraestrutura física,0.154122,4.815012,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Infraestrutura pedagógica,0.014142,0.441803,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Infraestrutura tecnológica,0.162925,5.090013,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Porte escolar,0.086092,2.689652,False
+Risco alto,NO_REGIAO,Centro-Oeste,381,Recursos humanos,0.080709,2.521464,False
+Risco alto,NO_REGIAO,Nordeste,1253,Acessibilidade,0.021992,0.814172,False
+Risco alto,NO_REGIAO,Nordeste,1253,Características administrativas,0.113162,4.189476,False
+Risco alto,NO_REGIAO,Nordeste,1253,Características territoriais,0.27271,10.096235,False
+Risco alto,NO_REGIAO,Nordeste,1253,Condições de ensino,0.15175,5.61806,False
+Risco alto,NO_REGIAO,Nordeste,1253,Contexto educacional,0.65777,24.351906,False
+Risco alto,NO_REGIAO,Nordeste,1253,Contexto socioeconômico,0.273965,10.142714,False
+Risco alto,NO_REGIAO,Nordeste,1253,Histórico educacional,0.768535,28.452639,False
+Risco alto,NO_REGIAO,Nordeste,1253,Infraestrutura básica,0.004949,0.183222,False
+Risco alto,NO_REGIAO,Nordeste,1253,Infraestrutura física,0.118613,4.391279,False
+Risco alto,NO_REGIAO,Nordeste,1253,Infraestrutura pedagógica,0.012854,0.475886,False
+Risco alto,NO_REGIAO,Nordeste,1253,Infraestrutura tecnológica,0.150684,5.578606,False
+Risco alto,NO_REGIAO,Nordeste,1253,Porte escolar,0.081785,3.027818,False
+Risco alto,NO_REGIAO,Nordeste,1253,Recursos humanos,0.072335,2.677979,False
+Risco alto,NO_REGIAO,Norte,429,Acessibilidade,0.026345,0.950152,False
+Risco alto,NO_REGIAO,Norte,429,Características administrativas,0.072074,2.59937,False
+Risco alto,NO_REGIAO,Norte,429,Características territoriais,0.6095,21.981768,False
+Risco alto,NO_REGIAO,Norte,429,Condições de ensino,0.123563,4.456316,False
+Risco alto,NO_REGIAO,Norte,429,Contexto educacional,0.640019,23.082441,False
+Risco alto,NO_REGIAO,Norte,429,Contexto socioeconômico,0.226757,8.178028,False
+Risco alto,NO_REGIAO,Norte,429,Histórico educacional,0.654851,23.61734,False
+Risco alto,NO_REGIAO,Norte,429,Infraestrutura básica,0.010612,0.38274,False
+Risco alto,NO_REGIAO,Norte,429,Infraestrutura física,0.11533,4.15941,False
+Risco alto,NO_REGIAO,Norte,429,Infraestrutura pedagógica,0.014013,0.505366,False
+Risco alto,NO_REGIAO,Norte,429,Infraestrutura tecnológica,0.137996,4.976846,False
+Risco alto,NO_REGIAO,Norte,429,Porte escolar,0.06486,2.33918,False
+Risco alto,NO_REGIAO,Norte,429,Recursos humanos,0.076835,2.771057,False
+Risco alto,NO_REGIAO,Sudeste,2147,Acessibilidade,0.023589,0.737333,False
+Risco alto,NO_REGIAO,Sudeste,2147,Características administrativas,0.169043,5.283775,False
+Risco alto,NO_REGIAO,Sudeste,2147,Características territoriais,0.158604,4.95747,False
+Risco alto,NO_REGIAO,Sudeste,2147,Condições de ensino,0.144828,4.526878,False
+Risco alto,NO_REGIAO,Sudeste,2147,Contexto educacional,0.894242,27.951309,False
+Risco alto,NO_REGIAO,Sudeste,2147,Contexto socioeconômico,0.437051,13.660905,False
+Risco alto,NO_REGIAO,Sudeste,2147,Histórico educacional,0.865346,27.0481,False
+Risco alto,NO_REGIAO,Sudeste,2147,Infraestrutura básica,0.002526,0.078943,False
+Risco alto,NO_REGIAO,Sudeste,2147,Infraestrutura física,0.117673,3.67811,False
+Risco alto,NO_REGIAO,Sudeste,2147,Infraestrutura pedagógica,0.012498,0.390665,False
+Risco alto,NO_REGIAO,Sudeste,2147,Infraestrutura tecnológica,0.182833,5.714802,False
+Risco alto,NO_REGIAO,Sudeste,2147,Porte escolar,0.094748,2.961521,False
+Risco alto,NO_REGIAO,Sudeste,2147,Recursos humanos,0.096304,3.010179,False
+Risco alto,NO_REGIAO,Sul,790,Acessibilidade,0.025367,0.749781,False
+Risco alto,NO_REGIAO,Sul,790,Características administrativas,0.119871,3.543048,False
+Risco alto,NO_REGIAO,Sul,790,Características territoriais,0.576467,17.038729,False
+Risco alto,NO_REGIAO,Sul,790,Condições de ensino,0.131679,3.892071,False
+Risco alto,NO_REGIAO,Sul,790,Contexto educacional,0.834914,24.677698,False
+Risco alto,NO_REGIAO,Sul,790,Contexto socioeconômico,0.415685,12.286473,False
+Risco alto,NO_REGIAO,Sul,790,Histórico educacional,0.72732,21.497513,False
+Risco alto,NO_REGIAO,Sul,790,Infraestrutura básica,0.002271,0.067137,False
+Risco alto,NO_REGIAO,Sul,790,Infraestrutura física,0.130684,3.862649,False
+Risco alto,NO_REGIAO,Sul,790,Infraestrutura pedagógica,0.010636,0.314367,False
+Risco alto,NO_REGIAO,Sul,790,Infraestrutura tecnológica,0.206471,6.102698,False
+Risco alto,NO_REGIAO,Sul,790,Porte escolar,0.105557,3.119978,False
+Risco alto,NO_REGIAO,Sul,790,Recursos humanos,0.096351,2.847862,False
+Risco alto,HISTORICO,Disponível,4799,Acessibilidade,0.024405,0.787724,False
+Risco alto,HISTORICO,Disponível,4799,Características administrativas,0.135067,4.359598,False
+Risco alto,HISTORICO,Disponível,4799,Características territoriais,0.308223,9.9486,False
+Risco alto,HISTORICO,Disponível,4799,Condições de ensino,0.142733,4.607032,False
+Risco alto,HISTORICO,Disponível,4799,Contexto educacional,0.800347,25.833052,False
+Risco alto,HISTORICO,Disponível,4799,Contexto socioeconômico,0.365516,11.797877,False
+Risco alto,HISTORICO,Disponível,4799,Histórico educacional,0.829318,26.768181,False
+Risco alto,HISTORICO,Disponível,4799,Infraestrutura básica,0.003824,0.123431,False
+Risco alto,HISTORICO,Disponível,4799,Infraestrutura física,0.1233,3.979787,False
+Risco alto,HISTORICO,Disponível,4799,Infraestrutura pedagógica,0.012275,0.396215,False
+Risco alto,HISTORICO,Disponível,4799,Infraestrutura tecnológica,0.17527,5.657238,False
+Risco alto,HISTORICO,Disponível,4799,Porte escolar,0.089911,2.902074,False
+Risco alto,HISTORICO,Disponível,4799,Recursos humanos,0.087963,2.839199,False
+Risco alto,HISTORICO,Indisponível,201,Acessibilidade,0.015366,0.661147,False
+Risco alto,HISTORICO,Indisponível,201,Características administrativas,0.133913,5.761762,False
+Risco alto,HISTORICO,Indisponível,201,Características territoriais,0.241988,10.411828,False
+Risco alto,HISTORICO,Indisponível,201,Condições de ensino,0.13639,5.868356,False
+Risco alto,HISTORICO,Indisponível,201,Contexto educacional,0.795011,34.206276,False
+Risco alto,HISTORICO,Indisponível,201,Contexto socioeconômico,0.32654,14.049787,False
+Risco alto,HISTORICO,Indisponível,201,Histórico educacional,0.257277,11.069654,False
+Risco alto,HISTORICO,Indisponível,201,Infraestrutura básica,0.004895,0.210603,False
+Risco alto,HISTORICO,Indisponível,201,Infraestrutura física,0.104421,4.492834,False
+Risco alto,HISTORICO,Indisponível,201,Infraestrutura pedagógica,0.019069,0.82047,False
+Risco alto,HISTORICO,Indisponível,201,Infraestrutura tecnológica,0.12247,5.269401,False
+Risco alto,HISTORICO,Indisponível,201,Porte escolar,0.091713,3.946053,False
+Risco alto,HISTORICO,Indisponível,201,Recursos humanos,0.075113,3.231823,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Acessibilidade,0.024838,0.926813,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Características administrativas,0.058202,2.171808,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Características territoriais,0.374526,13.975411,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Condições de ensino,0.14484,5.404695,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Contexto educacional,0.628695,23.459669,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Contexto socioeconômico,0.309814,11.560676,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Histórico educacional,0.69436,25.909964,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Infraestrutura básica,0.003342,0.124708,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Infraestrutura física,0.098516,3.676129,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Infraestrutura pedagógica,0.011058,0.412638,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Infraestrutura tecnológica,0.168213,6.276862,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Porte escolar,0.072657,2.711204,False
+Risco alto,INSE_ESCOLAR,Disponível,3296,Recursos humanos,0.090833,3.389412,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Acessibilidade,0.022502,0.589686,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Características administrativas,0.283608,7.432325,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Características territoriais,0.17216,4.511679,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Condições de ensino,0.137908,3.614071,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Contexto educacional,1.131739,29.658726,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Contexto socioeconômico,0.468661,12.281889,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Histórico educacional,1.022888,26.806143,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Infraestrutura básica,0.004883,0.12796,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Infraestrutura física,0.169011,4.429149,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Infraestrutura pedagógica,0.015431,0.404385,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Infraestrutura tecnológica,0.18269,4.787646,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Porte escolar,0.123496,3.236365,False
+Risco alto,INSE_ESCOLAR,Indisponível,1704,Recursos humanos,0.080895,2.119972,False
+Risco alto,RISCO_REAL,Alto,400,Acessibilidade,0.018175,0.861784,False
+Risco alto,RISCO_REAL,Alto,400,Características administrativas,0.047961,2.274096,False
+Risco alto,RISCO_REAL,Alto,400,Características territoriais,0.212606,10.080901,False
+Risco alto,RISCO_REAL,Alto,400,Condições de ensino,0.12431,5.8943,False
+Risco alto,RISCO_REAL,Alto,400,Contexto educacional,0.528429,25.055969,False
+Risco alto,RISCO_REAL,Alto,400,Contexto socioeconômico,0.254262,12.056084,False
+Risco alto,RISCO_REAL,Alto,400,Histórico educacional,0.551603,26.154789,False
+Risco alto,RISCO_REAL,Alto,400,Infraestrutura básica,0.006004,0.284684,False
+Risco alto,RISCO_REAL,Alto,400,Infraestrutura física,0.075352,3.572909,False
+Risco alto,RISCO_REAL,Alto,400,Infraestrutura pedagógica,0.010828,0.513423,False
+Risco alto,RISCO_REAL,Alto,400,Infraestrutura tecnológica,0.132899,6.301557,False
+Risco alto,RISCO_REAL,Alto,400,Porte escolar,0.059896,2.840043,False
+Risco alto,RISCO_REAL,Alto,400,Recursos humanos,0.086668,4.109462,False
+Risco alto,RISCO_REAL,Baixo,2969,Acessibilidade,0.025651,0.736435,False
+Risco alto,RISCO_REAL,Baixo,2969,Características administrativas,0.181069,5.198461,False
+Risco alto,RISCO_REAL,Baixo,2969,Características territoriais,0.32832,9.426015,False
+Risco alto,RISCO_REAL,Baixo,2969,Condições de ensino,0.144158,4.138767,False
+Risco alto,RISCO_REAL,Baixo,2969,Contexto educacional,0.941033,27.01693,False
+Risco alto,RISCO_REAL,Baixo,2969,Contexto socioeconômico,0.397403,11.409373,False
+Risco alto,RISCO_REAL,Baixo,2969,Histórico educacional,0.93187,26.75386,False
+Risco alto,RISCO_REAL,Baixo,2969,Infraestrutura básica,0.003812,0.109448,False
+Risco alto,RISCO_REAL,Baixo,2969,Infraestrutura física,0.143146,4.109712,False
+Risco alto,RISCO_REAL,Baixo,2969,Infraestrutura pedagógica,0.013209,0.379223,False
+Risco alto,RISCO_REAL,Baixo,2969,Infraestrutura tecnológica,0.184486,5.296579,False
+Risco alto,RISCO_REAL,Baixo,2969,Porte escolar,0.104199,2.991532,False
+Risco alto,RISCO_REAL,Baixo,2969,Recursos humanos,0.084768,2.433669,False
+Risco alto,RISCO_REAL,Médio,1631,Acessibilidade,0.022551,0.886224,False
+Risco alto,RISCO_REAL,Médio,1631,Características administrativas,0.072547,2.851069,False
+Risco alto,RISCO_REAL,Médio,1631,Características territoriais,0.286925,11.276018,False
+Risco alto,RISCO_REAL,Médio,1631,Condições de ensino,0.143874,5.654171,False
+Risco alto,RISCO_REAL,Médio,1631,Contexto educacional,0.610276,23.983541,False
+Risco alto,RISCO_REAL,Médio,1631,Contexto socioeconômico,0.329952,12.966946,False
+Risco alto,RISCO_REAL,Médio,1631,Histórico educacional,0.640249,25.161463,False
+Risco alto,RISCO_REAL,Médio,1631,Infraestrutura básica,0.003443,0.135309,False
+Risco alto,RISCO_REAL,Médio,1631,Infraestrutura física,0.096604,3.796496,False
+Risco alto,RISCO_REAL,Médio,1631,Infraestrutura pedagógica,0.011768,0.462486,False
+Risco alto,RISCO_REAL,Médio,1631,Infraestrutura tecnológica,0.162376,6.3813,False
+Risco alto,RISCO_REAL,Médio,1631,Porte escolar,0.071484,2.809287,False
+Risco alto,RISCO_REAL,Médio,1631,Recursos humanos,0.092512,3.635687,False

@@ -1,0 +1,4 @@
+Comparação,Métrica,Diferença observada,Diferença média Bootstrap,IC 95% inferior,IC 95% superior,IC contém zero
+Two-part XGBoost versus Persistência histórica,MAE,-0.412414,-0.412129,-0.441547,-0.383957,False
+Two-part XGBoost versus Persistência histórica,RMSE,-0.966239,-0.963708,-1.126246,-0.803075,False
+Two-part XGBoost versus Persistência histórica,R²,0.438489,0.439922,0.334382,0.557773,False

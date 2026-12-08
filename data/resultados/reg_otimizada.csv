@@ -1,0 +1,4 @@
+Modelo,Configuração,Registros,MAE,RMSE,R²,Viés médio,RMSE sem limitar,MAE alto risco,MAE abandono zero,Previsões fora de 0 a 100,Previsões fora do intervalo (%),Tempo total (s),AUC ocorrência,Brier score
+Two-part XGBoost otimizado,E,29722,1.8482,3.9886,0.3871,-0.265,3.9886,6.1427,0.8661,0,0.0,17.3923,0.9062,0.1267
+Two-part Random Forest otimizado,E,29722,1.8632,3.9961,0.3848,-0.2182,3.9961,6.0451,0.9322,0,0.0,116.8568,0.9012,0.1293
+Two-part CatBoost otimizado,E,29722,1.834,4.0021,0.383,-0.2482,4.0021,6.0398,0.8091,0,0.0,83.2186,0.9025,0.1299

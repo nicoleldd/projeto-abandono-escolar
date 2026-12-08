@@ -1,0 +1,18 @@
+Modelo,Configuração,Registros,MAE,RMSE,R²,Viés médio,Dimensão,Grupo
+Two-part XGBoost otimizado,E,20580,2.131,3.7379,0.3231,0.2852,REDE,Estadual
+Two-part XGBoost otimizado,E,624,1.1891,4.0587,0.1287,-0.3664,REDE,Federal
+Two-part XGBoost otimizado,E,196,3.8793,7.3021,0.1324,-0.3624,REDE,Municipal
+Two-part XGBoost otimizado,E,8673,0.4943,2.3341,0.3884,-0.0477,REDE,Privada
+Two-part XGBoost otimizado,E,2454,1.028,1.9322,0.1222,0.3373,NO_REGIAO,Centro-Oeste
+Two-part XGBoost otimizado,E,7395,1.705,3.4664,0.2692,0.2695,NO_REGIAO,Nordeste
+Two-part XGBoost otimizado,E,2821,2.6997,6.1456,0.4364,-0.2559,NO_REGIAO,Norte
+Two-part XGBoost otimizado,E,12696,1.5283,2.9083,0.3424,-0.0741,NO_REGIAO,Sudeste
+Two-part XGBoost otimizado,E,4707,1.5922,3.0426,0.2852,0.8496,NO_REGIAO,Sul
+Two-part XGBoost otimizado,E,3727,3.2316,6.3139,0.3686,0.0375,LOCALIZACAO,Rural
+Two-part XGBoost otimizado,E,26346,1.4272,2.8027,0.3323,0.1904,LOCALIZACAO,Urbana
+Two-part XGBoost otimizado,E,28875,1.5922,3.154,0.3794,0.1807,HISTORICO,Disponível
+Two-part XGBoost otimizado,E,1198,3.0635,7.5501,0.2604,-0.0508,HISTORICO,Indisponível
+Two-part XGBoost otimizado,E,19717,1.9261,3.0939,0.2429,0.2972,INSE_ESCOLAR,Disponível
+Two-part XGBoost otimizado,E,10356,1.1266,4.0132,0.4346,-0.0679,INSE_ESCOLAR,Indisponível
+Two-part XGBoost otimizado,E,28302,1.5914,3.0752,0.3552,0.1902,ESCOLA_CONHECIDA,Conhecida pelo modelo
+Two-part XGBoost otimizado,E,1771,2.6002,7.0445,0.3735,-0.1279,ESCOLA_CONHECIDA,Não observada no treinamento

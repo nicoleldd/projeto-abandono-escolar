@@ -1,0 +1,4 @@
+Algoritmo,RMSE original,RMSE otimizado,Redução RMSE (%),MAE original,MAE otimizado,R² original,R² otimizado,MAE alto risco original,MAE alto risco otimizado
+XGBoost,4.0079,3.9886,0.482,1.8326,1.8482,0.3812,0.3871,5.9888,6.1427
+Random Forest,4.0,3.9961,0.0973,1.8655,1.8632,0.3836,0.3848,6.0692,6.0451
+CatBoost,4.0249,4.0021,0.565,1.8579,1.834,0.3759,0.383,6.1228,6.0398

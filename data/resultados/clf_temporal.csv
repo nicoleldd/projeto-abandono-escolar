@@ -1,0 +1,5 @@
+Modelo,Configuração,Registros,Acurácia,Acurácia balanceada,F1 macro,F1 ponderado,Recall alto risco,Precisão alto risco,F1 alto risco,Kappa ponderado,Alto risco previsto como baixo (%),AUC macro,AP alto risco,Log loss,Conjunto,Alertas alto risco
+Equilibrado - 0.40,E,29722,0.7218,0.6706,0.6688,0.7215,0.5679,0.5469,0.5572,0.6488,9.2217,0.8718,0.5738,0.6176,Validação - 2024,
+Equilibrado - 0.40,E,30073,0.7289,0.6511,0.634,0.7357,0.4974,0.386,0.4347,0.6117,9.4317,0.8652,0.3932,0.6154,Teste - 2025,3197.0
+Prioritário - 0.25,E,29722,0.7007,0.6846,0.6507,0.7012,0.729,0.4594,0.5636,0.6428,7.9373,0.8718,0.5738,0.6176,Validação - 2024,
+Prioritário - 0.25,E,30073,0.7026,0.6748,0.6156,0.716,0.69,0.3214,0.4386,0.5968,6.7715,0.8652,0.3932,0.6154,Teste - 2025,5326.0

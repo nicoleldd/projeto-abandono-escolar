@@ -1,0 +1,43 @@
+Variável,Dimensão,Referência,Fonte,Natureza
+NO_REGIAO,Características territoriais,t,Censo Escolar — Inep,Contemporânea
+SG_UF,Características territoriais,t,Censo Escolar — Inep,Contemporânea
+TP_DEPENDENCIA,Características administrativas,t,Censo Escolar — Inep,Contemporânea
+TP_LOCALIZACAO,Características territoriais,t,Censo Escolar — Inep,Contemporânea
+TP_LOCALIZACAO_DIFERENCIADA,Características territoriais,t,Censo Escolar — Inep,Contemporânea
+QT_SALAS_UTILIZADAS,Infraestrutura física,t,Censo Escolar — Inep,Contemporânea
+QT_EQUIP_TV,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+QT_EQUIP_LOUSA_DIGITAL,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+QT_EQUIP_MULTIMIDIA,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+QT_DESKTOP_ALUNO,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+QT_COMP_PORTATIL_ALUNO,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+QT_TABLET_ALUNO,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+TP_REDE_LOCAL,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+IN_BANDA_LARGA,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+QT_PROF_COORDENADOR,Recursos humanos,t,Censo Escolar — Inep,Contemporânea
+QT_PROF_PSICOLOGO,Recursos humanos,t,Censo Escolar — Inep,Contemporânea
+QT_PROF_PEDAGOGIA,Recursos humanos,t,Censo Escolar — Inep,Contemporânea
+QT_PROF_MONITORES,Recursos humanos,t,Censo Escolar — Inep,Contemporânea
+QT_PROF_GESTAO,Recursos humanos,t,Censo Escolar — Inep,Contemporânea
+QT_PROF_ASSIST_SOCIAL,Recursos humanos,t,Censo Escolar — Inep,Contemporânea
+IN_ALIMENTACAO,Infraestrutura física,t,Censo Escolar — Inep,Contemporânea
+Media Horas-Aula Diaria (Ensino Medio),Condições de ensino,t,Média de horas-aula — Inep,Contemporânea
+CATEGORIA_PRIVADA_TRATADA,Características administrativas,t,Censo Escolar — Inep,Contemporânea
+TIPO_PARCERIA_TRATADO,Características administrativas,t,Censo Escolar — Inep,Contemporânea
+QT_MAT_MED,Porte escolar,t,Censo Escolar — Inep,Contemporânea
+TDI_MED,Contexto educacional,t,Distorção idade-série — Inep,Contemporânea
+INSE_MUN_MEDIA,Contexto socioeconômico,2021 ou 2023,INSE — Inep/Saeb,Indicador periódico
+INSE_ESC_MEDIA,Contexto socioeconômico,2021 ou 2023,INSE — Inep/Saeb,Indicador periódico
+INSE_ESC_AUSENTE,Contexto socioeconômico,2021 ou 2023,INSE — Inep/Saeb,Indicador periódico
+IDX_INFRA_BASICA,Infraestrutura básica,t,Censo Escolar — Inep,Contemporânea
+IDX_INFRA_FISICA,Infraestrutura física,t,Censo Escolar — Inep,Contemporânea
+IDX_INFRA_TECNOLOGICA,Infraestrutura tecnológica,t,Censo Escolar — Inep,Contemporânea
+IDX_INFRA_PEDAGOGICA,Infraestrutura pedagógica,t,Censo Escolar — Inep,Contemporânea
+percentual_acessibilidade (%),Acessibilidade,t,Censo Escolar — Inep,Contemporânea
+PCT_SALAS_CLIMATIZADAS,Infraestrutura física,t,Censo Escolar — Inep,Contemporânea
+PCT_SALAS_ACESSIVEIS,Acessibilidade,t,Censo Escolar — Inep,Contemporânea
+LOG_ALUNOS_TURMA_EM,Porte escolar,t,Censo Escolar — Inep,Contemporânea
+IED_MEDIO,Condições de ensino,t,Esforço docente — Inep,Contemporânea
+PCT_IED_ELEVADO,Condições de ensino,t,Esforço docente — Inep,Contemporânea
+ABANDONO_LAG_1,Histórico educacional,t-1,Taxas de rendimento — Inep,Histórica
+TDI_LAG_1,Histórico educacional,t-1,Distorção idade-série — Inep,Histórica
+MATRICULAS_CRESCIMENTO_LOG,Histórico educacional,t e t-1,Censo Escolar — Inep,Mista

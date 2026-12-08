@@ -1,0 +1,5 @@
+Modelo,Configuração,Registros,Acurácia,Acurácia balanceada,F1 macro,F1 ponderado,Recall alto risco,Precisão alto risco,F1 alto risco,Kappa ponderado,Alto risco previsto como baixo (%),AUC macro,AP alto risco,Log loss
+Classe majoritária,2022-2023,30073,0.5909,0.3333,0.2476,0.4389,0.0,0.0,0.0,0.0,100.0,,,
+Classe majoritária por rede,2022-2023,30073,0.5737,0.4581,0.3995,0.5543,0.0,0.0,0.0,0.342,5.401,,,
+Classe majoritária,2023,30073,0.5909,0.3333,0.2476,0.4389,0.0,0.0,0.0,0.0,100.0,,,
+Classe majoritária por rede,2023,30073,0.5737,0.4581,0.3995,0.5543,0.0,0.0,0.0,0.342,5.401,,,

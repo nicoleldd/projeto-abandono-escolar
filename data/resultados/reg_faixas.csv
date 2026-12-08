@@ -1,0 +1,4 @@
+RISCO_ABANDONO,Registros,Abandono_real_medio,Abandono_previsto_medio,MAE,RMSE,Residuo_medio
+0,17769,0.0396,0.971,0.9411,1.9482,-0.9314
+1,9823,2.8234,3.1062,1.7512,2.42,-0.2828
+2,2481,11.9017,6.1896,6.3368,9.64,5.7121

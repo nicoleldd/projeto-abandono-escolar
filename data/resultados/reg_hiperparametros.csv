@@ -1,0 +1,19 @@
+Algoritmo,Hiperparâmetro,Valor
+XGBoost,n_estimators,800.0
+XGBoost,max_depth,6.0
+XGBoost,learning_rate,0.0104
+XGBoost,min_child_weight,17.0
+XGBoost,subsample,0.9205
+XGBoost,colsample_bytree,0.6916
+XGBoost,reg_alpha,0.0279
+XGBoost,reg_lambda,4.3362
+Random Forest,n_estimators,300.0
+Random Forest,max_depth,18.0
+Random Forest,min_samples_leaf,5.0
+Random Forest,min_samples_split,9.0
+Random Forest,max_features,0.7945
+CatBoost,iterations,700.0
+CatBoost,depth,8.0
+CatBoost,learning_rate,0.041
+CatBoost,l2_leaf_reg,6.3695
+CatBoost,random_strength,1.2867

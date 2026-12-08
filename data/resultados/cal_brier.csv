@@ -1,0 +1,9 @@
+Conjunto,Componente,Prevalência treinamento,Brier modelo,Brier referência,Brier Skill Score
+Validação - 2024,Ocorrência de abandono,0.508083,0.12671,0.249675,0.492503
+Validação - 2024,Risco baixo,0.547362,0.129689,0.249541,0.48029
+Validação - 2024,Risco médio,0.306097,0.163491,0.225739,0.275754
+Validação - 2024,Risco alto,0.146541,0.078643,0.114067,0.310554
+Teste - 2025,Ocorrência de abandono,0.508083,0.132487,0.250563,0.471244
+Teste - 2025,Risco baixo,0.547362,0.138609,0.243636,0.431082
+Teste - 2025,Risco médio,0.306097,0.159163,0.220368,0.27774
+Teste - 2025,Risco alto,0.146541,0.06664,0.079795,0.164856

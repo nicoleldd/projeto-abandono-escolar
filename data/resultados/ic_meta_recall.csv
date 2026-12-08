@@ -1,0 +1,2 @@
+Modelo,Métrica,Estimativa pontual,Média Bootstrap,Erro padrão Bootstrap,IC 95% inferior,IC 95% superior,Amplitude do IC,Reamostragens válidas,Meta experimental,Meta contida no IC,Meta atingida pontualmente
+Prioritário - 0.25,Recall alto risco,0.690044,0.690334,0.009314,0.672054,0.708151,0.036098,2000,0.7,True,False

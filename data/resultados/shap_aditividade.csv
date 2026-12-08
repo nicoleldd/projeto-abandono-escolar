@@ -1,0 +1,4 @@
+Modelo,Registros,Erro médio absoluto,Erro máximo absoluto,Aditividade validada
+Ocorrência,5000,1e-06,6e-06,True
+Magnitude,5000,2e-06,5.3e-05,True
+Classificação multiclasse,5000,1e-06,9e-06,True

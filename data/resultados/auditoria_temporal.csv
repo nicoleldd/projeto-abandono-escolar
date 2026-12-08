@@ -1,0 +1,9 @@
+Critério,Resultado,Justificativa
+Separação temporal,Atendido,"Treinamento em 2023, validação em 2024 e teste em 2025 para os modelos finais."
+Atributos históricos,Atendido,Comparação com registros da mesma escola no ano imediatamente anterior.
+Vazamento direto do alvo,Nenhuma variável proibida identificada,"Exclusão das taxas contemporâneas de aprovação, reprovação e abandono."
+Referência temporal do INSE,Atendido quanto ao ano de referência,Ausência de edição com ano de referência posterior ao ano da observação.
+Disponibilidade pública antecipada,Não integralmente comprovada,Existem indicadores contemporâneos cuja disseminação pública ocorre posteriormente ao ano de referência.
+Generalização temporal,Avaliada,Desempenho mensurado no conjunto de teste de 2025.
+Previsão operacional antecipada,Não demonstrada integralmente,Depende da disponibilidade dos atributos em uma data de corte anterior ao desfecho.
+Inferência causal,Fora do escopo,Modelagem preditiva e explicabilidade SHAP não identificam efeitos causais.

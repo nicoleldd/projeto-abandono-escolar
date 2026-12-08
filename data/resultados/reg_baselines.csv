@@ -1,0 +1,7 @@
+Modelo,Configuração,Registros,MAE,RMSE,R²,Viés médio
+Baseline média,2022-2023,30073,3.3399,4.6419,-0.1659,1.7511
+Baseline mediana,2022-2023,30073,1.9897,4.4992,-0.0954,-1.3275
+Baseline por rede,2022-2023,30073,3.046,4.6573,-0.1737,1.7551
+Baseline média,2023,30073,2.8157,4.387,-0.0414,0.8745
+Baseline mediana,2023,30073,1.9404,4.633,-0.1615,-1.7275
+Baseline por rede,2023,30073,2.5215,4.3052,-0.0029,0.8773

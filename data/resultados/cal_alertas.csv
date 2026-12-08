@@ -1,0 +1,9 @@
+Conjunto,Cenário,Limiar,Grupo,Escolas,Escolas de alto risco,Escore médio,Frequência observada,Diferença
+Validação - 2024,Equilibrado,0.4,Com alerta,4043,2211,0.645503,0.546871,0.098632
+Validação - 2024,Equilibrado,0.4,Sem alerta,25679,1682,0.072809,0.065501,0.007308
+Validação - 2024,Prioritário,0.25,Com alerta,6178,2838,0.53353,0.459372,0.074158
+Validação - 2024,Prioritário,0.25,Sem alerta,23544,1055,0.050258,0.04481,0.005449
+Teste - 2025,Equilibrado,0.4,Com alerta,3197,1234,0.614437,0.385987,0.22845
+Teste - 2025,Equilibrado,0.4,Sem alerta,26876,1247,0.070186,0.046398,0.023788
+Teste - 2025,Prioritário,0.25,Com alerta,5326,1712,0.496128,0.321442,0.174687
+Teste - 2025,Prioritário,0.25,Sem alerta,24747,769,0.048826,0.031074,0.017752

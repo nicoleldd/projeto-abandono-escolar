@@ -1,0 +1,5 @@
+Modelo,Configuração,Registros,MAE,RMSE,R²,Viés médio,RMSE sem limitar,MAE alto risco,MAE abandono zero,Previsões fora de 0 a 100,Previsões fora do intervalo (%),Conjunto
+Two-part XGBoost otimizado,E,29722,1.8482,3.9886,0.3871,-0.265,3.9886,6.1427,0.8661,0,0.0,Validação - 2024
+Two-part XGBoost otimizado,E,30073,1.6508,3.4383,0.3603,0.1715,3.4383,6.3368,0.8959,0,0.0,Teste - 2025
+Two-part CatBoost trial 18,E,29722,1.8206,4.0212,0.3771,-0.2461,4.0212,5.986,0.7867,0,0.0,Validação - 2024
+Two-part CatBoost trial 18,E,30073,1.6232,3.4658,0.35,0.2196,3.4658,6.0431,0.8397,0,0.0,Teste - 2025

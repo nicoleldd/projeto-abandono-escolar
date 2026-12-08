@@ -1,0 +1,26 @@
+Modelo,Comparação,Objetivo,RMSE anterior,RMSE posterior,Redução RMSE (%)
+CatBoost,A → B,Inclusão do contexto educacional,4.5796,4.2023,8.2383
+CatBoost,B → C,Inclusão do INSE escolar,4.2023,4.2095,-0.1706
+CatBoost,C → D,Engenharia de atributos,4.2095,4.2081,0.033
+CatBoost,D → D_2023,Janela de treinamento,4.2081,4.109,2.3553
+CatBoost,D_2023 → E,Inclusão do histórico,4.109,4.0812,0.6753
+Random Forest,A → B,Inclusão do contexto educacional,4.6374,4.2008,9.4157
+Random Forest,B → C,Inclusão do INSE escolar,4.2008,4.1885,0.2931
+Random Forest,C → D,Engenharia de atributos,4.1885,4.2271,-0.9225
+Random Forest,D → D_2023,Janela de treinamento,4.2271,4.1171,2.6021
+Random Forest,D_2023 → E,Inclusão do histórico,4.1171,4.0499,1.6314
+Regressão Linear,A → B,Inclusão do contexto educacional,4.8648,4.4861,7.7836
+Regressão Linear,B → C,Inclusão do INSE escolar,4.4861,4.483,0.0693
+Regressão Linear,C → D,Engenharia de atributos,4.483,4.4599,0.5151
+Regressão Linear,D → D_2023,Janela de treinamento,4.4599,4.4139,1.0326
+Regressão Linear,D_2023 → E,Inclusão do histórico,4.4139,4.2511,3.6868
+Ridge,A → B,Inclusão do contexto educacional,4.8583,4.4814,7.758
+Ridge,B → C,Inclusão do INSE escolar,4.4814,4.4778,0.0792
+Ridge,C → D,Engenharia de atributos,4.4778,4.4536,0.5401
+Ridge,D → D_2023,Janela de treinamento,4.4536,4.4108,0.9614
+Ridge,D_2023 → E,Inclusão do histórico,4.4108,4.2497,3.653
+XGBoost,A → B,Inclusão do contexto educacional,4.5875,4.1739,9.0154
+XGBoost,B → C,Inclusão do INSE escolar,4.1739,4.169,0.1194
+XGBoost,C → D,Engenharia de atributos,4.169,4.1803,-0.271
+XGBoost,D → D_2023,Janela de treinamento,4.1803,4.1394,0.9769
+XGBoost,D_2023 → E,Inclusão do histórico,4.1394,4.1204,0.4598

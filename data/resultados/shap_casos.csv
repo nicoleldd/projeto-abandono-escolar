@@ -1,0 +1,211 @@
+Caso,Variável,Dimensão,Valor observado,SHAP alto risco,Direção
+Alto risco corretamente identificado,TDI_MED,Contexto educacional,37.700000,0.743463,Aumenta a margem
+Alto risco corretamente identificado,SG_UF,Características territoriais,PB,0.26044,Aumenta a margem
+Alto risco corretamente identificado,ABANDONO_LAG_1,Histórico educacional,5.600000,-0.202428,Reduz a margem
+Alto risco corretamente identificado,INSE_MUN_MEDIA,Contexto socioeconômico,4.545700,-0.119811,Reduz a margem
+Alto risco corretamente identificado,Media Horas-Aula Diaria (Ensino Medio),Condições de ensino,4.700000,0.082736,Aumenta a margem
+Alto risco corretamente identificado,IN_BANDA_LARGA,Infraestrutura tecnológica,,0.073303,Aumenta a margem
+Alto risco corretamente identificado,QT_PROF_GESTAO,Recursos humanos,0,-0.06468,Reduz a margem
+Alto risco corretamente identificado,QT_MAT_MED,Porte escolar,745,0.060384,Aumenta a margem
+Alto risco corretamente identificado,NO_REGIAO,Características territoriais,Nordeste,-0.06011,Reduz a margem
+Alto risco corretamente identificado,INSE_ESC_MEDIA,Contexto socioeconômico,4.700000,0.041481,Aumenta a margem
+Alto risco corretamente identificado,LOG_ALUNOS_TURMA_EM,Porte escolar,3.596660,-0.040328,Reduz a margem
+Alto risco corretamente identificado,QT_DESKTOP_ALUNO,Infraestrutura tecnológica,0,-0.033249,Reduz a margem
+Alto risco corretamente identificado,TP_DEPENDENCIA,Características administrativas,2,0.032108,Aumenta a margem
+Alto risco corretamente identificado,QT_PROF_PEDAGOGIA,Recursos humanos,6,-0.027642,Reduz a margem
+Alto risco corretamente identificado,IDX_INFRA_TECNOLOGICA,Infraestrutura tecnológica,0.000000,0.023666,Aumenta a margem
+Alto risco corretamente identificado,PCT_SALAS_CLIMATIZADAS,Infraestrutura física,33.333333,-0.022951,Reduz a margem
+Alto risco corretamente identificado,MATRICULAS_CRESCIMENTO_LOG,Histórico educacional,0.028593,-0.022671,Reduz a margem
+Alto risco corretamente identificado,TDI_LAG_1,Histórico educacional,35.800000,0.022278,Aumenta a margem
+Alto risco corretamente identificado,QT_EQUIP_MULTIMIDIA,Infraestrutura tecnológica,0,0.017085,Aumenta a margem
+Alto risco corretamente identificado,QT_PROF_MONITORES,Recursos humanos,2,-0.013868,Reduz a margem
+Alto risco corretamente identificado,IDX_INFRA_FISICA,Infraestrutura física,0.000000,-0.011268,Reduz a margem
+Alto risco corretamente identificado,TP_REDE_LOCAL,Infraestrutura tecnológica,9,0.010326,Aumenta a margem
+Alto risco corretamente identificado,PCT_IED_ELEVADO,Condições de ensino,29.600000,0.009827,Aumenta a margem
+Alto risco corretamente identificado,QT_PROF_COORDENADOR,Recursos humanos,1,-0.008103,Reduz a margem
+Alto risco corretamente identificado,QT_SALAS_UTILIZADAS,Infraestrutura física,21,-0.006937,Reduz a margem
+Alto risco corretamente identificado,PCT_SALAS_ACESSIVEIS,Acessibilidade,33.333333,-0.005668,Reduz a margem
+Alto risco corretamente identificado,IDX_INFRA_BASICA,Infraestrutura básica,100.000000,-0.005438,Reduz a margem
+Alto risco corretamente identificado,TP_LOCALIZACAO_DIFERENCIADA,Características territoriais,0,-0.004074,Reduz a margem
+Alto risco corretamente identificado,QT_TABLET_ALUNO,Infraestrutura tecnológica,0,-0.004016,Reduz a margem
+Alto risco corretamente identificado,QT_EQUIP_TV,Infraestrutura tecnológica,0,-0.003874,Reduz a margem
+Alto risco corretamente identificado,QT_EQUIP_LOUSA_DIGITAL,Infraestrutura tecnológica,0,0.002653,Aumenta a margem
+Alto risco corretamente identificado,QT_PROF_ASSIST_SOCIAL,Recursos humanos,0,0.002321,Aumenta a margem
+Alto risco corretamente identificado,IN_ALIMENTACAO,Infraestrutura física,1,0.001597,Aumenta a margem
+Alto risco corretamente identificado,IED_MEDIO,Condições de ensino,4.221000,-0.001365,Reduz a margem
+Alto risco corretamente identificado,percentual_acessibilidade (%),Acessibilidade,11.110000,0.001096,Aumenta a margem
+Alto risco corretamente identificado,QT_COMP_PORTATIL_ALUNO,Infraestrutura tecnológica,0,-0.000566,Reduz a margem
+Alto risco corretamente identificado,TP_LOCALIZACAO,Características territoriais,1,-0.000486,Reduz a margem
+Alto risco corretamente identificado,IDX_INFRA_PEDAGOGICA,Infraestrutura pedagógica,33.333333,0.000463,Aumenta a margem
+Alto risco corretamente identificado,QT_PROF_PSICOLOGO,Recursos humanos,0,0.000445,Aumenta a margem
+Alto risco corretamente identificado,INSE_ESC_AUSENTE,Contexto socioeconômico,0,0.000317,Aumenta a margem
+Alto risco corretamente identificado,TIPO_PARCERIA_TRATADO,Características administrativas,Não se aplica,-4.9e-05,Reduz a margem
+Alto risco corretamente identificado,CATEGORIA_PRIVADA_TRATADA,Características administrativas,Não se aplica,3.1e-05,Aumenta a margem
+Alto risco previsto como baixo,SG_UF,Características territoriais,PR,-0.990787,Reduz a margem
+Alto risco previsto como baixo,TDI_MED,Contexto educacional,23.100000,0.131521,Aumenta a margem
+Alto risco previsto como baixo,percentual_acessibilidade (%),Acessibilidade,88.890000,0.079691,Aumenta a margem
+Alto risco previsto como baixo,QT_MAT_MED,Porte escolar,65,-0.078661,Reduz a margem
+Alto risco previsto como baixo,MATRICULAS_CRESCIMENTO_LOG,Histórico educacional,,0.069765,Aumenta a margem
+Alto risco previsto como baixo,QT_TABLET_ALUNO,Infraestrutura tecnológica,40,0.064312,Aumenta a margem
+Alto risco previsto como baixo,Media Horas-Aula Diaria (Ensino Medio),Condições de ensino,4.300000,0.04757,Aumenta a margem
+Alto risco previsto como baixo,TDI_LAG_1,Histórico educacional,,0.045784,Aumenta a margem
+Alto risco previsto como baixo,PCT_IED_ELEVADO,Condições de ensino,36.400000,-0.039772,Reduz a margem
+Alto risco previsto como baixo,NO_REGIAO,Características territoriais,Sul,-0.036926,Reduz a margem
+Alto risco previsto como baixo,INSE_MUN_MEDIA,Contexto socioeconômico,5.181800,0.026196,Aumenta a margem
+Alto risco previsto como baixo,QT_SALAS_UTILIZADAS,Infraestrutura física,11,-0.025987,Reduz a margem
+Alto risco previsto como baixo,ABANDONO_LAG_1,Histórico educacional,,0.02532,Aumenta a margem
+Alto risco previsto como baixo,PCT_SALAS_CLIMATIZADAS,Infraestrutura física,0.000000,0.025174,Aumenta a margem
+Alto risco previsto como baixo,IDX_INFRA_TECNOLOGICA,Infraestrutura tecnológica,55.555556,-0.02517,Reduz a margem
+Alto risco previsto como baixo,IED_MEDIO,Condições de ensino,4.364000,-0.024333,Reduz a margem
+Alto risco previsto como baixo,TP_DEPENDENCIA,Características administrativas,2,0.023778,Aumenta a margem
+Alto risco previsto como baixo,QT_PROF_GESTAO,Recursos humanos,1,-0.020072,Reduz a margem
+Alto risco previsto como baixo,QT_EQUIP_TV,Infraestrutura tecnológica,8,-0.01977,Reduz a margem
+Alto risco previsto como baixo,INSE_ESC_MEDIA,Contexto socioeconômico,,-0.018004,Reduz a margem
+Alto risco previsto como baixo,QT_DESKTOP_ALUNO,Infraestrutura tecnológica,0,-0.01781,Reduz a margem
+Alto risco previsto como baixo,PCT_SALAS_ACESSIVEIS,Acessibilidade,100.000000,-0.017599,Reduz a margem
+Alto risco previsto como baixo,IDX_INFRA_FISICA,Infraestrutura física,81.818182,-0.017068,Reduz a margem
+Alto risco previsto como baixo,LOG_ALUNOS_TURMA_EM,Porte escolar,2.639057,-0.016385,Reduz a margem
+Alto risco previsto como baixo,QT_EQUIP_MULTIMIDIA,Infraestrutura tecnológica,0,-0.016233,Reduz a margem
+Alto risco previsto como baixo,TP_REDE_LOCAL,Infraestrutura tecnológica,2,0.01187,Aumenta a margem
+Alto risco previsto como baixo,QT_PROF_MONITORES,Recursos humanos,0,-0.011214,Reduz a margem
+Alto risco previsto como baixo,IN_BANDA_LARGA,Infraestrutura tecnológica,0.000000,0.008326,Aumenta a margem
+Alto risco previsto como baixo,TP_LOCALIZACAO_DIFERENCIADA,Características territoriais,0,-0.003386,Reduz a margem
+Alto risco previsto como baixo,QT_EQUIP_LOUSA_DIGITAL,Infraestrutura tecnológica,0,0.002159,Aumenta a margem
+Alto risco previsto como baixo,QT_COMP_PORTATIL_ALUNO,Infraestrutura tecnológica,0,0.002094,Aumenta a margem
+Alto risco previsto como baixo,IDX_INFRA_BASICA,Infraestrutura básica,100.000000,-0.00208,Reduz a margem
+Alto risco previsto como baixo,INSE_ESC_AUSENTE,Contexto socioeconômico,1,-0.001648,Reduz a margem
+Alto risco previsto como baixo,QT_PROF_PEDAGOGIA,Recursos humanos,7,-0.001503,Reduz a margem
+Alto risco previsto como baixo,TP_LOCALIZACAO,Características territoriais,1,0.001362,Aumenta a margem
+Alto risco previsto como baixo,QT_PROF_COORDENADOR,Recursos humanos,0,0.001329,Aumenta a margem
+Alto risco previsto como baixo,IN_ALIMENTACAO,Infraestrutura física,1,0.001131,Aumenta a margem
+Alto risco previsto como baixo,QT_PROF_ASSIST_SOCIAL,Recursos humanos,0,0.000833,Aumenta a margem
+Alto risco previsto como baixo,QT_PROF_PSICOLOGO,Recursos humanos,0,0.000457,Aumenta a margem
+Alto risco previsto como baixo,CATEGORIA_PRIVADA_TRATADA,Características administrativas,Não se aplica,0.000319,Aumenta a margem
+Alto risco previsto como baixo,IDX_INFRA_PEDAGOGICA,Infraestrutura pedagógica,50.000000,0.000308,Aumenta a margem
+Alto risco previsto como baixo,TIPO_PARCERIA_TRATADO,Características administrativas,Não se aplica,-7.8e-05,Reduz a margem
+Falso alerta de alto risco,ABANDONO_LAG_1,Histórico educacional,13.400000,0.582022,Aumenta a margem
+Falso alerta de alto risco,SG_UF,Características territoriais,RS,0.408404,Aumenta a margem
+Falso alerta de alto risco,INSE_MUN_MEDIA,Contexto socioeconômico,5.355700,0.190526,Aumenta a margem
+Falso alerta de alto risco,QT_MAT_MED,Porte escolar,80,-0.087469,Reduz a margem
+Falso alerta de alto risco,TDI_MED,Contexto educacional,20.000000,-0.07825,Reduz a margem
+Falso alerta de alto risco,PCT_SALAS_CLIMATIZADAS,Infraestrutura física,100.000000,-0.073147,Reduz a margem
+Falso alerta de alto risco,QT_PROF_GESTAO,Recursos humanos,2,0.040566,Aumenta a margem
+Falso alerta de alto risco,TDI_LAG_1,Histórico educacional,32.900000,-0.040264,Reduz a margem
+Falso alerta de alto risco,PCT_IED_ELEVADO,Condições de ensino,37.600000,0.036457,Aumenta a margem
+Falso alerta de alto risco,IDX_INFRA_TECNOLOGICA,Infraestrutura tecnológica,55.555556,-0.034715,Reduz a margem
+Falso alerta de alto risco,TP_DEPENDENCIA,Características administrativas,2,0.03181,Aumenta a margem
+Falso alerta de alto risco,IED_MEDIO,Condições de ensino,4.315000,0.028723,Aumenta a margem
+Falso alerta de alto risco,QT_COMP_PORTATIL_ALUNO,Infraestrutura tecnológica,75,-0.028127,Reduz a margem
+Falso alerta de alto risco,QT_DESKTOP_ALUNO,Infraestrutura tecnológica,0,-0.024443,Reduz a margem
+Falso alerta de alto risco,INSE_ESC_MEDIA,Contexto socioeconômico,5.390000,-0.021093,Reduz a margem
+Falso alerta de alto risco,MATRICULAS_CRESCIMENTO_LOG,Histórico educacional,-0.060625,-0.016894,Reduz a margem
+Falso alerta de alto risco,Media Horas-Aula Diaria (Ensino Medio),Condições de ensino,4.300000,-0.013913,Reduz a margem
+Falso alerta de alto risco,LOG_ALUNOS_TURMA_EM,Porte escolar,3.044522,0.009144,Aumenta a margem
+Falso alerta de alto risco,IDX_INFRA_FISICA,Infraestrutura física,45.454545,0.008408,Aumenta a margem
+Falso alerta de alto risco,QT_SALAS_UTILIZADAS,Infraestrutura física,9,-0.007702,Reduz a margem
+Falso alerta de alto risco,IN_BANDA_LARGA,Infraestrutura tecnológica,1.000000,-0.007381,Reduz a margem
+Falso alerta de alto risco,QT_PROF_COORDENADOR,Recursos humanos,0,0.006884,Aumenta a margem
+Falso alerta de alto risco,QT_EQUIP_MULTIMIDIA,Infraestrutura tecnológica,5,0.006657,Aumenta a margem
+Falso alerta de alto risco,QT_TABLET_ALUNO,Infraestrutura tecnológica,0,-0.005401,Reduz a margem
+Falso alerta de alto risco,QT_EQUIP_TV,Infraestrutura tecnológica,1,-0.004323,Reduz a margem
+Falso alerta de alto risco,QT_PROF_PEDAGOGIA,Recursos humanos,6,0.004195,Aumenta a margem
+Falso alerta de alto risco,QT_PROF_MONITORES,Recursos humanos,1,0.003223,Aumenta a margem
+Falso alerta de alto risco,IDX_INFRA_PEDAGOGICA,Infraestrutura pedagógica,66.666667,-0.003218,Reduz a margem
+Falso alerta de alto risco,TP_LOCALIZACAO_DIFERENCIADA,Características territoriais,0,-0.00282,Reduz a margem
+Falso alerta de alto risco,percentual_acessibilidade (%),Acessibilidade,33.330000,-0.002602,Reduz a margem
+Falso alerta de alto risco,PCT_SALAS_ACESSIVEIS,Acessibilidade,0.000000,0.002268,Aumenta a margem
+Falso alerta de alto risco,IDX_INFRA_BASICA,Infraestrutura básica,100.000000,-0.002106,Reduz a margem
+Falso alerta de alto risco,QT_EQUIP_LOUSA_DIGITAL,Infraestrutura tecnológica,0,0.002004,Aumenta a margem
+Falso alerta de alto risco,QT_PROF_ASSIST_SOCIAL,Recursos humanos,0,0.001577,Aumenta a margem
+Falso alerta de alto risco,NO_REGIAO,Características territoriais,Sul,0.001263,Aumenta a margem
+Falso alerta de alto risco,QT_PROF_PSICOLOGO,Recursos humanos,0,0.001031,Aumenta a margem
+Falso alerta de alto risco,IN_ALIMENTACAO,Infraestrutura física,1,0.000985,Aumenta a margem
+Falso alerta de alto risco,CATEGORIA_PRIVADA_TRATADA,Características administrativas,Não se aplica,0.000595,Aumenta a margem
+Falso alerta de alto risco,INSE_ESC_AUSENTE,Contexto socioeconômico,0,0.000162,Aumenta a margem
+Falso alerta de alto risco,TP_REDE_LOCAL,Infraestrutura tecnológica,3,0.000133,Aumenta a margem
+Falso alerta de alto risco,TP_LOCALIZACAO,Características territoriais,1,0.000115,Aumenta a margem
+Falso alerta de alto risco,TIPO_PARCERIA_TRATADO,Características administrativas,Não se aplica,-4e-05,Reduz a margem
+Baixo risco corretamente identificado,TDI_MED,Contexto educacional,1.400000,-1.372629,Reduz a margem
+Baixo risco corretamente identificado,ABANDONO_LAG_1,Histórico educacional,0.000000,-0.98575,Reduz a margem
+Baixo risco corretamente identificado,INSE_ESC_MEDIA,Contexto socioeconômico,,-0.706692,Reduz a margem
+Baixo risco corretamente identificado,TP_DEPENDENCIA,Características administrativas,4,-0.402343,Reduz a margem
+Baixo risco corretamente identificado,QT_SALAS_UTILIZADAS,Infraestrutura física,46,-0.22449,Reduz a margem
+Baixo risco corretamente identificado,INSE_MUN_MEDIA,Contexto socioeconômico,5.522400,0.159509,Aumenta a margem
+Baixo risco corretamente identificado,TDI_LAG_1,Histórico educacional,1.500000,-0.128436,Reduz a margem
+Baixo risco corretamente identificado,MATRICULAS_CRESCIMENTO_LOG,Histórico educacional,0.039414,-0.103172,Reduz a margem
+Baixo risco corretamente identificado,QT_PROF_GESTAO,Recursos humanos,7,0.086724,Aumenta a margem
+Baixo risco corretamente identificado,Media Horas-Aula Diaria (Ensino Medio),Condições de ensino,5.800000,-0.081749,Reduz a margem
+Baixo risco corretamente identificado,QT_PROF_MONITORES,Recursos humanos,11,0.070062,Aumenta a margem
+Baixo risco corretamente identificado,LOG_ALUNOS_TURMA_EM,Porte escolar,3.420066,-0.065662,Reduz a margem
+Baixo risco corretamente identificado,QT_DESKTOP_ALUNO,Infraestrutura tecnológica,56,-0.063318,Reduz a margem
+Baixo risco corretamente identificado,IN_ALIMENTACAO,Infraestrutura física,0,-0.055138,Reduz a margem
+Baixo risco corretamente identificado,PCT_IED_ELEVADO,Condições de ensino,5.300000,-0.047115,Reduz a margem
+Baixo risco corretamente identificado,QT_EQUIP_TV,Infraestrutura tecnológica,3,-0.043008,Reduz a margem
+Baixo risco corretamente identificado,QT_EQUIP_MULTIMIDIA,Infraestrutura tecnológica,0,0.039783,Aumenta a margem
+Baixo risco corretamente identificado,QT_COMP_PORTATIL_ALUNO,Infraestrutura tecnológica,40,-0.037076,Reduz a margem
+Baixo risco corretamente identificado,PCT_SALAS_CLIMATIZADAS,Infraestrutura física,0.000000,0.03553,Aumenta a margem
+Baixo risco corretamente identificado,QT_MAT_MED,Porte escolar,207,-0.035453,Reduz a margem
+Baixo risco corretamente identificado,IED_MEDIO,Condições de ensino,3.370000,-0.033669,Reduz a margem
+Baixo risco corretamente identificado,NO_REGIAO,Características territoriais,Sudeste,0.028971,Aumenta a margem
+Baixo risco corretamente identificado,QT_PROF_PEDAGOGIA,Recursos humanos,1,-0.025842,Reduz a margem
+Baixo risco corretamente identificado,CATEGORIA_PRIVADA_TRATADA,Características administrativas,1,-0.024634,Reduz a margem
+Baixo risco corretamente identificado,IDX_INFRA_PEDAGOGICA,Infraestrutura pedagógica,100.000000,-0.022326,Reduz a margem
+Baixo risco corretamente identificado,percentual_acessibilidade (%),Acessibilidade,0.000000,0.020681,Aumenta a margem
+Baixo risco corretamente identificado,QT_TABLET_ALUNO,Infraestrutura tecnológica,0,-0.019597,Reduz a margem
+Baixo risco corretamente identificado,SG_UF,Características territoriais,SP,0.018275,Aumenta a margem
+Baixo risco corretamente identificado,QT_PROF_ASSIST_SOCIAL,Recursos humanos,2,-0.010726,Reduz a margem
+Baixo risco corretamente identificado,IDX_INFRA_TECNOLOGICA,Infraestrutura tecnológica,77.777778,-0.008955,Reduz a margem
+Baixo risco corretamente identificado,QT_PROF_COORDENADOR,Recursos humanos,3,-0.006901,Reduz a margem
+Baixo risco corretamente identificado,QT_PROF_PSICOLOGO,Recursos humanos,1,-0.006849,Reduz a margem
+Baixo risco corretamente identificado,IN_BANDA_LARGA,Infraestrutura tecnológica,1.000000,-0.00624,Reduz a margem
+Baixo risco corretamente identificado,INSE_ESC_AUSENTE,Contexto socioeconômico,1,-0.004326,Reduz a margem
+Baixo risco corretamente identificado,PCT_SALAS_ACESSIVEIS,Acessibilidade,0.000000,0.004162,Aumenta a margem
+Baixo risco corretamente identificado,IDX_INFRA_FISICA,Infraestrutura física,63.636364,0.004142,Aumenta a margem
+Baixo risco corretamente identificado,QT_EQUIP_LOUSA_DIGITAL,Infraestrutura tecnológica,4,-0.004123,Reduz a margem
+Baixo risco corretamente identificado,IDX_INFRA_BASICA,Infraestrutura básica,100.000000,-0.002263,Reduz a margem
+Baixo risco corretamente identificado,TP_REDE_LOCAL,Infraestrutura tecnológica,3,-0.002123,Reduz a margem
+Baixo risco corretamente identificado,TP_LOCALIZACAO_DIFERENCIADA,Características territoriais,0,-0.001952,Reduz a margem
+Baixo risco corretamente identificado,TP_LOCALIZACAO,Características territoriais,1,-0.000692,Reduz a margem
+Baixo risco corretamente identificado,TIPO_PARCERIA_TRATADO,Características administrativas,Não se aplica,-0.000543,Reduz a margem
+Médio risco corretamente identificado,ABANDONO_LAG_1,Histórico educacional,0.000000,-0.941363,Reduz a margem
+Médio risco corretamente identificado,SG_UF,Características territoriais,RS,0.390368,Aumenta a margem
+Médio risco corretamente identificado,INSE_MUN_MEDIA,Contexto socioeconômico,5.570000,0.2955,Aumenta a margem
+Médio risco corretamente identificado,INSE_ESC_MEDIA,Contexto socioeconômico,5.570000,-0.252845,Reduz a margem
+Médio risco corretamente identificado,Media Horas-Aula Diaria (Ensino Medio),Condições de ensino,5.300000,-0.203935,Reduz a margem
+Médio risco corretamente identificado,QT_EQUIP_MULTIMIDIA,Infraestrutura tecnológica,88888,-0.195504,Reduz a margem
+Médio risco corretamente identificado,PCT_SALAS_CLIMATIZADAS,Infraestrutura física,100.000000,-0.153333,Reduz a margem
+Médio risco corretamente identificado,TDI_LAG_1,Histórico educacional,15.200000,0.09629,Aumenta a margem
+Médio risco corretamente identificado,QT_MAT_MED,Porte escolar,53,-0.090272,Reduz a margem
+Médio risco corretamente identificado,QT_PROF_GESTAO,Recursos humanos,0,-0.077151,Reduz a margem
+Médio risco corretamente identificado,TP_DEPENDENCIA,Características administrativas,2,0.060814,Aumenta a margem
+Médio risco corretamente identificado,TDI_MED,Contexto educacional,18.900000,0.059248,Aumenta a margem
+Médio risco corretamente identificado,MATRICULAS_CRESCIMENTO_LOG,Histórico educacional,0.141651,-0.044638,Reduz a margem
+Médio risco corretamente identificado,IN_BANDA_LARGA,Infraestrutura tecnológica,0.000000,0.036281,Aumenta a margem
+Médio risco corretamente identificado,PCT_IED_ELEVADO,Condições de ensino,25.000000,0.032127,Aumenta a margem
+Médio risco corretamente identificado,percentual_acessibilidade (%),Acessibilidade,33.330000,-0.031074,Reduz a margem
+Médio risco corretamente identificado,PCT_SALAS_ACESSIVEIS,Acessibilidade,100.000000,-0.029731,Reduz a margem
+Médio risco corretamente identificado,IDX_INFRA_TECNOLOGICA,Infraestrutura tecnológica,88.888889,0.026526,Aumenta a margem
+Médio risco corretamente identificado,IDX_INFRA_PEDAGOGICA,Infraestrutura pedagógica,100.000000,-0.021944,Reduz a margem
+Médio risco corretamente identificado,QT_TABLET_ALUNO,Infraestrutura tecnológica,1,-0.020889,Reduz a margem
+Médio risco corretamente identificado,QT_PROF_MONITORES,Recursos humanos,2,0.020466,Aumenta a margem
+Médio risco corretamente identificado,IED_MEDIO,Condições de ensino,4.000000,-0.016443,Reduz a margem
+Médio risco corretamente identificado,QT_COMP_PORTATIL_ALUNO,Infraestrutura tecnológica,30,-0.01582,Reduz a margem
+Médio risco corretamente identificado,LOG_ALUNOS_TURMA_EM,Porte escolar,2.926739,0.013943,Aumenta a margem
+Médio risco corretamente identificado,QT_EQUIP_TV,Infraestrutura tecnológica,2,-0.013925,Reduz a margem
+Médio risco corretamente identificado,IDX_INFRA_FISICA,Infraestrutura física,72.727273,-0.010896,Reduz a margem
+Médio risco corretamente identificado,QT_DESKTOP_ALUNO,Infraestrutura tecnológica,12,0.010661,Aumenta a margem
+Médio risco corretamente identificado,QT_EQUIP_LOUSA_DIGITAL,Infraestrutura tecnológica,0,0.007444,Aumenta a margem
+Médio risco corretamente identificado,TP_REDE_LOCAL,Infraestrutura tecnológica,3,-0.006962,Reduz a margem
+Médio risco corretamente identificado,QT_SALAS_UTILIZADAS,Infraestrutura física,4,-0.003712,Reduz a margem
+Médio risco corretamente identificado,IN_ALIMENTACAO,Infraestrutura física,1,0.003578,Aumenta a margem
+Médio risco corretamente identificado,NO_REGIAO,Características territoriais,Sul,-0.003268,Reduz a margem
+Médio risco corretamente identificado,IDX_INFRA_BASICA,Infraestrutura básica,100.000000,-0.002927,Reduz a margem
+Médio risco corretamente identificado,TP_LOCALIZACAO_DIFERENCIADA,Características territoriais,0,-0.00259,Reduz a margem
+Médio risco corretamente identificado,QT_PROF_PSICOLOGO,Recursos humanos,0,0.001104,Aumenta a margem
+Médio risco corretamente identificado,CATEGORIA_PRIVADA_TRATADA,Características administrativas,Não se aplica,0.000877,Aumenta a margem
+Médio risco corretamente identificado,QT_PROF_COORDENADOR,Recursos humanos,0,-0.000814,Reduz a margem
+Médio risco corretamente identificado,INSE_ESC_AUSENTE,Contexto socioeconômico,0,0.000796,Aumenta a margem
+Médio risco corretamente identificado,QT_PROF_PEDAGOGIA,Recursos humanos,2,0.000726,Aumenta a margem
+Médio risco corretamente identificado,TP_LOCALIZACAO,Características territoriais,1,0.000504,Aumenta a margem
+Médio risco corretamente identificado,QT_PROF_ASSIST_SOCIAL,Recursos humanos,0,0.00027,Aumenta a margem
+Médio risco corretamente identificado,TIPO_PARCERIA_TRATADO,Características administrativas,Não se aplica,-9.1e-05,Reduz a margem

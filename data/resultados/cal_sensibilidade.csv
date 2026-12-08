@@ -1,0 +1,65 @@
+Conjunto,Componente,Estratégia,Faixas solicitadas,Faixas efetivas,ECE,MCE,Menor quantidade por faixa
+Validação - 2024,Ocorrência de abandono,uniforme,5,5,0.041639,0.114119,2770
+Validação - 2024,Ocorrência de abandono,quantis,5,6,0.045985,0.101156,1
+Validação - 2024,Ocorrência de abandono,uniforme,10,10,0.045658,0.122074,1270
+Validação - 2024,Ocorrência de abandono,quantis,10,11,0.045985,0.124916,1
+Validação - 2024,Ocorrência de abandono,uniforme,15,15,0.045448,0.131647,856
+Validação - 2024,Ocorrência de abandono,quantis,15,16,0.045985,0.128466,1
+Validação - 2024,Ocorrência de abandono,uniforme,20,20,0.045658,0.134894,620
+Validação - 2024,Ocorrência de abandono,quantis,20,21,0.045985,0.125953,1
+Validação - 2024,Risco baixo,uniforme,5,5,0.032276,0.090719,2563
+Validação - 2024,Risco baixo,quantis,5,6,0.024778,0.063893,1
+Validação - 2024,Risco baixo,uniforme,10,10,0.032276,0.091311,1219
+Validação - 2024,Risco baixo,quantis,10,11,0.032271,0.077985,1
+Validação - 2024,Risco baixo,uniforme,15,15,0.032276,0.093788,798
+Validação - 2024,Risco baixo,quantis,15,16,0.032189,0.09272,1
+Validação - 2024,Risco baixo,uniforme,20,20,0.033012,0.095115,595
+Validação - 2024,Risco baixo,quantis,20,21,0.032271,0.094902,1
+Validação - 2024,Risco médio,uniforme,5,5,0.018034,0.065229,1269
+Validação - 2024,Risco médio,quantis,5,6,0.022034,0.042413,1
+Validação - 2024,Risco médio,uniforme,10,10,0.02476,0.083319,35
+Validação - 2024,Risco médio,quantis,10,11,0.026232,0.0434,1
+Validação - 2024,Risco médio,uniforme,15,14,0.026478,0.068045,236
+Validação - 2024,Risco médio,quantis,15,16,0.025534,0.05345,1
+Validação - 2024,Risco médio,uniforme,20,19,0.025781,0.102762,35
+Validação - 2024,Risco médio,quantis,20,21,0.026232,0.059207,1
+Validação - 2024,Risco alto,uniforme,5,5,0.019731,0.117021,865
+Validação - 2024,Risco alto,quantis,5,6,0.019731,0.074556,1
+Validação - 2024,Risco alto,uniforme,10,10,0.019731,0.127079,258
+Validação - 2024,Risco alto,quantis,10,11,0.020273,0.106316,1
+Validação - 2024,Risco alto,uniforme,15,15,0.02073,0.126579,72
+Validação - 2024,Risco alto,quantis,15,16,0.02127,0.1156,1
+Validação - 2024,Risco alto,uniforme,20,20,0.021595,0.128164,13
+Validação - 2024,Risco alto,quantis,20,21,0.02114,0.117629,1
+Teste - 2025,Ocorrência de abandono,uniforme,5,5,0.006953,0.024186,2969
+Teste - 2025,Ocorrência de abandono,quantis,5,6,0.004627,0.009688,1
+Teste - 2025,Ocorrência de abandono,uniforme,10,10,0.010354,0.025756,1444
+Teste - 2025,Ocorrência de abandono,quantis,10,11,0.007355,0.020353,1
+Teste - 2025,Ocorrência de abandono,uniforme,15,15,0.011005,0.033002,954
+Teste - 2025,Ocorrência de abandono,quantis,15,16,0.009261,0.018452,1
+Teste - 2025,Ocorrência de abandono,uniforme,20,20,0.010786,0.033654,714
+Teste - 2025,Ocorrência de abandono,quantis,20,21,0.009502,0.022144,1
+Teste - 2025,Risco baixo,uniforme,5,5,0.073848,0.151371,2824
+Teste - 2025,Risco baixo,quantis,5,6,0.073848,0.135025,1
+Teste - 2025,Risco baixo,uniforme,10,10,0.073848,0.168053,1335
+Teste - 2025,Risco baixo,quantis,10,11,0.073848,0.149457,1
+Teste - 2025,Risco baixo,uniforme,15,15,0.073848,0.164858,877
+Teste - 2025,Risco baixo,quantis,15,16,0.074051,0.153077,1
+Teste - 2025,Risco baixo,uniforme,20,20,0.073848,0.174063,626
+Teste - 2025,Risco baixo,quantis,20,21,0.073848,0.157076,1
+Teste - 2025,Risco médio,uniforme,5,5,0.028302,0.05125,1426
+Teste - 2025,Risco médio,quantis,5,6,0.028302,0.051055,1
+Teste - 2025,Risco médio,uniforme,10,10,0.028302,0.065776,52
+Teste - 2025,Risco médio,quantis,10,11,0.028302,0.052529,1
+Teste - 2025,Risco médio,uniforme,15,15,0.028315,0.065359,3
+Teste - 2025,Risco médio,quantis,15,16,0.028302,0.0564,1
+Teste - 2025,Risco médio,uniforme,20,19,0.028302,0.065776,52
+Teste - 2025,Risco médio,quantis,20,21,0.028416,0.067098,1
+Teste - 2025,Risco alto,uniforme,5,5,0.045545,0.293814,484
+Teste - 2025,Risco alto,quantis,5,6,0.045545,0.161013,1
+Teste - 2025,Risco alto,uniforme,10,10,0.045545,0.337849,116
+Teste - 2025,Risco alto,quantis,10,11,0.045545,0.232058,1
+Teste - 2025,Risco alto,uniforme,15,15,0.045545,0.41416,19
+Teste - 2025,Risco alto,quantis,15,16,0.045545,0.273701,1
+Teste - 2025,Risco alto,uniforme,20,19,0.045545,0.359347,116
+Teste - 2025,Risco alto,quantis,20,21,0.045584,0.285739,1

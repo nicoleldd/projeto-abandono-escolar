@@ -1,0 +1,211 @@
+Variável,SHAP médio absoluto,Dimensão,Importância relativa (%),Componente
+ABANDONO_LAG_1,0.907237,Histórico educacional,28.920343,Ocorrência
+QT_MAT_MED,0.387277,Porte escolar,12.345385,Ocorrência
+SG_UF,0.346723,Características territoriais,11.052642,Ocorrência
+TDI_MED,0.282411,Contexto educacional,9.002527,Ocorrência
+TP_DEPENDENCIA,0.264566,Características administrativas,8.433667,Ocorrência
+INSE_ESC_MEDIA,0.159487,Contexto socioeconômico,5.084025,Ocorrência
+QT_PROF_GESTAO,0.1037,Recursos humanos,3.305677,Ocorrência
+CATEGORIA_PRIVADA_TRATADA,0.090262,Características administrativas,2.87731,Ocorrência
+NO_REGIAO,0.05684,Características territoriais,1.811904,Ocorrência
+INSE_MUN_MEDIA,0.056476,Contexto socioeconômico,1.800316,Ocorrência
+QT_TABLET_ALUNO,0.048081,Infraestrutura tecnológica,1.532681,Ocorrência
+Media Horas-Aula Diaria (Ensino Medio),0.04423,Condições de ensino,1.409949,Ocorrência
+LOG_ALUNOS_TURMA_EM,0.03891,Porte escolar,1.240355,Ocorrência
+MATRICULAS_CRESCIMENTO_LOG,0.038399,Histórico educacional,1.224054,Ocorrência
+TDI_LAG_1,0.038132,Histórico educacional,1.215547,Ocorrência
+QT_EQUIP_MULTIMIDIA,0.027156,Infraestrutura tecnológica,0.86565,Ocorrência
+QT_EQUIP_TV,0.025608,Infraestrutura tecnológica,0.816301,Ocorrência
+PCT_SALAS_CLIMATIZADAS,0.022728,Infraestrutura física,0.724521,Ocorrência
+QT_PROF_PEDAGOGIA,0.019434,Recursos humanos,0.619518,Ocorrência
+QT_SALAS_UTILIZADAS,0.017939,Infraestrutura física,0.571852,Ocorrência
+IED_MEDIO,0.014042,Condições de ensino,0.447629,Ocorrência
+PCT_IED_ELEVADO,0.014007,Condições de ensino,0.446495,Ocorrência
+TP_REDE_LOCAL,0.013233,Infraestrutura tecnológica,0.421847,Ocorrência
+QT_EQUIP_LOUSA_DIGITAL,0.012819,Infraestrutura tecnológica,0.408636,Ocorrência
+QT_COMP_PORTATIL_ALUNO,0.012461,Infraestrutura tecnológica,0.397234,Ocorrência
+QT_PROF_COORDENADOR,0.00985,Recursos humanos,0.313982,Ocorrência
+PCT_SALAS_ACESSIVEIS,0.009745,Acessibilidade,0.310639,Ocorrência
+QT_DESKTOP_ALUNO,0.007761,Infraestrutura tecnológica,0.247386,Ocorrência
+IDX_INFRA_PEDAGOGICA,0.007704,Infraestrutura pedagógica,0.245593,Ocorrência
+IDX_INFRA_FISICA,0.007485,Infraestrutura física,0.238595,Ocorrência
+IDX_INFRA_TECNOLOGICA,0.007479,Infraestrutura tecnológica,0.2384,Ocorrência
+TP_LOCALIZACAO,0.006365,Características territoriais,0.202903,Ocorrência
+percentual_acessibilidade (%),0.006141,Acessibilidade,0.195757,Ocorrência
+INSE_ESC_AUSENTE,0.005594,Contexto socioeconômico,0.178328,Ocorrência
+IDX_INFRA_BASICA,0.005323,Infraestrutura básica,0.169676,Ocorrência
+TIPO_PARCERIA_TRATADO,0.005258,Características administrativas,0.167613,Ocorrência
+IN_BANDA_LARGA,0.005104,Infraestrutura tecnológica,0.16271,Ocorrência
+QT_PROF_MONITORES,0.003894,Recursos humanos,0.124141,Ocorrência
+QT_PROF_PSICOLOGO,0.002531,Recursos humanos,0.080683,Ocorrência
+QT_PROF_ASSIST_SOCIAL,0.001831,Recursos humanos,0.058382,Ocorrência
+IN_ALIMENTACAO,0.001696,Infraestrutura física,0.05406,Ocorrência
+TP_LOCALIZACAO_DIFERENCIADA,0.001101,Características territoriais,0.035088,Ocorrência
+TDI_MED,1.460935,Contexto educacional,25.758087,Magnitude
+ABANDONO_LAG_1,1.352652,Histórico educacional,23.84893,Magnitude
+QT_MAT_MED,0.413709,Porte escolar,7.294192,Magnitude
+SG_UF,0.369044,Características territoriais,6.506704,Magnitude
+INSE_MUN_MEDIA,0.292415,Contexto socioeconômico,5.155636,Magnitude
+LOG_ALUNOS_TURMA_EM,0.260215,Porte escolar,4.587908,Magnitude
+INSE_ESC_MEDIA,0.164083,Contexto socioeconômico,2.892993,Magnitude
+Media Horas-Aula Diaria (Ensino Medio),0.147913,Condições de ensino,2.607882,Magnitude
+PCT_SALAS_CLIMATIZADAS,0.131918,Infraestrutura física,2.325871,Magnitude
+NO_REGIAO,0.126197,Características territoriais,2.225005,Magnitude
+QT_PROF_GESTAO,0.118464,Recursos humanos,2.088662,Magnitude
+TDI_LAG_1,0.104453,Histórico educacional,1.841637,Magnitude
+IDX_INFRA_BASICA,0.080057,Infraestrutura básica,1.411496,Magnitude
+MATRICULAS_CRESCIMENTO_LOG,0.070926,Histórico educacional,1.250519,Magnitude
+TP_DEPENDENCIA,0.066319,Características administrativas,1.169282,Magnitude
+IN_BANDA_LARGA,0.063967,Infraestrutura tecnológica,1.127809,Magnitude
+IED_MEDIO,0.051176,Condições de ensino,0.902296,Magnitude
+QT_PROF_COORDENADOR,0.045556,Recursos humanos,0.803201,Magnitude
+QT_SALAS_UTILIZADAS,0.044445,Infraestrutura física,0.783616,Magnitude
+PCT_IED_ELEVADO,0.033136,Condições de ensino,0.584221,Magnitude
+IDX_INFRA_FISICA,0.030517,Infraestrutura física,0.538045,Magnitude
+QT_EQUIP_MULTIMIDIA,0.029945,Infraestrutura tecnológica,0.52797,Magnitude
+IDX_INFRA_PEDAGOGICA,0.029154,Infraestrutura pedagógica,0.514024,Magnitude
+TP_LOCALIZACAO_DIFERENCIADA,0.028487,Características territoriais,0.502253,Magnitude
+QT_PROF_PEDAGOGIA,0.018304,Recursos humanos,0.322722,Magnitude
+INSE_ESC_AUSENTE,0.015864,Contexto socioeconômico,0.279697,Magnitude
+IDX_INFRA_TECNOLOGICA,0.015748,Infraestrutura tecnológica,0.277663,Magnitude
+QT_DESKTOP_ALUNO,0.015021,Infraestrutura tecnológica,0.264835,Magnitude
+CATEGORIA_PRIVADA_TRATADA,0.014705,Características administrativas,0.259259,Magnitude
+PCT_SALAS_ACESSIVEIS,0.012446,Acessibilidade,0.219435,Magnitude
+QT_EQUIP_TV,0.011854,Infraestrutura tecnológica,0.209008,Magnitude
+percentual_acessibilidade (%),0.011008,Acessibilidade,0.194077,Magnitude
+QT_TABLET_ALUNO,0.010312,Infraestrutura tecnológica,0.181805,Magnitude
+TP_REDE_LOCAL,0.006542,Infraestrutura tecnológica,0.115343,Magnitude
+QT_COMP_PORTATIL_ALUNO,0.006406,Infraestrutura tecnológica,0.112941,Magnitude
+TP_LOCALIZACAO,0.00431,Características territoriais,0.075996,Magnitude
+QT_PROF_ASSIST_SOCIAL,0.004262,Recursos humanos,0.075143,Magnitude
+IN_ALIMENTACAO,0.003582,Infraestrutura física,0.063152,Magnitude
+TIPO_PARCERIA_TRATADO,0.002226,Características administrativas,0.039241,Magnitude
+QT_PROF_MONITORES,0.001674,Recursos humanos,0.029511,Magnitude
+QT_PROF_PSICOLOGO,0.000946,Recursos humanos,0.016674,Magnitude
+QT_EQUIP_LOUSA_DIGITAL,0.000865,Infraestrutura tecnológica,0.015256,Magnitude
+ABANDONO_LAG_1,0.671036,Histórico educacional,30.826708,Risco baixo
+SG_UF,0.247669,Características territoriais,11.377666,Risco baixo
+TDI_MED,0.243064,Contexto educacional,11.166139,Risco baixo
+TP_DEPENDENCIA,0.18571,Características administrativas,8.531321,Risco baixo
+QT_MAT_MED,0.125195,Porte escolar,5.751331,Risco baixo
+QT_PROF_GESTAO,0.075128,Recursos humanos,3.451288,Risco baixo
+INSE_ESC_MEDIA,0.07361,Contexto socioeconômico,3.381589,Risco baixo
+NO_REGIAO,0.059655,Características territoriais,2.740499,Risco baixo
+INSE_MUN_MEDIA,0.038655,Contexto socioeconômico,1.775761,Risco baixo
+Media Horas-Aula Diaria (Ensino Medio),0.033966,Condições de ensino,1.560357,Risco baixo
+LOG_ALUNOS_TURMA_EM,0.029535,Porte escolar,1.356814,Risco baixo
+PCT_SALAS_CLIMATIZADAS,0.029342,Infraestrutura física,1.347942,Risco baixo
+QT_EQUIP_TV,0.027978,Infraestrutura tecnológica,1.285276,Risco baixo
+TDI_LAG_1,0.027596,Histórico educacional,1.267743,Risco baixo
+QT_EQUIP_MULTIMIDIA,0.026977,Infraestrutura tecnológica,1.23928,Risco baixo
+QT_TABLET_ALUNO,0.026838,Infraestrutura tecnológica,1.232924,Risco baixo
+CATEGORIA_PRIVADA_TRATADA,0.025794,Características administrativas,1.184931,Risco baixo
+MATRICULAS_CRESCIMENTO_LOG,0.023934,Histórico educacional,1.099505,Risco baixo
+QT_PROF_PEDAGOGIA,0.0226,Recursos humanos,1.038225,Risco baixo
+QT_SALAS_UTILIZADAS,0.022361,Infraestrutura física,1.027236,Risco baixo
+QT_DESKTOP_ALUNO,0.015033,Infraestrutura tecnológica,0.69059,Risco baixo
+IED_MEDIO,0.013774,Condições de ensino,0.632779,Risco baixo
+PCT_IED_ELEVADO,0.013606,Condições de ensino,0.625063,Risco baixo
+IDX_INFRA_FISICA,0.012223,Infraestrutura física,0.561517,Risco baixo
+QT_COMP_PORTATIL_ALUNO,0.012189,Infraestrutura tecnológica,0.559938,Risco baixo
+QT_PROF_COORDENADOR,0.011467,Recursos humanos,0.5268,Risco baixo
+PCT_SALAS_ACESSIVEIS,0.010988,Acessibilidade,0.504762,Risco baixo
+IDX_INFRA_PEDAGOGICA,0.01067,Infraestrutura pedagógica,0.490157,Risco baixo
+TP_REDE_LOCAL,0.008405,Infraestrutura tecnológica,0.386137,Risco baixo
+TP_LOCALIZACAO,0.007759,Características territoriais,0.356456,Risco baixo
+IDX_INFRA_TECNOLOGICA,0.007371,Infraestrutura tecnológica,0.338624,Risco baixo
+percentual_acessibilidade (%),0.006999,Acessibilidade,0.321531,Risco baixo
+QT_PROF_MONITORES,0.005565,Recursos humanos,0.255671,Risco baixo
+QT_EQUIP_LOUSA_DIGITAL,0.005225,Infraestrutura tecnológica,0.24002,Risco baixo
+IDX_INFRA_BASICA,0.004813,Infraestrutura básica,0.221086,Risco baixo
+QT_PROF_ASSIST_SOCIAL,0.003779,Recursos humanos,0.17362,Risco baixo
+IN_BANDA_LARGA,0.003153,Infraestrutura tecnológica,0.144835,Risco baixo
+IN_ALIMENTACAO,0.001745,Infraestrutura física,0.080163,Risco baixo
+TIPO_PARCERIA_TRATADO,0.00171,Características administrativas,0.078538,Risco baixo
+QT_PROF_PSICOLOGO,0.001283,Recursos humanos,0.058918,Risco baixo
+TP_LOCALIZACAO_DIFERENCIADA,0.001267,Características territoriais,0.058197,Risco baixo
+INSE_ESC_AUSENTE,0.001133,Contexto socioeconômico,0.052069,Risco baixo
+ABANDONO_LAG_1,0.257059,Histórico educacional,20.397266,Risco médio
+INSE_ESC_MEDIA,0.163164,Contexto socioeconômico,12.946813,Risco médio
+QT_MAT_MED,0.146676,Porte escolar,11.63854,Risco médio
+TDI_MED,0.122213,Contexto educacional,9.697434,Risco médio
+SG_UF,0.076795,Características territoriais,6.093537,Risco médio
+INSE_ESC_AUSENTE,0.049898,Contexto socioeconômico,3.959329,Risco médio
+INSE_MUN_MEDIA,0.049474,Contexto socioeconômico,3.925655,Risco médio
+TDI_LAG_1,0.036959,Histórico educacional,2.932627,Risco médio
+LOG_ALUNOS_TURMA_EM,0.027196,Porte escolar,2.157927,Risco médio
+MATRICULAS_CRESCIMENTO_LOG,0.025989,Histórico educacional,2.062224,Risco médio
+NO_REGIAO,0.025543,Características territoriais,2.026822,Risco médio
+TP_DEPENDENCIA,0.019493,Características administrativas,1.546772,Risco médio
+PCT_IED_ELEVADO,0.018285,Condições de ensino,1.450866,Risco médio
+QT_EQUIP_TV,0.016504,Infraestrutura tecnológica,1.309535,Risco médio
+QT_PROF_COORDENADOR,0.016215,Recursos humanos,1.28662,Risco médio
+QT_SALAS_UTILIZADAS,0.016188,Infraestrutura física,1.284475,Risco médio
+QT_PROF_PEDAGOGIA,0.016183,Recursos humanos,1.284079,Risco médio
+Media Horas-Aula Diaria (Ensino Medio),0.015592,Condições de ensino,1.237239,Risco médio
+IED_MEDIO,0.015506,Condições de ensino,1.230379,Risco médio
+QT_DESKTOP_ALUNO,0.014999,Infraestrutura tecnológica,1.190143,Risco médio
+QT_TABLET_ALUNO,0.014735,Infraestrutura tecnológica,1.169215,Risco médio
+QT_EQUIP_MULTIMIDIA,0.014557,Infraestrutura tecnológica,1.155115,Risco médio
+QT_EQUIP_LOUSA_DIGITAL,0.01278,Infraestrutura tecnológica,1.014078,Risco médio
+QT_COMP_PORTATIL_ALUNO,0.012597,Infraestrutura tecnológica,0.999531,Risco médio
+TP_REDE_LOCAL,0.010932,Infraestrutura tecnológica,0.867401,Risco médio
+IDX_INFRA_PEDAGOGICA,0.009459,Infraestrutura pedagógica,0.750592,Risco médio
+percentual_acessibilidade (%),0.008888,Acessibilidade,0.705216,Risco médio
+IDX_INFRA_TECNOLOGICA,0.007492,Infraestrutura tecnológica,0.594485,Risco médio
+IDX_INFRA_FISICA,0.005488,Infraestrutura física,0.435471,Risco médio
+QT_PROF_GESTAO,0.005428,Recursos humanos,0.430719,Risco médio
+PCT_SALAS_CLIMATIZADAS,0.005072,Infraestrutura física,0.402446,Risco médio
+PCT_SALAS_ACESSIVEIS,0.005023,Acessibilidade,0.398583,Risco médio
+QT_PROF_MONITORES,0.003883,Recursos humanos,0.30812,Risco médio
+CATEGORIA_PRIVADA_TRATADA,0.003005,Características administrativas,0.238426,Risco médio
+TIPO_PARCERIA_TRATADO,0.002018,Características administrativas,0.160162,Risco médio
+TP_LOCALIZACAO,0.001916,Características territoriais,0.152037,Risco médio
+IN_BANDA_LARGA,0.001904,Infraestrutura tecnológica,0.15109,Risco médio
+TP_LOCALIZACAO_DIFERENCIADA,0.001442,Características territoriais,0.114382,Risco médio
+IDX_INFRA_BASICA,0.001275,Infraestrutura básica,0.101193,Risco médio
+QT_PROF_PSICOLOGO,0.001231,Recursos humanos,0.097671,Risco médio
+QT_PROF_ASSIST_SOCIAL,0.000672,Recursos humanos,0.053339,Risco médio
+IN_ALIMENTACAO,0.000535,Infraestrutura física,0.042429,Risco médio
+TDI_MED,0.800132,Contexto educacional,26.088125,Risco alto
+ABANDONO_LAG_1,0.683827,Histórico educacional,22.296009,Risco alto
+INSE_ESC_MEDIA,0.241877,Contexto socioeconômico,7.886329,Risco alto
+SG_UF,0.21731,Características territoriais,7.085331,Risco alto
+TP_DEPENDENCIA,0.128361,Características administrativas,4.185168,Risco alto
+INSE_MUN_MEDIA,0.120111,Contexto socioeconômico,3.916183,Risco alto
+Media Horas-Aula Diaria (Ensino Medio),0.089542,Condições de ensino,2.919492,Risco alto
+NO_REGIAO,0.080967,Características territoriais,2.6399,Risco alto
+PCT_SALAS_CLIMATIZADAS,0.072483,Infraestrutura física,2.363292,Risco alto
+TDI_LAG_1,0.064866,Histórico educacional,2.114947,Risco alto
+MATRICULAS_CRESCIMENTO_LOG,0.057629,Histórico educacional,1.878995,Risco alto
+QT_MAT_MED,0.051405,Porte escolar,1.676046,Risco alto
+QT_PROF_GESTAO,0.049774,Recursos humanos,1.622886,Risco alto
+QT_EQUIP_MULTIMIDIA,0.044259,Infraestrutura tecnológica,1.443044,Risco alto
+LOG_ALUNOS_TURMA_EM,0.038578,Porte escolar,1.25783,Risco alto
+QT_COMP_PORTATIL_ALUNO,0.031672,Infraestrutura tecnológica,1.032647,Risco alto
+QT_SALAS_UTILIZADAS,0.02827,Infraestrutura física,0.921744,Risco alto
+PCT_IED_ELEVADO,0.028258,Condições de ensino,0.921337,Risco alto
+IED_MEDIO,0.024678,Condições de ensino,0.804626,Risco alto
+QT_TABLET_ALUNO,0.021389,Infraestrutura tecnológica,0.697399,Risco alto
+QT_EQUIP_TV,0.019081,Infraestrutura tecnológica,0.622138,Risco alto
+percentual_acessibilidade (%),0.016836,Acessibilidade,0.54893,Risco alto
+QT_DESKTOP_ALUNO,0.016246,Infraestrutura tecnológica,0.52969,Risco alto
+IDX_INFRA_TECNOLOGICA,0.014175,Infraestrutura tecnológica,0.462182,Risco alto
+QT_PROF_PEDAGOGIA,0.013248,Recursos humanos,0.431954,Risco alto
+IDX_INFRA_PEDAGOGICA,0.012548,Infraestrutura pedagógica,0.409139,Risco alto
+IN_ALIMENTACAO,0.012442,Infraestrutura física,0.405667,Risco alto
+IN_BANDA_LARGA,0.010347,Infraestrutura tecnológica,0.337375,Risco alto
+QT_PROF_MONITORES,0.009995,Recursos humanos,0.325892,Risco alto
+QT_PROF_COORDENADOR,0.009418,Recursos humanos,0.307069,Risco alto
+IDX_INFRA_FISICA,0.009346,Infraestrutura física,0.304712,Risco alto
+TP_REDE_LOCAL,0.008185,Infraestrutura tecnológica,0.266867,Risco alto
+QT_EQUIP_LOUSA_DIGITAL,0.007793,Infraestrutura tecnológica,0.254079,Risco alto
+PCT_SALAS_ACESSIVEIS,0.007206,Acessibilidade,0.234939,Risco alto
+CATEGORIA_PRIVADA_TRATADA,0.006335,Características administrativas,0.20656,Risco alto
+TP_LOCALIZACAO_DIFERENCIADA,0.005567,Características territoriais,0.181497,Risco alto
+IDX_INFRA_BASICA,0.003867,Infraestrutura básica,0.126087,Risco alto
+QT_PROF_PSICOLOGO,0.002759,Recursos humanos,0.089954,Risco alto
+QT_PROF_ASSIST_SOCIAL,0.002251,Recursos humanos,0.073404,Risco alto
+INSE_ESC_AUSENTE,0.001962,Contexto socioeconômico,0.063964,Risco alto
+TP_LOCALIZACAO,0.001717,Características territoriais,0.05598,Risco alto
+TIPO_PARCERIA_TRATADO,0.000325,Características administrativas,0.010584,Risco alto

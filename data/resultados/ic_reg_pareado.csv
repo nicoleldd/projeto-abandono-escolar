@@ -1,0 +1,9 @@
+Comparação,Métrica,Diferença observada,Diferença média Bootstrap,IC 95% inferior,IC 95% superior,IC contém zero
+Two-part XGBoost versus Two-part CatBoost,MAE,0.027603,0.027768,0.018213,0.036948,False
+Two-part XGBoost versus Two-part CatBoost,RMSE,-0.027463,-0.026485,-0.091159,0.029846,True
+Two-part XGBoost versus Two-part CatBoost,R²,0.01026,0.009991,-0.011296,0.033895,True
+Two-part XGBoost versus Two-part CatBoost,MAE alto risco,0.293747,0.295287,0.234631,0.360035,False
+Two-part XGBoost versus Baseline por rede,MAE,-0.870686,-0.870506,-0.897231,-0.84437,False
+Two-part XGBoost versus Baseline por rede,RMSE,-0.866843,-0.864732,-1.017046,-0.72638,False
+Two-part XGBoost versus Baseline por rede,R²,0.363209,0.362421,0.321237,0.403948,False
+Two-part XGBoost versus Baseline por rede,MAE alto risco,-1.902479,-1.899421,-2.084917,-1.723877,False

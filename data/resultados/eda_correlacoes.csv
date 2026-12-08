@@ -1,0 +1,22 @@
+Variável,Dimensão,Registros válidos,Pearson,Spearman,Spearman absoluto
+ABANDONO_LAG_1,Histórico educacional,28474,0.5666,0.6441,0.6441
+TDI_MED,Contexto educacional,58205,0.5091,0.5544,0.5544
+INSE_ESC_AUSENTE,Contexto socioeconômico,58707,-0.2338,-0.488,0.488
+TDI_LAG_1,Histórico educacional,28433,0.4264,0.482,0.482
+QT_TUR_MED,Porte escolar,58707,0.1541,0.3894,0.3894
+QT_MAT_MED,Porte escolar,58707,0.122,0.3372,0.3372
+IDX_INFRA_PEDAGOGICA,Infraestrutura pedagógica,58707,-0.2559,-0.2391,0.2391
+Media Horas-Aula Diaria (Ensino Medio),Condições de ensino,58684,-0.1523,-0.2319,0.2319
+PCT_IED_ELEVADO,Condições de ensino,58701,0.1405,0.2008,0.2008
+PCT_SALAS_CLIMATIZADAS,Infraestrutura física,58707,-0.1411,-0.1934,0.1934
+IED_MEDIO,Condições de ensino,58701,0.0859,0.1889,0.1889
+percentual_acessibilidade (%),Acessibilidade,58707,-0.1698,-0.1829,0.1829
+INSE_ESC_MEDIA,Contexto socioeconômico,39078,-0.1669,-0.1209,0.1209
+PCT_SALAS_ACESSIVEIS,Acessibilidade,58707,-0.0979,-0.1103,0.1103
+INSE_MUN_MEDIA,Contexto socioeconômico,58591,-0.1409,-0.1014,0.1014
+MEDIA_ALUNOS_TURMA_EM,Porte escolar,58707,-0.0164,0.0923,0.0923
+LOG_ALUNOS_TURMA_EM,Porte escolar,58707,-0.0093,0.0923,0.0923
+IDX_INFRA_BASICA,Infraestrutura básica,58707,-0.2036,-0.0858,0.0858
+MATRICULAS_CRESCIMENTO_LOG,Histórico educacional,28555,-0.0292,-0.0682,0.0682
+IDX_INFRA_TECNOLOGICA,Infraestrutura tecnológica,58707,-0.1775,-0.0569,0.0569
+IDX_INFRA_FISICA,Infraestrutura física,58707,-0.1205,-0.0357,0.0357

@@ -1,0 +1,3 @@
+Conjunto,Brier multiclasse,Log loss multiclasse,Confiança média,Acurácia Argmax,Viés de confiança,ECE confiança,MCE confiança
+Validação - 2024,0.371822,0.617623,0.744841,0.725086,0.019755,0.026442,0.043946
+Teste - 2025,0.364412,0.615424,0.742985,0.735144,0.007841,0.010375,0.019658

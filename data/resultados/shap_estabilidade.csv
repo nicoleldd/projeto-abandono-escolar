@@ -1,0 +1,7 @@
+Componente,Registros,Reamostragens,Spearman médio,Spearman mínimo
+Ocorrência,5000,200,0.999163,0.997569
+Magnitude,5000,200,0.999392,0.998217
+Risco baixo,5000,200,0.999327,0.998217
+Risco médio,5000,200,0.998794,0.997245
+Risco alto,5000,200,0.999763,0.999352
+Taxa final de abandono,300,200,0.995044,0.98347

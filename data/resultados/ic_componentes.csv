@@ -1,0 +1,5 @@
+Modelo,Métrica,Estimativa pontual,Média Bootstrap,Erro padrão Bootstrap,IC 95% inferior,IC 95% superior,Amplitude do IC,Reamostragens válidas
+Two-part XGBoost,AUC ocorrência,0.889677,0.889642,0.001865,0.885903,0.893301,0.007397,2000
+Two-part XGBoost,Brier score ocorrência,0.132487,0.132511,0.001243,0.130086,0.135014,0.004929,2000
+Two-part XGBoost,MAE magnitude positiva,2.486215,2.485827,0.027338,2.431853,2.54286,0.111006,2000
+Two-part XGBoost,RMSE magnitude positiva,4.097261,4.094521,0.118914,3.870286,4.338013,0.467727,2000

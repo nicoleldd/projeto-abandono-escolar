@@ -1,0 +1,4 @@
+Modelo,Configuração,Registros,MAE,RMSE,R²,Viés médio
+Baseline persistência,Histórico,28875,2.0046,4.1202,-0.0591,0.6587
+Two-part XGBoost otimizado,E,28875,1.5922,3.154,0.3794,0.1807
+Two-part CatBoost trial 18,E,28875,1.5631,3.1382,0.3856,0.2194

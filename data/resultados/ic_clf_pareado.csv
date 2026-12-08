@@ -1,0 +1,8 @@
+Comparação,Métrica,Diferença observada,Diferença média Bootstrap,IC 95% inferior,IC 95% superior,IC contém zero
+Prioritário - 0.25 versus Equilibrado - 0.40,Acurácia,-0.026303,-0.026305,-0.028897,-0.023709,False
+Prioritário - 0.25 versus Equilibrado - 0.40,Acurácia balanceada,0.023724,0.023777,0.018386,0.029412,False
+Prioritário - 0.25 versus Equilibrado - 0.40,F1 macro,-0.018359,-0.018337,-0.02305,-0.013627,False
+Prioritário - 0.25 versus Equilibrado - 0.40,Recall alto risco,0.192664,0.192853,0.177669,0.208316,False
+Prioritário - 0.25 versus Equilibrado - 0.40,Precisão alto risco,-0.064545,-0.064445,-0.07429,-0.054634,False
+Prioritário - 0.25 versus Equilibrado - 0.40,F1 alto risco,0.003921,0.004,-0.006796,0.015519,True
+Prioritário - 0.25 versus Equilibrado - 0.40,Alto risco previsto como baixo (%),-2.660218,-2.646716,-3.304816,-2.039982,False

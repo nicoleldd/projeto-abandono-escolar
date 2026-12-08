@@ -1,0 +1,43 @@
+Variável,SHAP médio absoluto,Dimensão,Importância relativa (%),Componente
+ABANDONO_LAG_1,1.064971,Histórico educacional,27.624423,Taxa final de abandono
+TDI_MED,0.808512,Contexto educacional,20.972102,Taxa final de abandono
+SG_UF,0.41188,Características territoriais,10.683822,Taxa final de abandono
+INSE_MUN_MEDIA,0.178274,Contexto socioeconômico,4.624283,Taxa final de abandono
+QT_MAT_MED,0.177755,Porte escolar,4.610809,Taxa final de abandono
+TP_DEPENDENCIA,0.154388,Características administrativas,4.004693,Taxa final de abandono
+INSE_ESC_MEDIA,0.153919,Contexto socioeconômico,3.992523,Taxa final de abandono
+QT_PROF_GESTAO,0.108683,Recursos humanos,2.819134,Taxa final de abandono
+NO_REGIAO,0.099373,Características territoriais,2.577651,Taxa final de abandono
+Media Horas-Aula Diaria (Ensino Medio),0.080706,Condições de ensino,2.093435,Taxa final de abandono
+PCT_SALAS_CLIMATIZADAS,0.078619,Infraestrutura física,2.039319,Taxa final de abandono
+MATRICULAS_CRESCIMENTO_LOG,0.060964,Histórico educacional,1.581358,Taxa final de abandono
+LOG_ALUNOS_TURMA_EM,0.050476,Porte escolar,1.309314,Taxa final de abandono
+IN_BANDA_LARGA,0.038917,Infraestrutura tecnológica,1.009472,Taxa final de abandono
+TDI_LAG_1,0.033577,Histórico educacional,0.870967,Taxa final de abandono
+CATEGORIA_PRIVADA_TRATADA,0.032263,Características administrativas,0.836866,Taxa final de abandono
+IED_MEDIO,0.030713,Condições de ensino,0.796668,Taxa final de abandono
+QT_TABLET_ALUNO,0.026171,Infraestrutura tecnológica,0.678845,Taxa final de abandono
+QT_EQUIP_MULTIMIDIA,0.02503,Infraestrutura tecnológica,0.649259,Taxa final de abandono
+IDX_INFRA_BASICA,0.024356,Infraestrutura básica,0.631777,Taxa final de abandono
+QT_SALAS_UTILIZADAS,0.021589,Infraestrutura física,0.559997,Taxa final de abandono
+QT_PROF_COORDENADOR,0.020838,Recursos humanos,0.540532,Taxa final de abandono
+QT_PROF_PEDAGOGIA,0.017014,Recursos humanos,0.441318,Taxa final de abandono
+TP_LOCALIZACAO_DIFERENCIADA,0.016894,Características territoriais,0.438216,Taxa final de abandono
+PCT_IED_ELEVADO,0.015359,Condições de ensino,0.398398,Taxa final de abandono
+IDX_INFRA_PEDAGOGICA,0.014673,Infraestrutura pedagógica,0.380593,Taxa final de abandono
+PCT_SALAS_ACESSIVEIS,0.014228,Acessibilidade,0.369049,Taxa final de abandono
+QT_EQUIP_TV,0.013604,Infraestrutura tecnológica,0.352864,Taxa final de abandono
+IDX_INFRA_FISICA,0.012363,Infraestrutura física,0.320684,Taxa final de abandono
+TP_REDE_LOCAL,0.01059,Infraestrutura tecnológica,0.274703,Taxa final de abandono
+QT_DESKTOP_ALUNO,0.008525,Infraestrutura tecnológica,0.221138,Taxa final de abandono
+IDX_INFRA_TECNOLOGICA,0.008162,Infraestrutura tecnológica,0.211723,Taxa final de abandono
+QT_COMP_PORTATIL_ALUNO,0.007365,Infraestrutura tecnológica,0.191051,Taxa final de abandono
+percentual_acessibilidade (%),0.006823,Acessibilidade,0.176988,Taxa final de abandono
+INSE_ESC_AUSENTE,0.005554,Contexto socioeconômico,0.144054,Taxa final de abandono
+TIPO_PARCERIA_TRATADO,0.005521,Características administrativas,0.1432,Taxa final de abandono
+QT_EQUIP_LOUSA_DIGITAL,0.004458,Infraestrutura tecnológica,0.11564,Taxa final de abandono
+QT_PROF_ASSIST_SOCIAL,0.003686,Recursos humanos,0.095618,Taxa final de abandono
+TP_LOCALIZACAO,0.003492,Características territoriais,0.090583,Taxa final de abandono
+IN_ALIMENTACAO,0.002044,Infraestrutura física,0.053015,Taxa final de abandono
+QT_PROF_MONITORES,0.001795,Recursos humanos,0.046558,Taxa final de abandono
+QT_PROF_PSICOLOGO,0.001055,Recursos humanos,0.027358,Taxa final de abandono

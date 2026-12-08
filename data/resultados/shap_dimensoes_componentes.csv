@@ -1,0 +1,66 @@
+Componente,Dimensão,Quantidade de atributos,Importância absoluta,Importância relativa (%),Importância líquida,Importância média por atributo
+Magnitude,Histórico educacional,3,1.528032,26.941086,1.415623,0.509344
+Magnitude,Contexto educacional,1,1.460935,25.758087,1.460935,1.460935
+Magnitude,Porte escolar,2,0.673923,11.8821,0.637025,0.336962
+Magnitude,Características territoriais,4,0.528038,9.309959,0.462834,0.132009
+Magnitude,Contexto socioeconômico,3,0.472362,8.328325,0.260129,0.157454
+Magnitude,Condições de ensino,3,0.232224,4.094398,0.183726,0.077408
+Magnitude,Infraestrutura física,4,0.210461,3.710683,0.171653,0.052615
+Magnitude,Recursos humanos,6,0.189205,3.335913,0.118896,0.031534
+Magnitude,Infraestrutura tecnológica,9,0.16066,2.83263,0.081543,0.017851
+Magnitude,Características administrativas,3,0.083249,1.467781,0.056696,0.02775
+Magnitude,Infraestrutura básica,1,0.080057,1.411496,0.080057,0.080057
+Magnitude,Infraestrutura pedagógica,1,0.029154,0.514024,0.029154,0.029154
+Magnitude,Acessibilidade,2,0.023453,0.413512,0.019114,0.011727
+Ocorrência,Histórico educacional,3,0.983767,31.359941,0.919809,0.327922
+Ocorrência,Porte escolar,2,0.426187,13.585739,0.414445,0.213094
+Ocorrência,Características territoriais,4,0.411029,13.102536,0.382378,0.102757
+Ocorrência,Características administrativas,3,0.360086,11.478589,0.35223,0.120029
+Ocorrência,Contexto educacional,1,0.282411,9.002527,0.282411,0.282411
+Ocorrência,Contexto socioeconômico,3,0.221557,7.062668,0.171291,0.073852
+Ocorrência,Infraestrutura tecnológica,9,0.159701,5.090843,0.083606,0.017745
+Ocorrência,Recursos humanos,6,0.141241,4.502381,0.105071,0.02354
+Ocorrência,Condições de ensino,3,0.072279,2.304072,0.05517,0.024093
+Ocorrência,Infraestrutura física,4,0.049848,1.589029,0.033273,0.012462
+Ocorrência,Acessibilidade,2,0.015886,0.506396,0.01312,0.007943
+Ocorrência,Infraestrutura pedagógica,1,0.007704,0.245593,0.007704,0.007704
+Ocorrência,Infraestrutura básica,1,0.005323,0.169676,0.005323,0.005323
+Risco alto,Histórico educacional,3,0.806322,26.289949,0.704606,0.268774
+Risco alto,Contexto educacional,1,0.800132,26.088121,0.800132,0.800132
+Risco alto,Contexto socioeconômico,3,0.363949,11.866476,0.248464,0.121316
+Risco alto,Características territoriais,4,0.30556,9.962708,0.283001,0.07639
+Risco alto,Infraestrutura tecnológica,9,0.173147,5.645422,0.097006,0.019239
+Risco alto,Condições de ensino,3,0.142478,4.645455,0.116471,0.047493
+Risco alto,Características administrativas,3,0.13502,4.402312,0.134061,0.045007
+Risco alto,Infraestrutura física,4,0.122541,3.995415,0.097972,0.030635
+Risco alto,Porte escolar,2,0.089983,2.933876,0.073882,0.044992
+Risco alto,Recursos humanos,6,0.087446,2.851158,0.056448,0.014574
+Risco alto,Acessibilidade,2,0.024042,0.783868,0.019967,0.012021
+Risco alto,Infraestrutura pedagógica,1,0.012548,0.409139,0.012548,0.012548
+Risco alto,Infraestrutura básica,1,0.003867,0.126087,0.003867,0.003867
+Risco baixo,Histórico educacional,3,0.722566,33.193958,0.682418,0.240855
+Risco baixo,Características territoriais,4,0.31635,14.532818,0.294859,0.079088
+Risco baixo,Contexto educacional,1,0.243064,11.166139,0.243064,0.243064
+Risco baixo,Características administrativas,3,0.213213,9.794791,0.211047,0.071071
+Risco baixo,Porte escolar,2,0.15473,7.108146,0.134926,0.077365
+Risco baixo,Infraestrutura tecnológica,9,0.133168,6.117623,0.065796,0.014796
+Risco baixo,Recursos humanos,6,0.119822,5.504522,0.081308,0.01997
+Risco baixo,Contexto socioeconômico,3,0.113399,5.209419,0.08475,0.0378
+Risco baixo,Infraestrutura física,4,0.065671,3.016859,0.047323,0.016418
+Risco baixo,Condições de ensino,3,0.061347,2.818199,0.045125,0.020449
+Risco baixo,Acessibilidade,2,0.017987,0.826292,0.013705,0.008993
+Risco baixo,Infraestrutura pedagógica,1,0.01067,0.490157,0.01067,0.01067
+Risco baixo,Infraestrutura básica,1,0.004813,0.221086,0.004813,0.004813
+Risco médio,Histórico educacional,3,0.320007,25.392118,0.276492,0.106669
+Risco médio,Contexto socioeconômico,3,0.262535,20.831799,0.214846,0.087512
+Risco médio,Porte escolar,2,0.173872,13.796468,0.160147,0.086936
+Risco médio,Contexto educacional,1,0.122213,9.697435,0.122213,0.122213
+Risco médio,Infraestrutura tecnológica,9,0.1065,8.450595,0.044977,0.011833
+Risco médio,Características territoriais,4,0.105695,8.386778,0.092287,0.026424
+Risco médio,Condições de ensino,3,0.049383,3.918485,0.033612,0.016461
+Risco médio,Recursos humanos,6,0.043612,3.460549,0.025169,0.007269
+Risco médio,Infraestrutura física,4,0.027282,2.164822,0.019038,0.006821
+Risco médio,Características administrativas,3,0.024517,1.945359,0.022349,0.008172
+Risco médio,Acessibilidade,2,0.013911,1.103799,0.010872,0.006955
+Risco médio,Infraestrutura pedagógica,1,0.009459,0.750592,0.009459,0.009459
+Risco médio,Infraestrutura básica,1,0.001275,0.101193,0.001275,0.001275

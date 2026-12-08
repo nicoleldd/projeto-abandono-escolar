@@ -1,0 +1,21 @@
+Modelo,Métrica,Estimativa pontual,Média Bootstrap,Erro padrão Bootstrap,IC 95% inferior,IC 95% superior,Amplitude do IC,Reamostragens válidas
+Equilibrado - 0.40,Acurácia,0.728893,0.728834,0.002647,0.723738,0.733981,0.010243,2000
+Equilibrado - 0.40,Acurácia balanceada,0.651087,0.651073,0.003965,0.643475,0.658807,0.015332,2000
+Equilibrado - 0.40,F1 macro,0.633988,0.633923,0.003616,0.626725,0.640813,0.014088,2000
+Equilibrado - 0.40,Recall alto risco,0.49738,0.497482,0.010163,0.47747,0.516546,0.039076,2000
+Equilibrado - 0.40,Precisão alto risco,0.385987,0.385835,0.008633,0.369092,0.402414,0.033322,2000
+Equilibrado - 0.40,F1 alto risco,0.43466,0.434559,0.008298,0.418405,0.45024,0.031835,2000
+Equilibrado - 0.40,Alto risco previsto como baixo (%),9.431681,9.441263,0.581703,8.291956,10.554211,2.262255,2000
+Prioritário - 0.25,Acurácia,0.70259,0.702529,0.00269,0.697104,0.707611,0.010508,2000
+Prioritário - 0.25,Acurácia balanceada,0.674811,0.67485,0.003724,0.667602,0.681973,0.01437,2000
+Prioritário - 0.25,F1 macro,0.615629,0.615585,0.003291,0.609005,0.621836,0.012832,2000
+Prioritário - 0.25,Recall alto risco,0.690044,0.690334,0.009314,0.672054,0.708151,0.036098,2000
+Prioritário - 0.25,Precisão alto risco,0.321442,0.32139,0.006347,0.309351,0.333589,0.024238,2000
+Prioritário - 0.25,F1 alto risco,0.438581,0.438559,0.006958,0.425553,0.451548,0.025995,2000
+Prioritário - 0.25,Alto risco previsto como baixo (%),6.771463,6.794547,0.506657,5.797547,7.771041,1.973494,2000
+Baseline por rede,Acurácia,0.573737,0.573667,0.002863,0.567985,0.579424,0.01144,2000
+Baseline por rede,Acurácia balanceada,0.458105,0.458037,0.001583,0.454867,0.461121,0.006254,2000
+Baseline por rede,F1 macro,0.399549,0.399494,0.001901,0.395807,0.403359,0.007551,2000
+Baseline por rede,Recall alto risco,0.0,0.0,0.0,0.0,0.0,0.0,2000
+Baseline por rede,F1 alto risco,0.0,0.0,0.0,0.0,0.0,0.0,2000
+Baseline por rede,Alto risco previsto como baixo (%),5.401048,5.381418,0.443321,4.550808,6.235293,1.684484,2000

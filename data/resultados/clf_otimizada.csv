@@ -1,0 +1,3 @@
+Modelo,Configuração,Registros,Acurácia,Acurácia balanceada,F1 macro,F1 ponderado,Recall alto risco,Precisão alto risco,F1 alto risco,Kappa ponderado,Alto risco previsto como baixo (%),AUC macro,AP alto risco,Log loss,Peso médio,Peso alto
+XGBoost otimizado,E,29722,0.7251,0.6625,0.6678,0.724,0.513,0.572,0.5409,0.6435,9.2987,0.8718,0.5738,0.6176,1.8939,2.7864
+XGBoost otimizado,D,29722,0.7088,0.6708,0.6599,0.7147,0.5754,0.4954,0.5324,0.6246,5.831,0.8636,0.5293,0.6464,1.66,1.6807

@@ -1,0 +1,33 @@
+arquivo,titulo,celula_original
+fig_72_0.png,Distribuição original da taxa de abandono,73
+fig_74_0.png,Evolução anual no desenvolvimento,75
+fig_76_0.png,Abandono por rede administrativa,77
+fig_78_0.png,Comparações territoriais no desenvolvimento,79
+fig_80_0.png,Correlações com a taxa de abandono,81
+fig_82_0.png,Indicadores por faixas de valores,83
+fig_87_2.png,Correlações por rede,88
+fig_135_0.png,Regressão direta por configuração,136
+fig_148_0.png,Regressão direta versus Two-part,149
+fig_164_0.png,Histórico de otimização de regressão,165
+fig_165_0.png,Compromisso entre RMSE e MAE,166
+fig_181_0.png,Desempenho dos classificadores,182
+fig_191_0.png,Curvas precisão-recall na validação,192
+fig_204_0.png,Compromisso entre precisão e recall,205
+fig_219_0.png,Diagnóstico de resíduos no teste,220
+fig_221_0.png,Matrizes de confusão no teste,222
+fig_236_0.png,Importância SHAP dos componentes,237
+fig_238_0.png,Dimensões SHAP,239
+fig_239_0.png,Distribuição das contribuições SHAP,240
+fig_239_1.png,Distribuição das contribuições SHAP,240
+fig_239_2.png,Distribuição das contribuições SHAP,240
+fig_243_2.png,Importância da regressão completa,244
+fig_245_0.png,Dependência dos atributos SHAP,246
+fig_249_0.png,Importância SHAP por segmento,250
+fig_255_0.png,Estabilidade de importâncias SHAP,256
+fig_271_0.png,Intervalos da regressão,272
+fig_272_0.png,Intervalos da classificação,273
+fig_273_0.png,Diferenças pareadas Bootstrap,274
+fig_282_0.png,Curvas de calibração originais,283
+fig_283_0.png,Distribuição dos escores,284
+fig_287_1.png,Diagnóstico da calibração,288
+fig_294_2.png,Natureza temporal dos atributos,295

@@ -1,0 +1,5 @@
+Comparação,Métrica,Diferença observada,Diferença média Bootstrap,IC 95% inferior,IC 95% superior,IC contém zero
+Equilibrado - 0.40 versus Baseline por rede,Acurácia,0.155156,0.155167,0.148438,0.16164,False
+Equilibrado - 0.40 versus Baseline por rede,Acurácia balanceada,0.192982,0.193037,0.185396,0.201133,False
+Equilibrado - 0.40 versus Baseline por rede,F1 macro,0.234439,0.234429,0.226772,0.242055,False
+Equilibrado - 0.40 versus Baseline por rede,Recall alto risco,0.49738,0.497482,0.47747,0.516546,False
