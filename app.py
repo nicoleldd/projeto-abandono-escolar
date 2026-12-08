@@ -166,16 +166,24 @@ def bar(d,x,y,title,color=None,h=360,orientation=None,key=None,**kwargs):
 
 def heat(z,x,y,title,fmt='.2f',scale='Teal',height=390,key=None):
     z=np.asarray(z,dtype=float);div=scale=='RdBu'
-    fin=z[np.isfinite(z)];lo,hi=(fin.min(),fin.max()) if fin.size else (0,1)
+    # Coordenadas inteiras fixas: anos e categorias são apenas rótulos.
+    # Evita a inferência de eixos numéricos/data e o desalinhamento das anotações.
+    xl=[str(v) for v in x];yl=[str(v) for v in y]
+    if not xl or not yl or not np.isfinite(z).any():
+        st.info('Não há valores disponíveis para este recorte.');return
+    xi=list(range(len(xl)));yi=list(range(len(yl)))
+    fin=z[np.isfinite(z)];lo,hi=fin.min(),fin.max()
     kw=dict(zmid=0,zmin=-max(abs(lo),abs(hi)),zmax=max(abs(lo),abs(hi))) if div else {}
-    f=go.Figure(go.Heatmap(z=z,x=list(x),y=list(y),colorscale=DIV if div else [[0,'#FFFFFF'],[1,TEAL]],xgap=3,ygap=3,colorbar=dict(thickness=10,outlinewidth=1.5,outlinecolor=INK,tickfont=dict(size=10)),hovertemplate='%{y} · %{x}<br>Valor: %{z:'+fmt+'}<extra></extra>',**kw))
+    labels=[[[yy,xx] for xx in xl] for yy in yl]
+    f=go.Figure(go.Heatmap(z=z,x=xi,y=yi,customdata=labels,colorscale=DIV if div else [[0,'#FFFFFF'],[1,TEAL]],xgap=3,ygap=3,colorbar=dict(thickness=10,outlinewidth=1.5,outlinecolor=INK,tickfont=dict(size=10)),hovertemplate='%{customdata[0]} · %{customdata[1]}<br>Valor: %{z:'+fmt+'}<extra></extra>',**kw))
     span=(max(abs(lo),abs(hi)) or 1) if div else ((hi-lo) or 1)
-    for i,yy in enumerate(y):
-        for j,xx in enumerate(x):
+    for i in yi:
+        for j in xi:
             if np.isfinite(z[i,j]):
                 t=abs(z[i,j])/span if div else (z[i,j]-lo)/span
-                f.add_annotation(x=xx,y=yy,text=br(z[i,j],0 if fmt=='.0f' else 2),showarrow=False,font=dict(size=10,color=(ON if not div else '#FFFFFF') if t>.6 else INK))
-    f.update_yaxes(autorange='reversed',showgrid=False)
+                f.add_annotation(x=j,y=i,xref='x',yref='y',text=br(z[i,j],0 if fmt=='.0f' else 2),showarrow=False,font=dict(size=10,color=(ON if not div else '#FFFFFF') if t>.6 else INK))
+    f.update_xaxes(type='linear',tickmode='array',tickvals=xi,ticktext=xl,range=[-.5,len(xl)-.5],autorange=False,showgrid=False)
+    f.update_yaxes(type='linear',tickmode='array',tickvals=yi,ticktext=yl,range=[len(yl)-.5,-.5],autorange=False,showgrid=False)
     chart(f,title,height,key)
 
 def interval_plot(d,group,value,title,key=None,zero=False):
@@ -281,7 +289,7 @@ def territorial(d,years):
     p=summary(d,['UF','Ano']).pivot(index='UF',columns='Ano',values=MEDIA).reindex(columns=years)
     if len(p):
         sub('Mapa de calor das unidades federativas','Cores representam médias das taxas escolares de abandono; células vazias indicam ausência de observações no recorte.')
-        heat(p.to_numpy(),p.columns.astype(str),p.index,'Evolução por UF (%)',height=max(410,len(p)*23+100),key='territ_heat')
+        heat(p.to_numpy(),p.columns.astype(str),p.index,'Evolução da média das taxas escolares de abandono por UF (%)',height=max(410,len(p)*23+100),key='territ_heat')
     if len(years)>1:
         p=p.dropna(subset=[years[0],years[-1]]).copy();p['Variação (p.p.)']=p[years[-1]]-p[years[0]];p['Redução relativa (%)']=100*(1-p[years[-1]]/p[years[0]].replace(0,np.nan));p=p.reset_index().sort_values('Variação (p.p.)')
         if not p.empty:
